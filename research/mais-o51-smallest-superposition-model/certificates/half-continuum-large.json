@@ -1,0 +1,26 @@
+{
+  "certified": true,
+  "t_bounds": [
+    0.638,
+    0.945,
+    1.58,
+    8.549704546891173
+  ],
+  "part1a_sym_monotone_cells": 256,
+  "min_neg_dlam_dt": 0.010145304608158767,
+  "lam_at_t_lo": "[0.02343676057956782 +/- 6.08e-18]",
+  "lam_at_t_eq": "[-0.000317803957884028 +/- 8.52e-19]",
+  "part1b_H_sym_increasing_cells": 532,
+  "min_H_sym_prime": 1.527831141525652e-06,
+  "part2a_local_eta_convex_cells": 3118,
+  "min_psi2_sum": 0.00019609648004290114,
+  "part2b_outer_neg_cells": 5020,
+  "min_margin_outer_neg": 6.147086657063089e-08,
+  "part2b_pos_sign_cells": 670,
+  "min_margin_pos_sign": 0.0002511285367935338,
+  "part3_above_axis_neg_cells": 1584,
+  "min_margin_above_axis_neg": 3.504283094335444e-06,
+  "part3_above_axis_pos_cells": 718,
+  "min_margin_above_axis_pos": 3.7078384407365836e-05,
+  "elapsed_seconds": 315.02074939990416
+}

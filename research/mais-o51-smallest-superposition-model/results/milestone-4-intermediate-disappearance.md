@@ -1,0 +1,42 @@
+# Disappearance at the cubic-zero sparsity and the entire intermediate interval
+
+**Verified computer-assisted theorem.** Assume equal importance. Write S0 for the unique root in (0,1) of 144S^6-360S^5+129S^4-12S^3-26S^2-4S+1 and Sx for the isolated global crossing in milestone-4-global-crossing.md. For every S0<=S<Sx, the global threshold equals the optimized local threshold u(S), the four axes alone minimize at equality, and every global minimizer approaches the axis set as regularization increases to the threshold. Together with the earlier proofs, disappearance is discontinuous exactly on (0,S0) and [Sx,1), and continuous on [S0,Sx). This classifies the type of disappearance for every admissible S at I=1.
+
+## Reduction and compact coverage
+
+Use the all-sign local theorem in milestone-4-dense-and-crossing.md: u is the maximum of local(s,h)=-D_-(h)/2 with a unique optimizing h_*(S) in (0,mu). Other interference signs have strictly smaller leading threshold. Lambda<u has a strict axis-beating path. To show the reverse global bound, it suffices to exclude every non-axis global minimizer of loss at most v at lambda=u.
+
+Use the coordinates, scale quadratic, centered fully active lower bound and determinant G of milestone-4-global-crossing.md. In particular d=|w_small/w_large|, r=w_large^2, t=rd. Dead outputs and pairs of fully active outputs are excluded there for every positive lambda. For each sign and each other possible pair of chambers, strict positivity of G excludes the entire corresponding shape at all positive scales. The only sign decisions in these moment formulas are the four corner signs. The order of the thresholds is constant on 0<d<1, and all formulas extend to interfaces. The proof uses the rational sparsity panels in check_intermediate_disappearance.py from 0.13355 to 0.5, with panelwise linearly interpolated test bias. Each test bias lies in [0,1] so its local quotient is a feasible lower bound on u throughout its panel.
+
+For 0.01<=d<=1 the replay proves G>0 with this lower bound in every live pair except negative (++-+,++++). This exceptional pair is checked for all 0<d<=1 below. For 0<d<=0.01 the scalar localization from milestone-4-global-crossing.md applies with the following constants on this entire interval. The compact bound gives r<9, c=r*d^2<=0.0009, then 3/4<r<5/4 and t<=1/80. A weak output that is not fully active predicts at most c+2t<0.027, and incurs loss greater than v since mu>0.054. For K=8v/3 the strong loss is at most K t^2 and |r-1|<4t. The double atom gives h=b_strong/t<5 for nonnegative h. For negative h the same Jensen bound gives h>-8, since 2K/(Sq)<25. The strong corners involving the signal remain positive because 1-9d>0. The script checks every numerical localization margin as a rational polynomial inequality. Thus a finite list of six closed slope/sign chambers covers the tail.
+
+## Non-strict leading coefficient at the tricritical point
+
+For a fully active weak coordinate let A,B be the strong moments computed at unit strong signal and bias d*h, and write
+
+    P(lambda,d,h) = ((q/3)*(A+v*(d^4+d^2)+2 lambda d^2)-(B+v*d^2)^2)/d^2.
+
+This extends polynomially to d=0 on every listed chamber. P(u,0,h)>=0 by the optimized two-sign axis limit, as proved in milestone-4-global-crossing.md. On each terminal box the checker either proves P(low,d,h)>0 or proves (P(low,d,h)-P(low,0,h))/d>0, where low is the feasible local quotient described above. The latter polynomial is independent of lambda. These alternatives cover the prescribed domains except a single family of boxes in the negative ++-+ branch with 0<=d<=0.05, 0.32<=h<=0.41 and S0<=S<=0.15.
+
+On this last box the checker proves the (d,h) Hessian of P is positive definite by its first leading minor and determinant. The Hessian is independent of lambda. The endpoint derivative signs of the strictly concave local quotient place h_* inside the box. Symbolic cancellation gives P(local(S,h),0,h)=0 and partial_d P(local(S,h),0,h)=q*c3(S,h)/3, where c3 is the cubic evaluated at the optimal signal slope conditional on h. Hence P(u,0,h_*)=0, its h derivative at fixed u vanishes, and its d derivative is nonnegative by the cubic-sign theorem for S>=S0. Strict convexity on the segment from (0,h_*) gives P(u,d,h)>0 at every d>0, including at S=S0 where the d derivative vanishes. This explicitly checks the degenerate direction responsible for the gap in the earlier strict-cubic proof.
+
+The strict exclusions imply global axis exclusivity at u. Compactness gives continuity of disappearance, and the prior crossing theorem continues the result from 1/2 to Sx. At S0 the positive reduced quartic C4 from corrected-local-bifurcation.md also gives the critical law
+
+    |w1 w2| ~ sqrt((u-lambda)/C4)  as lambda increases to u.
+
+Indeed compactness forces all winners close to axes, and bounded normalized slopes and the unique leading optimum force the interior negative branch. The slope Hessian is positive definite, so both slopes can be eliminated analytically near the endpoint. The optimized reconstruction excess divided by t^2 is -2u+C4*t^2+O(t^3). Positive-t stationarity gives u-lambda=C4*t^2+O(t^3); the branch is locally unique since the derivative of the right hand side is 2C4*t+O(t^2)>0. At each fixed S0<S<Sx the corresponding law is t~4(u-lambda)/(3c3(S)), by the nonzero cubic. Symmetries generate four small asymmetric configurations immediately below either type of continuous endpoint.
+
+## Replay
+
+Run python experiments/check_intermediate_disappearance.py with Python 3.13.4, SymPy 1.14.0 and NumPy. Integer-scaled Bernstein coefficients and midpoint subdivision certify the closed boxes. Floating-point arithmetic chooses a subdivision direction only; acceptance uses exact integer signs. The checker compares all tensor coefficients and two children against the earlier independent Fraction implementation up to a positive scale. Its negative control verifies a strictly negative cubic on an isolating optimal-slope interval at S=0.1, where this disappearance conclusion fails.
+
+## The emerging jump on the low-sparsity side
+
+A further verified consequence describes the global first-order jump as S increases to S0 from below. Write c3(S) for the optimized cubic and C4(S) for the analytic reduced quartic near S0, with C4(S0)>0. There is an interval immediately below S0 on which the threshold non-axis points form exactly one asymmetric orbit, with interference magnitude
+
+    t_jump = -c3(S)/(2 C4(S)) + O(c3(S)^2),
+    lambda_c-u(S) = c3(S)^2/(8 C4(S)) + O(|c3(S)|^3).
+
+First, lambda_c(S) tends to u(S0) from both sides in the sense of convergence of its value. The lower bound is u(S). If thresholds exceeded u(S0)+epsilon on a sequence, take optimizers at the fixed intervening lambda=u(S0)+epsilon/2. Their limits must be axes by global exclusivity at the anchor. The uniform small-ratio bounds force bounded slopes, and the leading coefficient is strictly positive at that lambda for either sign, a contradiction. Compactness and the uniqueness of the limiting axis slopes now localize any near-threshold non-axis winners in the analytic negative chamber. In this chamber minimize (E-v)/t^2 over the two slopes by the positive slope Hessian. The reduced analytic function R=-2u+c3*t+C4*t^2+O(t^3) has positive second derivative uniformly near the anchor. For S<S0 sufficiently close, c3<0, so R has exactly one positive local minimum tending to zero: solve R_t=0 by the implicit function theorem. Threshold coexistence on that side is already known. Every threshold winner lies in this same neighborhood and has stationary slopes and stationary threshold quotient -R/2. This identifies the unique positive shape up to swap and simultaneous sign reversal. Expanding R_t=0 and then -R/2 gives the two displayed formulas.
+
+Below threshold and close to this crossing in both parameters, the winning positive branch is locally unique as well. Along the stationary slopes lambda(t)=-(2R+t*R_t)/4. Its second derivative is negative uniformly near (S0,0), since it equals -2C4(S0) there. At t_jump, its first derivative is -t_jump*R_tt/4<0. Every global winner below the tie must have t>=t_jump by monotonicity of optimal interference. Consequently lambda(t) strictly decreases on the admissible winning portion. This establishes four asymmetric configurations just below disappearance and eight configurations at equality on that side. It uses the global localization at S0, not solely the signs of a local expansion.

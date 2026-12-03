@@ -1,0 +1,32 @@
+{
+  "status": "EXACT_COMPUTATIONAL_CERTIFICATE",
+  "global_optimality_verified": true,
+  "params": [
+    "1/2",
+    "1",
+    "1/100"
+  ],
+  "minimizer_orbits": 1,
+  "weight_configurations": 2,
+  "counts": {
+    "scalar": 306,
+    "loss": 18172,
+    "outside_orientation": 628,
+    "gradient": 15130,
+    "local": 265,
+    "positive_bias_cover": 589
+  },
+  "elapsed_seconds": 114.34006900002714,
+  "proof": "T40, exact scalar cover, complete bias-bracket cover, strict convexity and exact algebraic stationary point",
+  "environment": {
+    "python": "3.13.4",
+    "packages": {
+      "python-flint": "0.9.0",
+      "mpmath": "1.3.0",
+      "sympy": "1.14.0"
+    }
+  },
+  "bundle_sha256": "310dba8a4db2e4964dc456dea3d3bced85b5d0b6e38ded0285bebd3b828e7f07",
+  "inputs_unchanged": true,
+  "isolation": "21-file isolated copy; existing pinned Python environment; no harness or generator files; not a fresh OS/package install"
+}

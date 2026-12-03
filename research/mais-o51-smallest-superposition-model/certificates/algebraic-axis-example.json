@@ -1,0 +1,6 @@
+{
+  "schema": "mais-algebraic-axis-v1",
+  "root": {"polynomial": ["1", "0", "-2"], "interval": ["1", "2"]},
+  "parameters": {"S": ["1/2", "0"], "I": ["1", "0"], "lambda": ["1/12", "-1/24"]},
+  "minimum": ["1/12", "-1/24"]
+}

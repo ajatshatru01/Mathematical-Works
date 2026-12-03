@@ -1,0 +1,21 @@
+{
+  "status": "EXACT_COMPUTATIONAL_CERTIFICATE",
+  "polynomial": "910*c**4 - 2020*c**3 + 1401*c**2 - 220*c + 10",
+  "interval": [
+    "1/10",
+    "1"
+  ],
+  "sturm_chain": [
+    "c**4 - 202*c**3/91 + 1401*c**2/910 - 22*c/91 + 1/91",
+    "4*c**3 - 606*c**2/91 + 1401*c/455 - 22/91",
+    "6381*c**2/41405 - 81441*c/331240 + 747/33124",
+    "808731/4021448 - 82462401*c/40214480",
+    "124431644016/1576417065566161"
+  ],
+  "endpoint_variations": [
+    2,
+    2
+  ],
+  "conclusion": "At S=1/2,I=1, any opposite-sign global candidate with a fully active output has objective >3/32, so cannot minimize at lambda=1/100.",
+  "scope": "Bias-stationary fully active output; argument includes its boundary."
+}

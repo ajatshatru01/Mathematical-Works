@@ -1,0 +1,51 @@
+{
+  "status": "verified",
+  "scope": "whole subthreshold ray",
+  "S": "3/5",
+  "I": "9/10",
+  "panel_exclusion_leaves": [
+    85,
+    74,
+    72,
+    75,
+    74,
+    70,
+    75,
+    72,
+    72,
+    83,
+    65,
+    65,
+    61,
+    65,
+    63,
+    65,
+    64,
+    73,
+    79,
+    85,
+    82,
+    80,
+    84,
+    103,
+    86,
+    93,
+    100
+  ],
+  "total_exclusion_leaves": 2065,
+  "python": "3.13.4",
+  "versions": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "core_input_hashes": {
+    "certificates/unequal-three-fifths-ray.json": "c5b38b95bdb81b310f63ebdd0c8ce6fef25b22842cda599b7f60c5ab0e2e3af4",
+    "experiments/check_unequal_three_fifths_ray.py": "73c57bdb08f8aa9db42963e345defe636ef509ecd266ebb298fd682b7d1fa03c",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_unequal_three_fifths_threshold.py": "c8afe1f23f51cb0aef7d02847305784fb636717268a793c001f6a06d136bd320"
+  },
+  "note": "Core hashes only, not a standalone export manifest. Threshold proof replayed; negative controls and independent integration passed."
+}

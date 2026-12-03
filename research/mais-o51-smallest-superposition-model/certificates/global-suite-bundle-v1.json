@@ -1,0 +1,415 @@
+{
+  "schema": "mais-certificate-bundle-v1",
+  "checker": "experiments/replay_global_suite.py",
+  "packages": {
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0"
+  },
+  "files": [
+    {
+      "path": "REPRODUCIBILITY.md",
+      "sha256": "ceb01c76563083967e151a41c47fddf17e064d114ca713b3fd9269a662c272fe"
+    },
+    {
+      "path": "algebraic/chamber_kernels.py",
+      "sha256": "f83665d9e04241211750a4437b2aa8b5238224ca00ba40aec25e7eb382fab9ae"
+    },
+    {
+      "path": "algebraic/exact_elim.py",
+      "sha256": "0c3460758c44844ae5b269933d3f9c75466f593beee7f88affde223653906913"
+    },
+    {
+      "path": "algebraic/unified_loss.py",
+      "sha256": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+    },
+    {
+      "path": "certificates/algebraic-axis-example.json",
+      "sha256": "62049961d20d6b6951282ba54ac477a3b2b99d3492860bed97dd72c6bf268f1a"
+    },
+    {
+      "path": "certificates/asymmetric-fifth-bundle-v1.json",
+      "sha256": "93df1e5865f7c79ca62009d33ae706c48ea1526c827fb13acfedffb47d9f50e4"
+    },
+    {
+      "path": "certificates/asymmetric-fifth-cover.json",
+      "sha256": "02317cd89bf20186f31bb21e75a3992d564901b9f77edb21a794f80b83d4bead"
+    },
+    {
+      "path": "certificates/asymmetric-fifth-root-box.json",
+      "sha256": "fe810b8d1ea8873691c412fc25ee916a8deb8fc56dea1efdd51f34470c371c02"
+    },
+    {
+      "path": "certificates/axis-family-example.json",
+      "sha256": "8d25142a1f9b263f0893e9817f77b32b0af8f9d2a700665a4579c0823dfbfeb6"
+    },
+    {
+      "path": "certificates/coexistence-tail-positivity.json",
+      "sha256": "39d913eab475f73bea7d6e6faa045bb9fc889903090e242d8298bf59e41f5e2b"
+    },
+    {
+      "path": "certificates/coexistence-three-fifths-bundle-v1.json",
+      "sha256": "773374d13d4591dafed44078bb2b240d9c524491fca5d044e11c970f3dfe9f22"
+    },
+    {
+      "path": "certificates/coexistence-three-fifths-cover.json",
+      "sha256": "822d2565d443c44e725e467a00128319162c1a24c6184e91fd52bf360b298521"
+    },
+    {
+      "path": "certificates/exact-tie-three-fifths.json",
+      "sha256": "48fe8e97422809447089c86074ae5d200e4ec1dd2bf0394024563526aafa0425"
+    },
+    {
+      "path": "certificates/milestone2-bundle-v2.json",
+      "sha256": "2772bfe7a0bdfc574d44190cc4782c64fd57a8685103dedf1dc78c2b5a0980d3"
+    },
+    {
+      "path": "certificates/symmetric-half-1-001.json",
+      "sha256": "b5806d22087db220b9e001e1b6fdc6ee0a48c60170bd6ec924003eabbd839aae"
+    },
+    {
+      "path": "certificates/target-bias-cover.json",
+      "sha256": "3831d0545c840d1421ee91178e3dcd8863adf15368fdf2406cb371c5a673623f"
+    },
+    {
+      "path": "certificates/target-scalar-cover.json",
+      "sha256": "12da579d1ddece4ebddff12cd64e9c2bd66c69778e9a4091fb361c3b0235b8b3"
+    },
+    {
+      "path": "certificates/third-3987-bundle-v1.json",
+      "sha256": "b7db4eb037bef35a3dbff6a2c50c01fbb75d88a6e6f3b55a99c4967fd8f2a9bd"
+    },
+    {
+      "path": "certificates/third-3987-cover.json",
+      "sha256": "2e201cda6f7519738c86df21c63091ce4c6970aec280a0cc22951fbbc9c474d8"
+    },
+    {
+      "path": "certificates/third-3987-root-box.json",
+      "sha256": "b85bb02c567d8b8e2099017cb39b7b04b73216f290e6926ee262fba79f887530"
+    },
+    {
+      "path": "certificates/unequal-four-fifths-bundle-v1.json",
+      "sha256": "da26d08457373a1eddfd1b1cf98ce8905cf564c878ac269e1de59b8d241c5261"
+    },
+    {
+      "path": "certificates/unequal-four-fifths-cover.json",
+      "sha256": "85a348c40941e97496b1982170eba3446ccdd852bf158bf0ef5a7ed4682d30a2"
+    },
+    {
+      "path": "certificates/unequal-four-fifths-root-box.json",
+      "sha256": "ad41be4dec21b280766c2cd6eeb56ac73cedd93490a47c33efdd38b4f5546fc8"
+    },
+    {
+      "path": "experiments/algebraic_candidates.py",
+      "sha256": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f"
+    },
+    {
+      "path": "experiments/certify_positive_bias_structure.py",
+      "sha256": "a7b3945c24c62790516d6a424ec2744c553e10ad750794296b8154050fcd07a2"
+    },
+    {
+      "path": "experiments/certify_target_local_minimum.py",
+      "sha256": "a289c5262d502f93b3d68efd46fd15320de45f40a09e6af63163eda851466770"
+    },
+    {
+      "path": "experiments/check_asymmetric_cover.py",
+      "sha256": "0bb898d6d32b9b001b5f5800f171030543d2505c496ff36df5be2d1429cb87da"
+    },
+    {
+      "path": "experiments/check_axis_family.py",
+      "sha256": "104ef1abd7de1a6c3a9f203e04b4f04e19f537a8f63bb2f57dc8f35fd4cb6ce2"
+    },
+    {
+      "path": "experiments/check_coexistence_cover.py",
+      "sha256": "bebc5643329e312d5849a84953462bc49e3ebb59580c35d3ea3409ddbe9eda20"
+    },
+    {
+      "path": "experiments/check_coexistence_tail.py",
+      "sha256": "ae47d695c9a62fab7d7267ba56c804ff22cf612a176208da5642512176a88964"
+    },
+    {
+      "path": "experiments/check_exact_tie.py",
+      "sha256": "09b96dd580854afb08a880619f4c7074e0a129d3e6ded1d4c1f10f148ff7043b"
+    },
+    {
+      "path": "experiments/check_fully_active_lifts.py",
+      "sha256": "d4107a530b7d0c92b5e441a2406fc76f80a639bcdbaf1ec261db8c8ecf9ff631"
+    },
+    {
+      "path": "experiments/check_global_algebraic_certificate.py",
+      "sha256": "a13743d99a540a23f65d8f3cbeee2a7ced09c2063b849d8523f93a2263943759"
+    },
+    {
+      "path": "experiments/check_global_certificate.py",
+      "sha256": "a0515ed9969ac4a7fb284efbb652590d79af7df874e1e165c0826df1c74feff3"
+    },
+    {
+      "path": "experiments/check_symmetric_certificate.py",
+      "sha256": "376d6f3cd33d01d5ebf0088b0e0d54608535b89607da2ba1aae9dd4d6539c18c"
+    },
+    {
+      "path": "experiments/check_target_bias_cover.py",
+      "sha256": "9d69a060e0d7406df1889e3daaba822820433d667d49dbd99796a42e69c8843d"
+    },
+    {
+      "path": "experiments/check_target_cover.py",
+      "sha256": "f4e1fa349c1d0031ef96c88588763b8febf2d703dd13a04e4b753b268d43bbc0"
+    },
+    {
+      "path": "experiments/check_third_cover.py",
+      "sha256": "8d96a1477ac7227cfe1edcc1b14ccd6f908bd6e484b5e365ebed487c7ababf58"
+    },
+    {
+      "path": "experiments/check_unequal_cover.py",
+      "sha256": "37526639a76f677ca7cd727944a54aa942cbe5dc595c86d3ff04c9111537e167"
+    },
+    {
+      "path": "experiments/replay_certificate_rules.py",
+      "sha256": "a44c5a2b7a0f1661773e3d731657ca110cbd1e2a337645c360d79f5a349487ef"
+    },
+    {
+      "path": "experiments/replay_global_suite.py",
+      "sha256": "75c55365076f3bbf29fc4d1a449f24fdb0d85b0d14091c5b8566b80a869d4907"
+    },
+    {
+      "path": "experiments/replay_milestone2.py",
+      "sha256": "2cb19eb35ad880d0ca406c822211359d3cd9d7572e6c3271266b096be35e4bc2"
+    },
+    {
+      "path": "experiments/reproduce_asymmetric.py",
+      "sha256": "df0f18e90bc667a6283b31a3203bf7116cb78519920072212d6303b9312266bb"
+    },
+    {
+      "path": "experiments/reproduce_certificate.py",
+      "sha256": "b6e0dacec49214b09e4dfcf6e3bc879ab8be90ff1ac3e8b2a3bbf3ed271475fe"
+    },
+    {
+      "path": "experiments/reproduce_coexistence.py",
+      "sha256": "81c9505f6f3458c2b234874a37360429009d877cab831272ea7a8a269f979c9f"
+    },
+    {
+      "path": "experiments/reproduce_third.py",
+      "sha256": "d33125d882ff6fbde75681506fba978dcbbeccffb038a3006a9f108f89f2cfbc"
+    },
+    {
+      "path": "experiments/reproduce_unequal.py",
+      "sha256": "76704f34a5fa648322e1afa32825a7365a4ed3d439032cdb046ae585d4eda896"
+    },
+    {
+      "path": "experiments/test_algebraic_axis.py",
+      "sha256": "b639d5c3cc1383b666b627efd0b6ef9619334a4651767733283a2f739e31c5a6"
+    },
+    {
+      "path": "experiments/test_algebraic_coverage.py",
+      "sha256": "bd4e0d18dad74bd3dfce1953cd09f3ec05025469228d82d86cef205b89a60744"
+    },
+    {
+      "path": "experiments/test_asymmetric_cover.py",
+      "sha256": "baeb6a132bf78fcdba9016582a86826508024c4f34fd1b24cb87b31c6bccbbd0"
+    },
+    {
+      "path": "experiments/test_asymmetric_root_box.py",
+      "sha256": "4882c1b265d3d4ff5e161247a9aff233fd39f5af7cb3820013db0d3251897ddd"
+    },
+    {
+      "path": "experiments/test_axis_family.py",
+      "sha256": "1550f17de71da9ffe4d6346075999d3b23f0fdb798ce6bab2a17b149ba116225"
+    },
+    {
+      "path": "experiments/test_coexistence_cover.py",
+      "sha256": "b2e4e274496fa76090c973ba5b518db81a0dea8a424a4e0ad31cfeb2e31698ff"
+    },
+    {
+      "path": "experiments/test_coexistence_tail.py",
+      "sha256": "193ef3f88f85c34d8cb5f017387f975f7ba5fa76ea8206b09f06162cc5ed5ce3"
+    },
+    {
+      "path": "experiments/test_exact_certificate_rules.py",
+      "sha256": "0a9e7241c740e80333c84f3ae668431e625cd2ea2c8e46832c043403bb5d65e7"
+    },
+    {
+      "path": "experiments/test_exact_tie.py",
+      "sha256": "958671982967e6875e8326e4e1205af91e418b51fde1f3efee366c8f1a83a7ff"
+    },
+    {
+      "path": "experiments/test_global_replay_guards.py",
+      "sha256": "ccf9ac93d7e0f2ab9ede580d7bc47f76974224d600b6289855fe73fe835bbcf3"
+    },
+    {
+      "path": "experiments/test_mais_global_replay.py",
+      "sha256": "5273b4d60a946d27951d5202979a84839a689fdd87e32054fe5d52537358fc96"
+    },
+    {
+      "path": "experiments/test_reproducibility.py",
+      "sha256": "f930d4b0aec81cc76b93b949dae288b7a67cc9c65bb3d4bf14ac3507d516e501"
+    },
+    {
+      "path": "experiments/test_singular_replay.py",
+      "sha256": "5c654b60c2693f60b0e57bb7dd8c7bd554b14be4f8c57ccda4d5aedeea595321"
+    },
+    {
+      "path": "experiments/test_target_replay_rules.py",
+      "sha256": "64bf6307a1360620cb2fb3386cad4573cabe0689325b9213b81bd5f9e7f7ca0e"
+    },
+    {
+      "path": "experiments/test_third_cover.py",
+      "sha256": "aebb2940e996dff6eed3934d81cf4962432dca670ac9571c3c2918f97d8d6fc1"
+    },
+    {
+      "path": "experiments/test_third_root_box.py",
+      "sha256": "8812c5ca2875a07b085991966673528fa278af088cccb88ca5b64b6ef5a373e2"
+    },
+    {
+      "path": "experiments/test_unequal_cover.py",
+      "sha256": "9533d02fb68f16d997860f234156f29e0c391bee89ff7ba74136b304b62a4a1e"
+    },
+    {
+      "path": "experiments/test_unequal_root_box.py",
+      "sha256": "fa3f04e6ad011d3d7cb5210ca07c006c82ebcaaa6e1eb9992b974739f38fd8d6"
+    },
+    {
+      "path": "experiments/verify_asymmetric_kernel.py",
+      "sha256": "201724b2fe2726c1c847b59e69c42e4d7293c95eec21f1edc91e9a62fcfee469"
+    },
+    {
+      "path": "experiments/verify_asymmetric_window.py",
+      "sha256": "f68e895d2081f286b83dd7d1649c72b736bd8304261ca73fc8477f85efa3e685"
+    },
+    {
+      "path": "experiments/verify_coexistence_kernel.py",
+      "sha256": "aec4b1f704006b1b284d4100cc83fece0a29e36b9784d3c8f04ec9e9551e540d"
+    },
+    {
+      "path": "experiments/verify_coexistence_window.py",
+      "sha256": "cea12939220227d77a16efe9fd9cbbf4c138e5d51ee45762dbd9a40465383d1a"
+    },
+    {
+      "path": "experiments/verify_target_search_window.py",
+      "sha256": "7dba633b1fcbe2c09bd1f65a43f8412b22bd0a9a1089ba5a177cd3f5211f2255"
+    },
+    {
+      "path": "experiments/verify_third_kernel.py",
+      "sha256": "fff9fff7ae62648514b7a0c9f4bf38d7f4847b9067895662e73af6747cf52094"
+    },
+    {
+      "path": "experiments/verify_third_window.py",
+      "sha256": "4ebf330c29b05fccd8c8b31da5baf3cb4b5c1b6ca6986c030bbf5e743d2868c0"
+    },
+    {
+      "path": "experiments/verify_unequal_kernel.py",
+      "sha256": "ca02093cafa6369e57f32af4fe6493e86afa182265777c8bc2c66192d19e7d26"
+    },
+    {
+      "path": "experiments/verify_unequal_window.py",
+      "sha256": "4966fdaab021927d0a20130c3bd83da3ea9377e269b9baf1e8775d8b14036bff"
+    },
+    {
+      "path": "requirements-replay.txt",
+      "sha256": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+    },
+    {
+      "path": "results/asymmetric-fifth-independent-proof.md",
+      "sha256": "6207fa968627d232a865c4d098cd73feac1e1119722721a14cb90f571724765f"
+    },
+    {
+      "path": "results/coexistence-small-interference-proof.md",
+      "sha256": "e13a7d20f25a5cb25f844f51346e6f10f7d3eea03a1de66e23ac75b26919248f"
+    },
+    {
+      "path": "results/coexistence-three-fifths-independent-proof.md",
+      "sha256": "2b7e9aed208a068fa36014ca6910981729038173e2931a21e302d2492dad1a03"
+    },
+    {
+      "path": "results/directive-foundations-2026-11-28.md",
+      "sha256": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69"
+    },
+    {
+      "path": "results/exact-coverage-and-lifts.md",
+      "sha256": "181a9c9f978755ab0bac79e7bdaeae52c0cc711022ba23cc2bf05e4a4ddf8f66"
+    },
+    {
+      "path": "results/exhaustive-algebraic-reduction.md",
+      "sha256": "ee5bcf268e1812e9b7cd5e737bf0cd1f9095dd61bbb28047e9f915382734f3ba"
+    },
+    {
+      "path": "results/milestone-1-independent-proof.md",
+      "sha256": "04ee577a630504333883ffb673669c2583e557327e9e2137852915f24d7c208a"
+    },
+    {
+      "path": "results/milestone-2-audit.md",
+      "sha256": "8ca01de5fce4dbf24015401b648eed90670576cbd448b573d0739dc8439f334d"
+    },
+    {
+      "path": "results/positive-sign-bias-structure.md",
+      "sha256": "dadb238ea1d739f6b639b4b826d6e3e64f6da06bb47eb7a891bdb474e39b533c"
+    },
+    {
+      "path": "results/regularization-geometry.md",
+      "sha256": "152afdd6f07d5cd59c5d8fd0e40f79c35ce594909f7ff7379a4f52f5b70a7347"
+    },
+    {
+      "path": "results/scalar-reduction-theorems.md",
+      "sha256": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5"
+    },
+    {
+      "path": "results/third-3987-independent-proof.md",
+      "sha256": "0fdfabb20ab541d96b3fa19f74415ed999b866d11bf3b2d2ffef10c89946f8f6"
+    },
+    {
+      "path": "results/unequal-four-fifths-independent-proof.md",
+      "sha256": "a060da39cc15851b1da24035f3bcae8f26d5270faa28b1c60b50af48c541bf28"
+    },
+    {
+      "path": "solver/algebraic_core.py",
+      "sha256": "573d765549f19154ebd40478ddba46a7fa19b02802b565921e3abe65019934fc"
+    },
+    {
+      "path": "solver/algebraic_coverage.py",
+      "sha256": "91baa1878c858d9ff797b2ecf8d35b317f9679796cea58ddac8a5272eae94320"
+    },
+    {
+      "path": "solver/asymmetric_replay_kernel.py",
+      "sha256": "eaffc987041b951fa90f0f248c41b10d2ce501816da674b6f4763219afa48c94"
+    },
+    {
+      "path": "solver/bias_roots.py",
+      "sha256": "c2b3ecbf664f4fe9dcca4a51fc207e2ddb61e11b38e31211d7ba50456db503f9"
+    },
+    {
+      "path": "solver/coexistence_replay_kernel.py",
+      "sha256": "c7ebf1bdd80161d899b523709b0ed4951fa36f1f0395c03c0117d00751387461"
+    },
+    {
+      "path": "solver/exact_certificate_rules.py",
+      "sha256": "094dfb56d3bc83ae2cef3081a7c4d150b1403bd5cac92f6360d49b49a806369f"
+    },
+    {
+      "path": "solver/interval_stationary_replay.py",
+      "sha256": "714cff45939204ccf28342abb5b4c2a66c78e668811fc5500cadb47bdaf29b0d"
+    },
+    {
+      "path": "solver/mais_global_replay.py",
+      "sha256": "15ed0b986d79419ea47bd70fc26b3a77c1c3bcbee3ddfaa877a302b62fb0c968"
+    },
+    {
+      "path": "solver/rational_bernstein.py",
+      "sha256": "19680abb283076c77cffda7d21edbdc9bf1aaf8897fac5a10a3717eeadd3413f"
+    },
+    {
+      "path": "solver/rational_interval.py",
+      "sha256": "109b89267a7826b1ce8abdacedcbb014afcb01e1c100f1dbd185859b930f83ff"
+    },
+    {
+      "path": "solver/target_replay_kernel.py",
+      "sha256": "4d33821a1a89f317ddc776579f64a1c60b6007744511d00de1ec0cc4170e8f0b"
+    },
+    {
+      "path": "solver/third_replay_kernel.py",
+      "sha256": "31f9224b17c1967c3a26432e69ca7d29be1cb0f66b474867bcc8c604792693ad"
+    },
+    {
+      "path": "solver/unequal_replay_kernel.py",
+      "sha256": "d2e09156def369c1f620d1c5b9e95283612de316023384f076e359f113db388c"
+    }
+  ]
+}

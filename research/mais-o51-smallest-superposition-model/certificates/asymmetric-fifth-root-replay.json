@@ -1,0 +1,29 @@
+{
+  "root_existence_verified": true,
+  "root_uniqueness_in_box_verified": true,
+  "strict_local_minimum_verified": true,
+  "global_optimality_verified": false,
+  "parameters": {
+    "S": "1/5",
+    "I": "1",
+    "lambda": "1/200"
+  },
+  "chambers": [
+    "++-+",
+    "++++"
+  ],
+  "precision_decimal_digits": 100,
+  "objective_interval": "[0.1065926 +/- 4.04e-8]",
+  "contraction_row_bounds": [
+    "[+/- 3.57e-6]",
+    "[+/- 1.17e-5]",
+    "[+/- 5.72e-6]",
+    "[+/- 2.71e-6]"
+  ],
+  "hessian_leading_minors": [
+    "[0.5164532 +/- 5.36e-8]",
+    "[0.1215079 +/- 7.32e-8]",
+    "[0.029759 +/- 5.58e-7]",
+    "[0.006370 +/- 5.27e-7]"
+  ]
+}

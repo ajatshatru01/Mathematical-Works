@@ -1,0 +1,108 @@
+{
+  "status": "EXACT_REPLAY_PASSED",
+  "five_fixed_global_certificates_verified": true,
+  "inputs_unchanged": true,
+  "results": [
+    {
+      "params": [
+        "1/2",
+        "1",
+        "1/100"
+      ],
+      "weight_configurations": 2,
+      "global_optimality_verified": true,
+      "counts": {
+        "scalar": 306,
+        "loss": 18172,
+        "outside_orientation": 628,
+        "gradient": 15130,
+        "local": 265,
+        "positive_bias_cover": 589
+      },
+      "report": "milestone2-replay.json",
+      "report_sha256": "03c2adadb26721a2db4389f854f081d60bbaf344ef7a8c07214dd19a452faada"
+    },
+    {
+      "params": [
+        "1/5",
+        "1",
+        "1/200"
+      ],
+      "weight_configurations": 4,
+      "global_optimality_verified": true,
+      "counts": {
+        "scalar": 438,
+        "outside_orientation": 262,
+        "loss": 27162,
+        "positive_bias_cover": 118,
+        "linear_gradient": 511,
+        "local": 2
+      },
+      "report": "asymmetric-fifth-replay.json",
+      "report_sha256": "252e967ad19c50ae83311ad0077b386d7477eee726812379692dfee967e58720"
+    },
+    {
+      "params": [
+        "1/3",
+        "1",
+        "3987/1000000"
+      ],
+      "weight_configurations": 4,
+      "global_optimality_verified": true,
+      "counts": {
+        "scalar": 414,
+        "outside_orientation": 504,
+        "linear_gradient": 3980,
+        "loss": 41912,
+        "positive_bias_cover": 248,
+        "gradient": 289,
+        "local": 1
+      },
+      "report": "third-3987-replay.json",
+      "report_sha256": "b69c302d54f3287dc07c8b300ae5e17814b8c377d613a24e9f64d9d4393058c4"
+    },
+    {
+      "params": [
+        "4/5",
+        "5",
+        "1/100"
+      ],
+      "weight_configurations": 2,
+      "global_optimality_verified": true,
+      "counts": {
+        "scalar": 1134,
+        "positive_bias_cover": 650,
+        "loss": 37315,
+        "gradient": 6474,
+        "linear_gradient": 3481,
+        "local": 4
+      },
+      "report": "unequal-four-fifths-replay.json",
+      "report_sha256": "af1c6dc3557a0f47d85816ac7d460fe341677a4119300f320d88cdb1b914439f"
+    },
+    {
+      "params": [
+        "3/5",
+        "1",
+        "exact-tie-three-fifths"
+      ],
+      "weight_configurations": 6,
+      "global_optimality_verified": true,
+      "counts": {
+        "scalar": 1045,
+        "outside_orientation": 395,
+        "loss": 48165,
+        "linear_gradient": 1569,
+        "gradient": 137,
+        "local": 2
+      },
+      "report": "coexistence-three-fifths-replay.json",
+      "report_sha256": "f74f5de274a4dc2a7acb5a9ee00216f8fef2de5259935a2ff32668ebcc751067"
+    }
+  ],
+  "elapsed_seconds": 741.3294390999945,
+  "bundle_sha256": "c6d6e1820d6331d7a6375cfb1d62e9a656ab5c0ada950f24bf00f0fb73695b0e",
+  "full_phase_diagram_verified": false,
+  "general_certificate_generation_complete": false,
+  "scope": "Five fixed-parameter global reports; exact axis families and supporting algebraic rules. No uniform phase-diagram claim."
+}

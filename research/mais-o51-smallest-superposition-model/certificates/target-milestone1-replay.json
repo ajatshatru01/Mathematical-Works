@@ -1,0 +1,21 @@
+{
+  "status": "EXACT_COMPUTATIONAL_CERTIFICATE",
+  "global_optimality_verified": true,
+  "params": [
+    "1/2",
+    "1",
+    "1/100"
+  ],
+  "minimizer_orbits": 1,
+  "weight_configurations": 2,
+  "counts": {
+    "scalar": 306,
+    "loss": 18172,
+    "outside_orientation": 628,
+    "gradient": 15130,
+    "local": 265,
+    "positive_bias_cover": 589
+  },
+  "elapsed_seconds": 112.21357090002857,
+  "proof": "T40, exact scalar cover, complete bias-bracket cover, strict convexity and exact algebraic stationary point"
+}

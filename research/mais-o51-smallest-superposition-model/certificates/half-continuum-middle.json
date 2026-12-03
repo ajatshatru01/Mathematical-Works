@@ -1,0 +1,21 @@
+{
+  "certified": true,
+  "t_interval": [
+    0.025,
+    0.638
+  ],
+  "lam_sym": "[0.0232982593200000000000000000000000000000000000000000000000000 +/- 2.80e-63]",
+  "sectors": {
+    "-1": {
+      "pruned_minkowski": 3198,
+      "pruned_taylor": 2807,
+      "min_gap_above_v": 6.503704341457526e-10
+    },
+    "1": {
+      "pruned_minkowski": 499,
+      "pruned_taylor": 596,
+      "min_gap_above_v": 2.637689637316548e-07
+    }
+  },
+  "elapsed_seconds": 171.02481319999788
+}

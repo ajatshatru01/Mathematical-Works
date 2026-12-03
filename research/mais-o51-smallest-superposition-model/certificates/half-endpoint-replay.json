@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "parameters": [
+    "1/2",
+    "1",
+    "5*sqrt(10)/48-235/768"
+  ],
+  "axis_only": true,
+  "counts": {
+    "scalar": 621,
+    "outside_orientation": 296,
+    "loss": 30939,
+    "linear_gradient": 1067,
+    "positive_bias_cover": 64,
+    "gradient": 113
+  }
+}

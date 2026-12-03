@@ -1,0 +1,50 @@
+{
+  "status": "EXACT_COMPUTATIONAL_CERTIFICATE",
+  "global_optimality_verified": true,
+  "params": [
+    "1/5",
+    "1",
+    "1/200"
+  ],
+  "minimizer_orbits": 1,
+  "weight_configurations": 4,
+  "candidate": {
+    "root_existence_verified": true,
+    "root_uniqueness_in_box_verified": true,
+    "strict_local_minimum_verified": true,
+    "global_optimality_verified": false,
+    "parameters": {
+      "S": "1/5",
+      "I": "1",
+      "lambda": "1/200"
+    },
+    "chambers": [
+      "++-+",
+      "++++"
+    ],
+    "precision_decimal_digits": 100,
+    "objective_interval": "[0.1065926 +/- 4.04e-8]",
+    "contraction_row_bounds": [
+      "[+/- 3.57e-6]",
+      "[+/- 1.17e-5]",
+      "[+/- 5.72e-6]",
+      "[+/- 2.71e-6]"
+    ],
+    "hessian_leading_minors": [
+      "[0.5164532 +/- 5.36e-8]",
+      "[0.1215079 +/- 7.32e-8]",
+      "[0.029759 +/- 5.58e-7]",
+      "[0.006370 +/- 5.27e-7]"
+    ]
+  },
+  "counts": {
+    "scalar": 438,
+    "outside_orientation": 262,
+    "loss": 27162,
+    "positive_bias_cover": 118,
+    "linear_gradient": 511,
+    "local": 2
+  },
+  "elapsed_seconds": 50.019290899974294,
+  "proof": "Exact compact window, complete two-sign cover, strict convexity and independently certified stationary root"
+}

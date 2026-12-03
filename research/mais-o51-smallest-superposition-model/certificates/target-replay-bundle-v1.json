@@ -1,0 +1,96 @@
+{
+  "schema": "mais-certificate-bundle-v1",
+  "files": [
+    {
+      "path": "requirements-replay.txt",
+      "sha256": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "sha256": "ceb01c76563083967e151a41c47fddf17e064d114ca713b3fd9269a662c272fe"
+    },
+    {
+      "path": "results/milestone-1-independent-proof.md",
+      "sha256": "04ee577a630504333883ffb673669c2583e557327e9e2137852915f24d7c208a"
+    },
+    {
+      "path": "certificates/target-bias-cover.json",
+      "sha256": "3831d0545c840d1421ee91178e3dcd8863adf15368fdf2406cb371c5a673623f"
+    },
+    {
+      "path": "certificates/target-scalar-cover.json",
+      "sha256": "12da579d1ddece4ebddff12cd64e9c2bd66c69778e9a4091fb361c3b0235b8b3"
+    },
+    {
+      "path": "certificates/symmetric-half-1-001.json",
+      "sha256": "b5806d22087db220b9e001e1b6fdc6ee0a48c60170bd6ec924003eabbd839aae"
+    },
+    {
+      "path": "experiments/reproduce_certificate.py",
+      "sha256": "b6e0dacec49214b09e4dfcf6e3bc879ab8be90ff1ac3e8b2a3bbf3ed271475fe"
+    },
+    {
+      "path": "experiments/test_reproducibility.py",
+      "sha256": "f930d4b0aec81cc76b93b949dae288b7a67cc9c65bb3d4bf14ac3507d516e501"
+    },
+    {
+      "path": "experiments/check_target_bias_cover.py",
+      "sha256": "9d69a060e0d7406df1889e3daaba822820433d667d49dbd99796a42e69c8843d"
+    },
+    {
+      "path": "experiments/check_target_cover.py",
+      "sha256": "f4e1fa349c1d0031ef96c88588763b8febf2d703dd13a04e4b753b268d43bbc0"
+    },
+    {
+      "path": "experiments/check_symmetric_certificate.py",
+      "sha256": "376d6f3cd33d01d5ebf0088b0e0d54608535b89607da2ba1aae9dd4d6539c18c"
+    },
+    {
+      "path": "experiments/certify_target_local_minimum.py",
+      "sha256": "a289c5262d502f93b3d68efd46fd15320de45f40a09e6af63163eda851466770"
+    },
+    {
+      "path": "experiments/verify_target_search_window.py",
+      "sha256": "7dba633b1fcbe2c09bd1f65a43f8412b22bd0a9a1089ba5a177cd3f5211f2255"
+    },
+    {
+      "path": "experiments/certify_positive_bias_structure.py",
+      "sha256": "a7b3945c24c62790516d6a424ec2744c553e10ad750794296b8154050fcd07a2"
+    },
+    {
+      "path": "experiments/algebraic_candidates.py",
+      "sha256": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f"
+    },
+    {
+      "path": "solver/target_replay_kernel.py",
+      "sha256": "4d33821a1a89f317ddc776579f64a1c60b6007744511d00de1ec0cc4170e8f0b"
+    },
+    {
+      "path": "solver/rational_interval.py",
+      "sha256": "109b89267a7826b1ce8abdacedcbb014afcb01e1c100f1dbd185859b930f83ff"
+    },
+    {
+      "path": "solver/bias_roots.py",
+      "sha256": "c2b3ecbf664f4fe9dcca4a51fc207e2ddb61e11b38e31211d7ba50456db503f9"
+    },
+    {
+      "path": "algebraic/chamber_kernels.py",
+      "sha256": "f83665d9e04241211750a4437b2aa8b5238224ca00ba40aec25e7eb382fab9ae"
+    },
+    {
+      "path": "algebraic/unified_loss.py",
+      "sha256": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+    }
+  ],
+  "packages": {
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "params": [
+    "1/2",
+    "1",
+    "1/100"
+  ],
+  "checker": "experiments/check_target_bias_cover.py"
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "mais-certificate-bundle-v1",
+  "checker": "experiments/reproduce_coexistence.py",
+  "params": [
+    "3/5",
+    "1",
+    "exact-tie-three-fifths"
+  ],
+  "packages": {
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0"
+  },
+  "files": [
+    {
+      "path": "requirements-replay.txt",
+      "sha256": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+    },
+    {
+      "path": "results/coexistence-three-fifths-independent-proof.md",
+      "sha256": "2b7e9aed208a068fa36014ca6910981729038173e2931a21e302d2492dad1a03"
+    },
+    {
+      "path": "results/scalar-reduction-theorems.md",
+      "sha256": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5"
+    },
+    {
+      "path": "results/positive-sign-bias-structure.md",
+      "sha256": "dadb238ea1d739f6b639b4b826d6e3e64f6da06bb47eb7a891bdb474e39b533c"
+    },
+    {
+      "path": "results/directive-foundations-2026-11-28.md",
+      "sha256": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69"
+    },
+    {
+      "path": "certificates/coexistence-three-fifths-cover.json",
+      "sha256": "822d2565d443c44e725e467a00128319162c1a24c6184e91fd52bf360b298521"
+    },
+    {
+      "path": "experiments/reproduce_certificate.py",
+      "sha256": "b6e0dacec49214b09e4dfcf6e3bc879ab8be90ff1ac3e8b2a3bbf3ed271475fe"
+    },
+    {
+      "path": "experiments/reproduce_coexistence.py",
+      "sha256": "81c9505f6f3458c2b234874a37360429009d877cab831272ea7a8a269f979c9f"
+    },
+    {
+      "path": "experiments/check_coexistence_cover.py",
+      "sha256": "bebc5643329e312d5849a84953462bc49e3ebb59580c35d3ea3409ddbe9eda20"
+    },
+    {
+      "path": "experiments/verify_coexistence_window.py",
+      "sha256": "cea12939220227d77a16efe9fd9cbbf4c138e5d51ee45762dbd9a40465383d1a"
+    },
+    {
+      "path": "experiments/verify_coexistence_kernel.py",
+      "sha256": "aec4b1f704006b1b284d4100cc83fece0a29e36b9784d3c8f04ec9e9551e540d"
+    },
+    {
+      "path": "experiments/test_coexistence_cover.py",
+      "sha256": "b2e4e274496fa76090c973ba5b518db81a0dea8a424a4e0ad31cfeb2e31698ff"
+    },
+    {
+      "path": "solver/coexistence_replay_kernel.py",
+      "sha256": "c7ebf1bdd80161d899b523709b0ed4951fa36f1f0395c03c0117d00751387461"
+    },
+    {
+      "path": "solver/interval_stationary_replay.py",
+      "sha256": "714cff45939204ccf28342abb5b4c2a66c78e668811fc5500cadb47bdaf29b0d"
+    },
+    {
+      "path": "algebraic/chamber_kernels.py",
+      "sha256": "f83665d9e04241211750a4437b2aa8b5238224ca00ba40aec25e7eb382fab9ae"
+    },
+    {
+      "path": "algebraic/unified_loss.py",
+      "sha256": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+    },
+    {
+      "path": "certificates/exact-tie-three-fifths.json",
+      "sha256": "48fe8e97422809447089c86074ae5d200e4ec1dd2bf0394024563526aafa0425"
+    },
+    {
+      "path": "certificates/coexistence-tail-positivity.json",
+      "sha256": "39d913eab475f73bea7d6e6faa045bb9fc889903090e242d8298bf59e41f5e2b"
+    },
+    {
+      "path": "results/coexistence-small-interference-proof.md",
+      "sha256": "e13a7d20f25a5cb25f844f51346e6f10f7d3eea03a1de66e23ac75b26919248f"
+    },
+    {
+      "path": "experiments/test_coexistence_tail.py",
+      "sha256": "193ef3f88f85c34d8cb5f017387f975f7ba5fa76ea8206b09f06162cc5ed5ce3"
+    },
+    {
+      "path": "experiments/check_coexistence_tail.py",
+      "sha256": "ae47d695c9a62fab7d7267ba56c804ff22cf612a176208da5642512176a88964"
+    },
+    {
+      "path": "experiments/check_exact_tie.py",
+      "sha256": "09b96dd580854afb08a880619f4c7074e0a129d3e6ded1d4c1f10f148ff7043b"
+    },
+    {
+      "path": "experiments/check_axis_family.py",
+      "sha256": "104ef1abd7de1a6c3a9f203e04b4f04e19f537a8f63bb2f57dc8f35fd4cb6ce2"
+    },
+    {
+      "path": "solver/rational_interval.py",
+      "sha256": "109b89267a7826b1ce8abdacedcbb014afcb01e1c100f1dbd185859b930f83ff"
+    },
+    {
+      "path": "solver/rational_bernstein.py",
+      "sha256": "19680abb283076c77cffda7d21edbdc9bf1aaf8897fac5a10a3717eeadd3413f"
+    },
+    {
+      "path": "solver/exact_certificate_rules.py",
+      "sha256": "094dfb56d3bc83ae2cef3081a7c4d150b1403bd5cac92f6360d49b49a806369f"
+    }
+  ]
+}

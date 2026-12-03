@@ -1,0 +1,88 @@
+{
+  "schema": "mais-certificate-bundle-v1",
+  "checker": "experiments/reproduce_unequal.py",
+  "params": [
+    "4/5",
+    "5",
+    "1/100"
+  ],
+  "packages": {
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0"
+  },
+  "files": [
+    {
+      "path": "requirements-replay.txt",
+      "sha256": "54e8416c37be5f9e3cf392b68629354c5d91f8ca8f01c388f733899ba10fb1e3"
+    },
+    {
+      "path": "results/unequal-four-fifths-independent-proof.md",
+      "sha256": "a060da39cc15851b1da24035f3bcae8f26d5270faa28b1c60b50af48c541bf28"
+    },
+    {
+      "path": "results/scalar-reduction-theorems.md",
+      "sha256": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5"
+    },
+    {
+      "path": "results/positive-sign-bias-structure.md",
+      "sha256": "dadb238ea1d739f6b639b4b826d6e3e64f6da06bb47eb7a891bdb474e39b533c"
+    },
+    {
+      "path": "results/directive-foundations-2026-11-28.md",
+      "sha256": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69"
+    },
+    {
+      "path": "certificates/unequal-four-fifths-root-box.json",
+      "sha256": "ad41be4dec21b280766c2cd6eeb56ac73cedd93490a47c33efdd38b4f5546fc8"
+    },
+    {
+      "path": "certificates/unequal-four-fifths-cover.json",
+      "sha256": "85a348c40941e97496b1982170eba3446ccdd852bf158bf0ef5a7ed4682d30a2"
+    },
+    {
+      "path": "experiments/reproduce_certificate.py",
+      "sha256": "b6e0dacec49214b09e4dfcf6e3bc879ab8be90ff1ac3e8b2a3bbf3ed271475fe"
+    },
+    {
+      "path": "experiments/reproduce_unequal.py",
+      "sha256": "76704f34a5fa648322e1afa32825a7365a4ed3d439032cdb046ae585d4eda896"
+    },
+    {
+      "path": "experiments/check_unequal_cover.py",
+      "sha256": "37526639a76f677ca7cd727944a54aa942cbe5dc595c86d3ff04c9111537e167"
+    },
+    {
+      "path": "experiments/verify_unequal_window.py",
+      "sha256": "4966fdaab021927d0a20130c3bd83da3ea9377e269b9baf1e8775d8b14036bff"
+    },
+    {
+      "path": "experiments/verify_unequal_kernel.py",
+      "sha256": "ca02093cafa6369e57f32af4fe6493e86afa182265777c8bc2c66192d19e7d26"
+    },
+    {
+      "path": "experiments/test_unequal_root_box.py",
+      "sha256": "fa3f04e6ad011d3d7cb5210ca07c006c82ebcaaa6e1eb9992b974739f38fd8d6"
+    },
+    {
+      "path": "experiments/test_unequal_cover.py",
+      "sha256": "9533d02fb68f16d997860f234156f29e0c391bee89ff7ba74136b304b62a4a1e"
+    },
+    {
+      "path": "solver/unequal_replay_kernel.py",
+      "sha256": "d2e09156def369c1f620d1c5b9e95283612de316023384f076e359f113db388c"
+    },
+    {
+      "path": "solver/interval_stationary_replay.py",
+      "sha256": "714cff45939204ccf28342abb5b4c2a66c78e668811fc5500cadb47bdaf29b0d"
+    },
+    {
+      "path": "algebraic/chamber_kernels.py",
+      "sha256": "f83665d9e04241211750a4437b2aa8b5238224ca00ba40aec25e7eb382fab9ae"
+    },
+    {
+      "path": "algebraic/unified_loss.py",
+      "sha256": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+    }
+  ]
+}

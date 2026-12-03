@@ -1,0 +1,67 @@
+{
+  "status": "RULE_REPLAY_PASSED",
+  "tests_passed": 38,
+  "environment": {
+    "python": "3.13.4",
+    "packages": {
+      "sympy": "1.14.0",
+      "python-flint": "0.9.0",
+      "mpmath": "1.3.0"
+    }
+  },
+  "bundle_sha256": "c49cde851b81f20bf2d44fabe687e0c7a830113347d8e52ef3468edff783a706",
+  "inputs_unchanged": true,
+  "axis_family_example": {
+    "status": "VERIFIED_BY_T11",
+    "global_optimality_verified": true,
+    "params": [
+      "1/2",
+      "1",
+      "5/48"
+    ],
+    "axis_value": "5/48",
+    "minimizers": [
+      [
+        "-1",
+        "0",
+        "0",
+        "1/4"
+      ],
+      [
+        "0",
+        "-1",
+        "1/4",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "1/4",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "1/4"
+      ]
+    ],
+    "reason": "T11 bound, including equality, and exact axis classification"
+  },
+  "stationary_tie": {
+    "status": "EXACT_STATIONARY_TIE",
+    "exact_equality_verified": true,
+    "full_stationarity_verified": true,
+    "feasibility_verified": true,
+    "global_optimality_verified": false,
+    "lambda_interval": [
+      "157263125437795300374118362288528882919552857263958467725047957110450622450051971314407486184263455092503441687452681145635301962133642324276715995444297494957/4710310573087852006674022853050513228571009677119899467294004020648599925951853498270035339118815138344190321526652770740531524930771634457820722592491321702400",
+      "13288734099493702881613001613380690606702400606606350116913185354545008815884733198553830765973895110774699736037380059160023914475929711572499847313264065328041/398021243425923494563954931082768367814250317716631504986343339744806693742931620603817986155539879190084082169002159127574913856650203111685851059065516683852800"
+    ],
+    "axis_value": "7/75",
+    "reason": "Exhaustive exclusion of better competitors remains required"
+  },
+  "milestone_2_complete": false,
+  "remaining": "Exhaustive real coverage and certified lifts for interfaces and singular components",
+  "isolation": "22-file isolated copy; existing pinned Python environment; no harness; not a fresh package installation"
+}

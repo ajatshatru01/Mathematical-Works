@@ -1,0 +1,6 @@
+{
+  "symmetry_breaking_slope_at_half": "[0.11206377 +/- 6.10e-9]",
+  "disappearance_slope_at_three_fifths": "[0.084222147491237989974135285873693085397488 +/- 3.83e-43]",
+  "disappearance_slope_at_half_exact": "-197/128 + sqrt(10)/2",
+  "cubic_at_half_exact": "-2015/384 + 5*sqrt(10)/3"
+}

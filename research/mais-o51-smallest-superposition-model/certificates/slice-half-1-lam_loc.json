@@ -1,0 +1,72 @@
+{
+  "status": "AXIS_ONLY_OPTIMAL",
+  "certified": true,
+  "params": {
+    "S": "1/2",
+    "I": "1",
+    "lam": "-235/768 + 5*sqrt(10)/48"
+  },
+  "axis_value": "5/48",
+  "axis_interval": "[0.1041666666666666666666666666666666666666666666666666666666667 +/- 5.93e-62]",
+  "global_min_L_interval": "[0.1041666666666666666666666666666666666666666666666666666666667 +/- 5.93e-62]",
+  "t_cut": 0.015625,
+  "t_cut_route": "Rescaled small-t blow-up tail certification (L > axis on 0 < t <= t_tail)",
+  "proof_route": "Small-t tail certification + exhaustive sector pruning (no non-axis candidates <= axis)",
+  "global_minimizers": [
+    {
+      "type": "AXIS",
+      "w1": "1",
+      "w2": "0",
+      "b1": "0",
+      "b2": "1/4",
+      "b2_interval": "0.2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "type": "AXIS",
+      "w1": "-1",
+      "w2": "0",
+      "b1": "0",
+      "b2": "1/4",
+      "b2_interval": "0.2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "type": "AXIS",
+      "w1": "0",
+      "w2": "1",
+      "b1": "1/4",
+      "b1_interval": "0.2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "b2": "0"
+    },
+    {
+      "type": "AXIS",
+      "w1": "0",
+      "w2": "-1",
+      "b1": "1/4",
+      "b1_interval": "0.2500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "b2": "0"
+    }
+  ],
+  "sector_reports": [
+    {
+      "sign": 1,
+      "swap_coords": false,
+      "status": "CERTIFIED_SECTOR",
+      "stage1_pruned": 1461,
+      "stage1_kept": 485,
+      "stage2_iters": 6055,
+      "pruned_val": 3340,
+      "pruned_grad": 15
+    },
+    {
+      "sign": -1,
+      "swap_coords": false,
+      "status": "CERTIFIED_SECTOR",
+      "stage1_pruned": 1819,
+      "stage1_kept": 2755,
+      "stage2_iters": 10089,
+      "pruned_val": 6397,
+      "pruned_grad": 0
+    }
+  ],
+  "elapsed_seconds": 106.02260770002613
+}

@@ -1,0 +1,122 @@
+{
+  "scope": "Milestone 1 exact target proof and reproducibility sources",
+  "files": [
+    {
+      "path": "algebraic/chamber_kernels.py",
+      "sha256": "f83665d9e04241211750a4437b2aa8b5238224ca00ba40aec25e7eb382fab9ae"
+    },
+    {
+      "path": "algebraic/exact_elim.py",
+      "sha256": "6f9b87577e99d038df8c622dd8500a59066b67cc7fb62f01015297a838029d41"
+    },
+    {
+      "path": "algebraic/scale_reduction.py",
+      "sha256": "fe71b8606689480a41da7d427a9e08f9f572c0ae0377b2b8997b1c82fe17287a"
+    },
+    {
+      "path": "algebraic/unified_loss.py",
+      "sha256": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+    },
+    {
+      "path": "certificates/symmetric-half-1-001.json",
+      "sha256": "b5806d22087db220b9e001e1b6fdc6ee0a48c60170bd6ec924003eabbd839aae"
+    },
+    {
+      "path": "certificates/target-bias-cover.json",
+      "sha256": "3831d0545c840d1421ee91178e3dcd8863adf15368fdf2406cb371c5a673623f"
+    },
+    {
+      "path": "certificates/target-milestone1-replay.json",
+      "sha256": "5fb08e8941dbd92b751526fc75a9e5a244b06732fed46ac5a22f18980320a75f"
+    },
+    {
+      "path": "certificates/target-scalar-cover.json",
+      "sha256": "12da579d1ddece4ebddff12cd64e9c2bd66c69778e9a4091fb361c3b0235b8b3"
+    },
+    {
+      "path": "experiments/algebraic_candidates.py",
+      "sha256": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f"
+    },
+    {
+      "path": "experiments/build_target_bias_cover.py",
+      "sha256": "be15073ad597e7d4eb8a1eebebd4ad145944de501f33b02297ee542194d58f0a"
+    },
+    {
+      "path": "experiments/build_target_cover.py",
+      "sha256": "cc900d5e84e54ca5d0bbff474ab7e0ff0d20e2d0a403e0e41fc85c9139ba4f26"
+    },
+    {
+      "path": "experiments/certify_positive_bias_structure.py",
+      "sha256": "a7b3945c24c62790516d6a424ec2744c553e10ad750794296b8154050fcd07a2"
+    },
+    {
+      "path": "experiments/certify_target_local_minimum.py",
+      "sha256": "127790cbaf4845c95bed81d67ef484d02fcd9de6305060255478175932488511"
+    },
+    {
+      "path": "experiments/check_symmetric_certificate.py",
+      "sha256": "376d6f3cd33d01d5ebf0088b0e0d54608535b89607da2ba1aae9dd4d6539c18c"
+    },
+    {
+      "path": "experiments/check_target_bias_cover.py",
+      "sha256": "ba8dab82b8c991b57917bb28660c15cadde8c25c0499ecc5018a4fa46054ad9a"
+    },
+    {
+      "path": "experiments/check_target_cover.py",
+      "sha256": "f4e1fa349c1d0031ef96c88588763b8febf2d703dd13a04e4b753b268d43bbc0"
+    },
+    {
+      "path": "experiments/exact_objective.py",
+      "sha256": "8af47a9f7b5769ab419d11e1c7728fd7296ced1983fd942cce5d7cb81443ff18"
+    },
+    {
+      "path": "experiments/verify_target_replay_kernel.py",
+      "sha256": "cdeb939d83507e4549ea119c57f5b5560381992aa4013c6c664fffc5bab3f7e5"
+    },
+    {
+      "path": "experiments/verify_target_search_window.py",
+      "sha256": "7dba633b1fcbe2c09bd1f65a43f8412b22bd0a9a1089ba5a177cd3f5211f2255"
+    },
+    {
+      "path": "experiments/verify_task21_truncated_power.py",
+      "sha256": "c8d1998d6153ad03d58192ea3c25c86142336c3506532983e9c30293b9db47a9"
+    },
+    {
+      "path": "results/milestone-1-independent-proof.md",
+      "sha256": "04ee577a630504333883ffb673669c2583e557327e9e2137852915f24d7c208a"
+    },
+    {
+      "path": "solver/algebraic_core.py",
+      "sha256": "573d765549f19154ebd40478ddba46a7fa19b02802b565921e3abe65019934fc"
+    },
+    {
+      "path": "solver/bias_roots.py",
+      "sha256": "c2b3ecbf664f4fe9dcca4a51fc207e2ddb61e11b38e31211d7ba50456db503f9"
+    },
+    {
+      "path": "solver/certified_global.py",
+      "sha256": "d056001a253042e2e79744453789a748904cd1e9e25b6863e35c9f9fc3a35eb6"
+    },
+    {
+      "path": "solver/compact_bounds.py",
+      "sha256": "99096ab77cb67b86d1a9a42132c4ff625828b737e6e2216f8506abe945052044"
+    },
+    {
+      "path": "solver/critical_values.py",
+      "sha256": "134491afbf549cfc386e3d9d71468182f914a138940c56aec8b2b6298f7c9390"
+    },
+    {
+      "path": "solver/rational_interval.py",
+      "sha256": "109b89267a7826b1ce8abdacedcbb014afcb01e1c100f1dbd185859b930f83ff"
+    },
+    {
+      "path": "solver/scale_critical_probe.py",
+      "sha256": "4f83f84d548c588fecf2ce5cf8f1f807c8e59e7f0bda7a2039eec6b11e4f4779"
+    },
+    {
+      "path": "solver/target_replay_kernel.py",
+      "sha256": "4d33821a1a89f317ddc776579f64a1c60b6007744511d00de1ec0cc4170e8f0b"
+    }
+  ],
+  "date": "2026-11-29"
+}
