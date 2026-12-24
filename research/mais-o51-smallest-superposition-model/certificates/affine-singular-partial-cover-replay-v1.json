@@ -1,0 +1,11 @@
+{
+  "status": "verified partial exclusion only",
+  "excluded_leaves": 266,
+  "unresolved_leaves": 220,
+  "full_dyadic_accounting": true,
+  "false_missing_region_rejected": true,
+  "false_exclusion_rejected": true,
+  "scope": "Independent traversal and polynomial-reconstruction replay; not a complete affine exclusion",
+  "input_sha256": "acc1b710046d9e8ae6c29980f0f25c1aadda403b62c9ce76ca459fce30daca50",
+  "source_sha256": "4aaa0e269b0052994f5454ba3acb21f7c6a5c2003c8d9c65bf68ac9edd9009a2"
+}

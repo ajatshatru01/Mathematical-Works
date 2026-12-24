@@ -1,0 +1,47 @@
+{
+  "status": "verified focused synthetic components",
+  "records": [
+    {
+      "interference": "1",
+      "side": -1,
+      "truth": true
+    },
+    {
+      "interference": "1",
+      "side": 1,
+      "truth": false
+    },
+    {
+      "interference": "3/2",
+      "side": -1,
+      "truth": false
+    },
+    {
+      "interference": "3/2",
+      "side": 1,
+      "truth": true
+    },
+    {
+      "kind": "tie",
+      "truth": true
+    },
+    {
+      "kind": "nonisolated",
+      "truth": false
+    },
+    {
+      "requested_orbits": 2,
+      "truth": true
+    },
+    {
+      "requested_orbits": 1,
+      "truth": false
+    }
+  ],
+  "scope": "Exact one-sided closure, tie, finite multiplicity, nonisolated-fiber rejection and partial evaluation. Combined exchange benchmark not required by these component checks.",
+  "source_hashes": {
+    "experiments/check_exact_event_components.py": "445ecb42d6bd8f9c7f8a6875bb5395613b4e0a8c6336e1a23e956f56c72aa9ef",
+    "solver/critical_graph_events.py": "055b1db538f5859a88e6b0a1af6e0cd55f9f0db67fe09bafa666600e217e5d9e",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18"
+  }
+}

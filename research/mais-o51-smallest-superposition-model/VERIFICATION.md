@@ -1,5 +1,25 @@
 # Verification record
 
+## 2026-12-23 — Milestone 7 research-export replay
+
+See the [independent export audit](results/milestone-7-export-audit.md)
+and its [machine-readable replay plan](certificates/milestone-7-export-audit-v1.json).
+The plan distinguishes proof replays, case comparisons and backend tests.
+
+## 2026-12-23 — Strict-chamber singularity exclusions
+
+Both final coverage lists are empty. See the [proof and component replay instructions](results/intermediate-singularity-bands.md).
+From experiments run the following with assertions enabled.
+
+    python check_common_completion.py complete
+    python audit_strict_join_intervals.py
+
+These are assembly checks. They rely on the component replays for the
+inequalities. The second check independently tests integer endpoints
+and rejects omissions, overlaps and duplicate leaves. The combined
+result covers both strict chambers for positive penalty and importances.
+The singular mixed/common seam example is outside this exclusion.
+
 2026-12-03. The independent whole ray at S=3/5,I=9/10 passed
 `check_unequal_three_fifths_ray.py --report`: 27 panels, 2,065 exclusion leaves,
 strict convexity in every retained box, threshold replay, compact-domain

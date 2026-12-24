@@ -1,0 +1,10 @@
+{
+  "status": "independently verified complete affine-weak singular-global-winner exclusion",
+  "endpoint_cones_checked": 3,
+  "false_reversed_inequalities_rejected": true,
+  "scope": "0<S<1, positive importance and penalty; ordered affine-weak chamber including its activation seam. Other two weak-output chambers remain separate.",
+  "proof": "At a singular stationary winner F=0 and the positive-penalty numerator is negative. H equals that numerator on F=0. Three maximum-coordinate cones prove H>0 throughout the sole remaining box.",
+  "endpoint_sha256": "49d6ee9d390983785cc5680dc79e5fbe5ac92daf9d357019b3b889ba7a50b248",
+  "near_axis_completion_sha256": "16fdffef90eb8d44755bbe6e18281a84f512b2e3f89af99a5640ac3e47dc9178",
+  "source_sha256": "1a94051bc53b94ae6a969a8f5e311128446fb2ab9ccf753f98b6d1f6dd5d9da9"
+}

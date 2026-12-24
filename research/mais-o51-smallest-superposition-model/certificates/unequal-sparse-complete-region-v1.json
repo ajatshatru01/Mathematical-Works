@@ -1,0 +1,90 @@
+{
+  "status": "verified",
+  "scope": "uniform full-ray localization and strict convexity near sparse participation",
+  "parameter_strip": {
+    "q": [
+      "0",
+      "1/1152921504606846976"
+    ],
+    "q_lower_open": true,
+    "k": [
+      "4267/10000",
+      "427/1000"
+    ],
+    "I": "k*q"
+  },
+  "interference_interval": [
+    "11/20",
+    "13/20"
+  ],
+  "shape_order": [
+    "X",
+    "Y",
+    "H",
+    "t"
+  ],
+  "shape_box": [
+    [
+      "-4",
+      "4"
+    ],
+    [
+      "-2",
+      "2"
+    ],
+    [
+      "-1",
+      "1"
+    ],
+    [
+      "11/20",
+      "13/20"
+    ]
+  ],
+  "coordinates": {
+    "a": "1+z*X",
+    "c": "t^2/a",
+    "b1": "z^2*Y",
+    "b2": "z*H",
+    "q": "z^2"
+  },
+  "limiting_objective": "H**2*k + X**2/3 + Y**2 - 2*t**2*(-k*t**2/6 + k/3 + t/12 - 1/6)",
+  "remainder_numerator": "4*H**3*X**3*k*z**5 + 12*H**3*X**2*k*z**4 + 12*H**3*X*k*z**3 + 4*H**3*k*z**2 - 12*H**2*X**3*k*t*z**4 - 6*H**2*X**3*k*z**6 + 6*H**2*X**2*k*t**2*z**5 - 36*H**2*X**2*k*t*z**3 - 18*H**2*X**2*k*z**5 + 12*H**2*X*k*t**2*z**4 - 36*H**2*X*k*t*z**2 - 18*H**2*X*k*z**4 + 6*H**2*k*t**2*z**3 - 12*H**2*k*t*z - 6*H**2*k*z**3 + 12*H*X**3*k*t*z**5 - 12*H*X**3*k*t*z**3 - 12*H*X**2*k*t**3*z**4 + 12*H*X**2*k*t**3*z**2 - 8*H*X**2*k*t**2*z**4 + 36*H*X**2*k*t*z**4 - 36*H*X**2*k*t*z**2 + 4*H*X*k*t**4*z**3 - 24*H*X*k*t**3*z**3 + 24*H*X*k*t**3*z - 16*H*X*k*t**2*z**3 + 36*H*X*k*t*z**3 - 36*H*X*k*t*z + 4*H*k*t**4*z**2 - 12*H*k*t**3*z**2 + 12*H*k*t**3 - 8*H*k*t**2*z**2 + 12*H*k*t*z**2 - 12*H*k*t + 12*X**4*Y*t*z**3 - 6*X**4*t**2*z**3 - 4*X**3*Y**3*z**8 + 4*X**3*Y**3*z**6 + 12*X**3*Y**2*t*z**6 - 12*X**3*Y**2*t*z**4 - 12*X**3*Y*t**2*z**4 + 36*X**3*Y*t*z**2 - 4*X**3*k*t**5*z**2 + 8*X**3*k*t**3*z**2 + 3*X**3*k*t*z**4 + 2*X**3*t**4*z**2 - 18*X**3*t**2*z**2 - X**2*Y**4*z**9 + 4*X**2*Y**3*t*z**7 - 12*X**2*Y**3*z**7 + 12*X**2*Y**3*z**5 - 6*X**2*Y**2*t**2*z**5 + 36*X**2*Y**2*t*z**5 - 36*X**2*Y**2*t*z**3 + 4*X**2*Y*t**3*z**3 - 36*X**2*Y*t**2*z**3 + 36*X**2*Y*t*z - 12*X**2*k*t**5*z + 8*X**2*k*t**3*z**3 + 16*X**2*k*t**3*z + 9*X**2*k*t*z**3 + 5*X**2*t**4*z - 18*X**2*t**2*z - 3*X*Y**4*z**8 + 12*X*Y**3*t*z**6 - 12*X*Y**3*z**6 + 12*X*Y**3*z**4 - 18*X*Y**2*t**2*z**4 + 36*X*Y**2*t*z**4 - 36*X*Y**2*t*z**2 + 12*X*Y*t**3*z**2 - 36*X*Y*t**2*z**2 + 12*X*Y*t - 4*X*k*t**5*z**2 - 8*X*k*t**5 - 3*X*k*t**4*z**2 + 16*X*k*t**3*z**2 + 8*X*k*t**3 + 9*X*k*t*z**2 + 3*X*t**4 - 6*X*t**2 - 2*Y**4*z**7 + 8*Y**3*t*z**5 - 4*Y**3*z**5 + 4*Y**3*z**3 - 12*Y**2*t**2*z**3 + 12*Y**2*t*z**3 - 12*Y**2*t*z + 8*Y*t**3*z - 12*Y*t**2*z + k*t**6*z - 4*k*t**5*z - 3*k*t**4*z + 8*k*t**3*z + 3*k*t*z",
+  "remainder_denominator": "12*X**3*t*z**3 + 36*X**2*t*z**2 + 36*X*t*z + 12*t",
+  "hessian_error_per_unit_z": "915296722169999655560838147319655807569407941/2023430508916457691817926952457601024000000",
+  "limiting_curvature_lower_bound": "190921/3000000",
+  "margins": {
+    "limiting maximum above lower ratio": "303/8540",
+    "limiting maximum below upper ratio": "5471/85340",
+    "exclude ratio endpoint 11/20": "69082717/2516582400000",
+    "exclude ratio endpoint 13/20": "589176413/2516582400000",
+    "no participation at lower importance": "44482954451/2147651420160000",
+    "participation at upper importance": "1133295503/42983227392000",
+    "limiting quotient decreases above interference one": "1767/10000",
+    "X margin": "3/4",
+    "Y margin": "1/20",
+    "H margin": "7/20",
+    "first feature stronger": "1879048117/5368709120",
+    "strong positive corner": "1879048117/5368709120",
+    "strong negative interfering corner": "2924301590726814913009677903132937423/5316911983139663482391856204266602500",
+    "weak negative double corner": "103985182773645096385560461518889363273341801/815570098724308538176381618233870755233417500",
+    "weak positive signal corner": "8120172544/26843545975",
+    "limiting t curvature increases with t": "21937/25000",
+    "limiting curvature exceeds one twentieth": "40921/3000000",
+    "strict full Hessian diagonal dominance": "34565999425989925331802320333474119735905060343867/543160491345301386407852690457646451543506944000000",
+    "strict quotient concavity in old chart": "17879325793/125829120000"
+  },
+  "false_localization_rejected": true,
+  "false_curvature_rejected": true,
+  "source_hashes": {
+    "experiments/check_unequal_sparse_complete_region.py": "70854ce7e1aaaef26474f593145014c3947b6e1fb06ad69041f0f2be9b437a0d",
+    "solver/sparse_threshold_chart.py": "7b70391da5fbe5e4327528ba30dfc52ef3ac608c5e9bb7ef2ff5a29749c7af3c",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "experiments/check_unequal_sparse_window.py": "7c12e4864979628e92172910dcf2f5967983d7863ead902c99a568c16a0b35b2"
+  },
+  "python": "3.13.4",
+  "versions": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5"
+  }
+}

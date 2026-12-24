@@ -1,0 +1,134 @@
+{
+  "status": "verified focused ordering control",
+  "scope": "Partition merging, not a MAIS ray classification",
+  "ordered_cells": [
+    {
+      "penalty_cell": {
+        "kind": "open_interval",
+        "lower": "0",
+        "upper": "1"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": false,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "point",
+        "value": "1"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": true,
+        "algebraic_interface": false,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "open_interval",
+        "lower": "1",
+        "upper": "[[1, 0, -2], 2]"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": false,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "point",
+        "value": "[[1, 0, -2], 2]"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": true,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "open_interval",
+        "lower": "[[1, 0, -2], 2]",
+        "upper": "2"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": false,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "point",
+        "value": "2"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": false,
+        "persistent_event": false
+      }
+    },
+    {
+      "penalty_cell": {
+        "kind": "open_interval",
+        "lower": "2",
+        "upper": "+infinity"
+      },
+      "phase": {
+        "penalty_root_index": 2,
+        "configurations": 2,
+        "axis_configurations": 0,
+        "nonaxis_orbits": 1
+      },
+      "events": {
+        "rational_tie": false,
+        "algebraic_interface": false,
+        "persistent_event": true
+      }
+    }
+  ],
+  "false_incomplete_ray_rejected": true,
+  "source_hashes": {
+    "experiments/check_exact_event_ordering.py": "0277a4416ae8c20753d701f9611c2821e982f946fb7aa7fee7f148c90dd5446a",
+    "solver/complete_exact_ray.py": "11d607ad5b242b1e1e73208cd8a7796a23386b3c762b3ef18c3a6b37082f2c67"
+  }
+}

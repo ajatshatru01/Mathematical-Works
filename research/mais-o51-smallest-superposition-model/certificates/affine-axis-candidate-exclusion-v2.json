@@ -1,0 +1,32 @@
+{
+  "status": "verified finite-box exclusion by exact axis comparison",
+  "box_q_d_h": [
+    [
+      "459/500",
+      "919/1000"
+    ],
+    [
+      "0",
+      "3/256"
+    ],
+    [
+      "29/50",
+      "59/100"
+    ]
+  ],
+  "candidate_q_interval": [
+    "2343054/2551147",
+    "2044009/2225543"
+  ],
+  "candidate_h_interval": [
+    "29/50",
+    "59/100"
+  ],
+  "candidate_root_filtered_to_physical_bias": true,
+  "bernstein_min_scaled": "45386750298769720474386129409570732715822146503291810820415196249294184187562857648046728220545350509478802134972336587606589440",
+  "false_reverse_comparison_rejected": true,
+  "scope": "No singular affine global winner in this box, assuming the verified fold and axis-comparison reductions; the candidate is not a global-winner exception.",
+  "tangent_sha256": "b171697039a543c253b3c62bba62ec87acee9bd39d42c29eac0a4b052132585b",
+  "gap_sha256": "7fab0cd40cf66e895279a7ff528d00a4ea26d804a7f588195e9dd7bccfd1f138",
+  "source_sha256": "dcc92daed4527f9bc90996059e4b2e3fb4baf1440463ed89121d4e911a60173a"
+}

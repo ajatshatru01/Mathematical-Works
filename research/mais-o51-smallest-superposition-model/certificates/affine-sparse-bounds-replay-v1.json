@@ -1,0 +1,8 @@
+{
+  "status": "independently verified sparse bounds d<q and 1-h<q^2",
+  "closed_upper_faces_checked": true,
+  "false_upper_face_rejected": true,
+  "false_reversed_bound_rejected": true,
+  "input_sha256": "30c8e1a3a28aaf42911b38f1d5ae1c5cab9a449893cb0d5fbc9987be3985077a",
+  "source_sha256": "be2a703b1bb9e44e214ae98ea6ae6ddfdcd4713f8c93536465a4b8ec9a14bfe9"
+}

@@ -1,0 +1,18 @@
+{
+  "large": false,
+  "name": "norm0",
+  "leaves": 4289,
+  "counts": {
+    "cubic": 1832,
+    "fold": 998,
+    "ratio-domain": 754,
+    "fourth": 705
+  },
+  "source": "08c0135f794f963d64dfc74adae6994537af4924433804d0010ded2d83180b57",
+  "input": "938d3aad26a3dccfcd0cd861909f6738d4fdc99f91787dfecccd0c5ad058d0a1",
+  "missing_and_wrong_sign_rejected": true,
+  "precision": 256,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0"
+}

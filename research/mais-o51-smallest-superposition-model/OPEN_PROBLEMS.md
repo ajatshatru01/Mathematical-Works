@@ -1,5 +1,31 @@
 # Open proof obligations
 
+## 2026-12-21 — Fiber occurrence update
+
+[Continuous global minimizing families are excluded](results/finite-minimizing-fibers.md)
+for every admissible triple. Singular global winners occur at the
+mixed/common interface. The [2026-12-23 exclusion](results/intermediate-singularity-bands.md)
+closes the occurrence question for both strict interiors. See the
+[independent research-export audit](results/milestone-7-export-audit.md)
+for replay scope and remaining selector and release work.
+
+## Superseding status - 2026-12-07
+
+**Milestone 6 complete under the revised exact-algorithmic criterion.**
+See [the assembled theorem](results/final-classification-theorem.md) and
+[status reconciliation](results/milestone-6-completion-reconciliation.md).
+The completeness audit and established-case reconciliation are closed at
+their stated scopes. Rational/algebraic inputs have a finite exact procedure;
+arbitrary real inputs have a semialgebraic characterization.
+
+Milestones 7-8 remain open for final independent dependency/export replay,
+adversarial audit, the deferred unrestricted anchor benchmark and publication
+assembly. Practical unrestricted non-axis ray execution is not claimed.
+Earlier status entries below are historical and superseded where they describe
+these completed Milestone 6 obligations as open. Evidence and failures remain
+preserved. Existence does not require global coercivity in all bias directions.
+
+
 **Milestone 6 update, 2026-12-03.** The independent whole-ray proof at
 (3/5,9/10) is closed: one non-axis sign orbit, no activation change or
 exchange, 2/4/2 configurations below/at/above disappearance. The remaining

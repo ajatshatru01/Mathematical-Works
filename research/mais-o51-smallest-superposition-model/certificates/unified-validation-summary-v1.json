@@ -1,0 +1,44 @@
+{
+  "status": "verified scoped validation",
+  "python": "3.13.4",
+  "packages": {
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0"
+  },
+  "checks": [
+    {
+      "certificate": "certificates/unified-low-exchange-v1.json",
+      "sha256": "a331b41ab8cb47d36493ac8b8f78a50ed898da43dcec085e78966cce0db2830a",
+      "elapsed_seconds": 43.7577468000236,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/unified-activation-v1.json",
+      "sha256": "d1e01e81e020ccca596f38979ecfb5c27c69a0e1dbbd8f3f3192f00f096598a2",
+      "elapsed_seconds": 27.586136700003408,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/unified-exception-inputs-v1.json",
+      "sha256": "5a15e244d72128510166638bf19f594d1069507cc45e54f22914ea36c967b23d",
+      "elapsed_seconds": 2.4706786000169814,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/unified-event-reconstruction-v1.json",
+      "sha256": "6d2ebc19f5312743a48d0d239010d0e78d8efa088916da4c17951342cb7dd5ac",
+      "elapsed_seconds": 8.12097399996128,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/coexistence-broader-validation-v1.json",
+      "sha256": "c3165cb927dc6ab5148dce44413799b0cfd8ff97da378832632ae7624cf9eba6",
+      "elapsed_seconds": 239.30993589997524,
+      "exit_code": 0
+    }
+  ],
+  "coexistence_bundle_sha256": "773374d13d4591dafed44078bb2b240d9c524491fca5d044e11c970f3dfe9f22",
+  "coexistence_pinned_files_checked": 26,
+  "scope": "Fresh isolated unequal events; singular parameter-input controls; independent center reconstruction; replayed equal-importance coexistence cover. Not unrestricted exceptional-event selector validation."
+}

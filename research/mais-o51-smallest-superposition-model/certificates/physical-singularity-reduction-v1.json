@@ -1,0 +1,15 @@
+{
+  "status": "verified exact singularity reduction",
+  "second_jet_identities": 18,
+  "hessian_identities": 48,
+  "false_global_C2_at_zero_bias_rejected": true,
+  "isolated_singular_minimum_counterexample": "x^4+y^2",
+  "scope": "Positive-bias non-axis winners are C2; continuum implies a singular physical winner. Does not establish model-wide absence or occurrence.",
+  "source_hashes": {
+    "experiments/check_physical_singularity_reduction.py": "60f8417c2cc3ba84fff83c482fc1ab170831c6b3ccb3988f118c603031014edf",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f"
+  },
+  "python": "3.13.4",
+  "sympy": "1.14.0"
+}

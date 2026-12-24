@@ -1,0 +1,30 @@
+{
+  "bounds": [
+    30,
+    32,
+    5
+  ],
+  "name": "mp30b",
+  "counts": {
+    "stationarity": 4684,
+    "gradient": 4151,
+    "value": 104,
+    "axis": 36,
+    "fold": 5888,
+    "third": 6285
+  },
+  "leaves": 21148,
+  "unverified": [],
+  "sources": {
+    "review_sparse_panels": "95311b4e03d3cef3366e5c6b0844e4009b0f9faf1c0acdd115a9c6e2697d105d",
+    "mixed_sparse_panel": "8833d9c3e04bfb7f592f42096beaef72c935c6c6689ac68e2bfa4a2e53b7db5b",
+    "verify_physical_diagonal": "fae394498c5f991bd344e07cdf7f6922ea6152ae01c209dfabf0e598f66a79dc",
+    "physical_diagonal": "336690faa56a1757f4e9bf3450b544d33cee0c5da6f92013e624101845ddb009"
+  },
+  "input": "14692e6a7996b26898e67ae0fac26910fe7e5efb555962f09ba1f18d5d1044b3",
+  "missing_and_reversal_rejected": true,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "precision": 256
+}

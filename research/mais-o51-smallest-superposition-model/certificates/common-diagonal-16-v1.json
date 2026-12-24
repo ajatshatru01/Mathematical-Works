@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "value": 10,
+    "stationarity": 61,
+    "gradient": 722,
+    "fold": 1017,
+    "fourth": 601,
+    "third": 27,
+    "size": 6
+  },
+  "leaves": 2444,
+  "source": "fae394498c5f991bd344e07cdf7f6922ea6152ae01c209dfabf0e598f66a79dc",
+  "input": "7d12d93370707d9529b3773d96193502c3c258312f0d8aee7b9aa82e45622bc5",
+  "missing_and_reversal_rejected": true,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "precision": 256
+}

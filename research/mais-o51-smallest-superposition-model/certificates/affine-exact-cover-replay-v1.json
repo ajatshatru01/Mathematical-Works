@@ -1,0 +1,12 @@
+{
+  "status": "verified partial exact cover",
+  "excluded_leaves": 17512,
+  "unresolved_leaves": 5273,
+  "full_dyadic_accounting": true,
+  "false_missing_region_rejected": true,
+  "false_exclusion_rejected": true,
+  "false_internal_face_rejected": true,
+  "scope": "Partial affine exclusions only; no universal absence theorem",
+  "input_sha256": "0b381f39e473dff145075b74785f90fbff03a2780e7459c389dceb045d2430d7",
+  "source_sha256": "ac28e60b1187ff2966bd28d3cf69483bda6b6a0c387a3178fbbf5026c6bf08ab"
+}

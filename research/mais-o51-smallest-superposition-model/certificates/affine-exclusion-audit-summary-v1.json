@@ -1,0 +1,6425 @@
+{
+  "status": "verified partial affine exclusion chain; universal claim unverified",
+  "excluded_leaves": 22359,
+  "unresolved_leaves": 426,
+  "remainder_regions": {
+    "near_axis": 425,
+    "dense_balanced_corner": 1
+  },
+  "remainder_boxes": [
+    {
+      "path": "001001001001001001001001",
+      "lower_numerators": [
+        0,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        1,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001001101",
+      "lower_numerators": [
+        1,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        2,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001001111",
+      "lower_numerators": [
+        1,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        2,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001101001",
+      "lower_numerators": [
+        2,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        3,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001101011",
+      "lower_numerators": [
+        2,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        3,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001101101",
+      "lower_numerators": [
+        3,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        4,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001001101111",
+      "lower_numerators": [
+        3,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        4,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101001001",
+      "lower_numerators": [
+        4,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        5,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101001011",
+      "lower_numerators": [
+        4,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        5,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101001101",
+      "lower_numerators": [
+        5,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        6,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101001111",
+      "lower_numerators": [
+        5,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        6,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101011001",
+      "lower_numerators": [
+        4,
+        2,
+        255
+      ],
+      "upper_numerators": [
+        5,
+        3,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101101001",
+      "lower_numerators": [
+        6,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        7,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101101011",
+      "lower_numerators": [
+        6,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        7,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101101101",
+      "lower_numerators": [
+        7,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        8,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001001101101111",
+      "lower_numerators": [
+        7,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        8,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001001001",
+      "lower_numerators": [
+        8,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        9,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001001011",
+      "lower_numerators": [
+        8,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        9,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001001101",
+      "lower_numerators": [
+        9,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        10,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001001111",
+      "lower_numerators": [
+        9,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        10,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001101001",
+      "lower_numerators": [
+        10,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        11,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001101011",
+      "lower_numerators": [
+        10,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        11,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001101101",
+      "lower_numerators": [
+        11,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        12,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101001101111",
+      "lower_numerators": [
+        11,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        12,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101001001",
+      "lower_numerators": [
+        12,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        13,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101001011",
+      "lower_numerators": [
+        12,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        13,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101001101",
+      "lower_numerators": [
+        13,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        14,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101001111",
+      "lower_numerators": [
+        13,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        14,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101101001",
+      "lower_numerators": [
+        14,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        15,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101101011",
+      "lower_numerators": [
+        14,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        15,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101101101",
+      "lower_numerators": [
+        15,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        16,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001001101101101111",
+      "lower_numerators": [
+        15,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        16,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001001001",
+      "lower_numerators": [
+        16,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        17,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001001011",
+      "lower_numerators": [
+        16,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        17,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001001101",
+      "lower_numerators": [
+        17,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        18,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001001111",
+      "lower_numerators": [
+        17,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        18,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001101001",
+      "lower_numerators": [
+        18,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        19,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001101011",
+      "lower_numerators": [
+        18,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        19,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001101101",
+      "lower_numerators": [
+        19,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        20,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001001101111",
+      "lower_numerators": [
+        19,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        20,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101001001",
+      "lower_numerators": [
+        20,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        21,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101001011",
+      "lower_numerators": [
+        20,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        21,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101001101",
+      "lower_numerators": [
+        21,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        22,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101001111",
+      "lower_numerators": [
+        21,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        22,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101101001",
+      "lower_numerators": [
+        22,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        23,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101101011",
+      "lower_numerators": [
+        22,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        23,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101101101",
+      "lower_numerators": [
+        23,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        24,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101001101101111",
+      "lower_numerators": [
+        23,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        24,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001001001",
+      "lower_numerators": [
+        24,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        25,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001001011",
+      "lower_numerators": [
+        24,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        25,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001001101",
+      "lower_numerators": [
+        25,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        26,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001001111",
+      "lower_numerators": [
+        25,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        26,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001101001",
+      "lower_numerators": [
+        26,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        27,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001101011",
+      "lower_numerators": [
+        26,
+        1,
+        255
+      ],
+      "upper_numerators": [
+        27,
+        2,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101001101101",
+      "lower_numerators": [
+        27,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        28,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101101001001",
+      "lower_numerators": [
+        28,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        29,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101101001101",
+      "lower_numerators": [
+        29,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        30,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101101101001",
+      "lower_numerators": [
+        30,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        31,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001001101101101101101",
+      "lower_numerators": [
+        31,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        32,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001001001001",
+      "lower_numerators": [
+        32,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        33,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001001001101",
+      "lower_numerators": [
+        33,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        34,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001001101001",
+      "lower_numerators": [
+        34,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        35,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001001101101",
+      "lower_numerators": [
+        35,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        36,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001101001001",
+      "lower_numerators": [
+        36,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        37,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001101001101",
+      "lower_numerators": [
+        37,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        38,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001101101001",
+      "lower_numerators": [
+        38,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        39,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001101101100",
+      "lower_numerators": [
+        39,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        40,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001001101101101",
+      "lower_numerators": [
+        39,
+        0,
+        255
+      ],
+      "upper_numerators": [
+        40,
+        1,
+        256
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101001001000",
+      "lower_numerators": [
+        40,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        41,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101001001100",
+      "lower_numerators": [
+        41,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        42,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101001101000",
+      "lower_numerators": [
+        42,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        43,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101001101100",
+      "lower_numerators": [
+        43,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        44,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101101001000",
+      "lower_numerators": [
+        44,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        45,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101101001100",
+      "lower_numerators": [
+        45,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        46,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101101101000",
+      "lower_numerators": [
+        46,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        47,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101001101101101100",
+      "lower_numerators": [
+        47,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        48,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001001001000",
+      "lower_numerators": [
+        48,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        49,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001001001100",
+      "lower_numerators": [
+        49,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        50,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001001101000",
+      "lower_numerators": [
+        50,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        51,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001001101100",
+      "lower_numerators": [
+        51,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        52,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001101000001",
+      "lower_numerators": [
+        52,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        53,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001101000101",
+      "lower_numerators": [
+        53,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        54,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001101001000",
+      "lower_numerators": [
+        52,
+        0,
+        254
+      ],
+      "upper_numerators": [
+        53,
+        1,
+        255
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001101100001",
+      "lower_numerators": [
+        54,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        55,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101001101100101",
+      "lower_numerators": [
+        55,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        56,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101001000001",
+      "lower_numerators": [
+        56,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        57,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101001000101",
+      "lower_numerators": [
+        57,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        58,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101001100001",
+      "lower_numerators": [
+        58,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        59,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101001100101",
+      "lower_numerators": [
+        59,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        60,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101101000001",
+      "lower_numerators": [
+        60,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        61,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101101000101",
+      "lower_numerators": [
+        61,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        62,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101101100000",
+      "lower_numerators": [
+        62,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        63,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101101100001",
+      "lower_numerators": [
+        62,
+        0,
+        253
+      ],
+      "upper_numerators": [
+        63,
+        1,
+        254
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001001101101101101100100",
+      "lower_numerators": [
+        63,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        64,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001001000000",
+      "lower_numerators": [
+        64,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        65,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001001000100",
+      "lower_numerators": [
+        65,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        66,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001001100000",
+      "lower_numerators": [
+        66,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        67,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001001100100",
+      "lower_numerators": [
+        67,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        68,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001100001101",
+      "lower_numerators": [
+        69,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        70,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001100101001",
+      "lower_numerators": [
+        70,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        71,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001100101101",
+      "lower_numerators": [
+        71,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        72,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001101000000",
+      "lower_numerators": [
+        68,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        69,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001001101000100",
+      "lower_numerators": [
+        69,
+        0,
+        252
+      ],
+      "upper_numerators": [
+        70,
+        1,
+        253
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101000001001",
+      "lower_numerators": [
+        72,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        73,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101000001101",
+      "lower_numerators": [
+        73,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        74,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101000101001",
+      "lower_numerators": [
+        74,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        75,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101000101101",
+      "lower_numerators": [
+        75,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        76,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101100001000",
+      "lower_numerators": [
+        76,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        77,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101100001001",
+      "lower_numerators": [
+        76,
+        0,
+        251
+      ],
+      "upper_numerators": [
+        77,
+        1,
+        252
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101100001100",
+      "lower_numerators": [
+        77,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        78,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101100101000",
+      "lower_numerators": [
+        78,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        79,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001001101100101100",
+      "lower_numerators": [
+        79,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        80,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001000000101",
+      "lower_numerators": [
+        81,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        82,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001000001000",
+      "lower_numerators": [
+        80,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        81,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001000001100",
+      "lower_numerators": [
+        81,
+        0,
+        250
+      ],
+      "upper_numerators": [
+        82,
+        1,
+        251
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001000100001",
+      "lower_numerators": [
+        82,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        83,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001000100101",
+      "lower_numerators": [
+        83,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        84,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001100000001",
+      "lower_numerators": [
+        84,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        85,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001100000101",
+      "lower_numerators": [
+        85,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        86,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001100100000",
+      "lower_numerators": [
+        86,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        87,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001100100001",
+      "lower_numerators": [
+        86,
+        0,
+        249
+      ],
+      "upper_numerators": [
+        87,
+        1,
+        250
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101001100100100",
+      "lower_numerators": [
+        87,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        88,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100001101101",
+      "lower_numerators": [
+        91,
+        0,
+        247
+      ],
+      "upper_numerators": [
+        92,
+        1,
+        248
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100101001001",
+      "lower_numerators": [
+        92,
+        0,
+        247
+      ],
+      "upper_numerators": [
+        93,
+        1,
+        248
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100101001101",
+      "lower_numerators": [
+        93,
+        0,
+        247
+      ],
+      "upper_numerators": [
+        94,
+        1,
+        248
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100101101001",
+      "lower_numerators": [
+        94,
+        0,
+        247
+      ],
+      "upper_numerators": [
+        95,
+        1,
+        248
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100101101100",
+      "lower_numerators": [
+        95,
+        0,
+        246
+      ],
+      "upper_numerators": [
+        96,
+        1,
+        247
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101100101101101",
+      "lower_numerators": [
+        95,
+        0,
+        247
+      ],
+      "upper_numerators": [
+        96,
+        1,
+        248
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101101000000000",
+      "lower_numerators": [
+        88,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        89,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101101000000100",
+      "lower_numerators": [
+        89,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        90,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101101000100000",
+      "lower_numerators": [
+        90,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        91,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101001101101000100100",
+      "lower_numerators": [
+        91,
+        0,
+        248
+      ],
+      "upper_numerators": [
+        92,
+        1,
+        249
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000001001000",
+      "lower_numerators": [
+        96,
+        0,
+        246
+      ],
+      "upper_numerators": [
+        97,
+        1,
+        247
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000001001100",
+      "lower_numerators": [
+        97,
+        0,
+        246
+      ],
+      "upper_numerators": [
+        98,
+        1,
+        247
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000001100001",
+      "lower_numerators": [
+        98,
+        0,
+        245
+      ],
+      "upper_numerators": [
+        99,
+        1,
+        246
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000001100101",
+      "lower_numerators": [
+        99,
+        0,
+        245
+      ],
+      "upper_numerators": [
+        100,
+        1,
+        246
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000001101000",
+      "lower_numerators": [
+        98,
+        0,
+        246
+      ],
+      "upper_numerators": [
+        99,
+        1,
+        247
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000101000001",
+      "lower_numerators": [
+        100,
+        0,
+        245
+      ],
+      "upper_numerators": [
+        101,
+        1,
+        246
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000101000101",
+      "lower_numerators": [
+        101,
+        0,
+        245
+      ],
+      "upper_numerators": [
+        102,
+        1,
+        246
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000101100000",
+      "lower_numerators": [
+        102,
+        0,
+        244
+      ],
+      "upper_numerators": [
+        103,
+        1,
+        245
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000101100001",
+      "lower_numerators": [
+        102,
+        0,
+        245
+      ],
+      "upper_numerators": [
+        103,
+        1,
+        246
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001000101100100",
+      "lower_numerators": [
+        103,
+        0,
+        244
+      ],
+      "upper_numerators": [
+        104,
+        1,
+        245
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100000001101",
+      "lower_numerators": [
+        105,
+        0,
+        243
+      ],
+      "upper_numerators": [
+        106,
+        1,
+        244
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100000101001",
+      "lower_numerators": [
+        106,
+        0,
+        243
+      ],
+      "upper_numerators": [
+        107,
+        1,
+        244
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100000101101",
+      "lower_numerators": [
+        107,
+        0,
+        243
+      ],
+      "upper_numerators": [
+        108,
+        1,
+        244
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100001000000",
+      "lower_numerators": [
+        104,
+        0,
+        244
+      ],
+      "upper_numerators": [
+        105,
+        1,
+        245
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100001000100",
+      "lower_numerators": [
+        105,
+        0,
+        244
+      ],
+      "upper_numerators": [
+        106,
+        1,
+        245
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100001000",
+      "lower_numerators": [
+        108,
+        0,
+        242
+      ],
+      "upper_numerators": [
+        109,
+        1,
+        243
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100001001",
+      "lower_numerators": [
+        108,
+        0,
+        243
+      ],
+      "upper_numerators": [
+        109,
+        1,
+        244
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100001100",
+      "lower_numerators": [
+        109,
+        0,
+        242
+      ],
+      "upper_numerators": [
+        110,
+        1,
+        243
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100100101",
+      "lower_numerators": [
+        111,
+        0,
+        241
+      ],
+      "upper_numerators": [
+        112,
+        1,
+        242
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100101000",
+      "lower_numerators": [
+        110,
+        0,
+        242
+      ],
+      "upper_numerators": [
+        111,
+        1,
+        243
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101001100100101100",
+      "lower_numerators": [
+        111,
+        0,
+        242
+      ],
+      "upper_numerators": [
+        112,
+        1,
+        243
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100001101001001",
+      "lower_numerators": [
+        116,
+        0,
+        239
+      ],
+      "upper_numerators": [
+        117,
+        1,
+        240
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100001101001101",
+      "lower_numerators": [
+        117,
+        0,
+        239
+      ],
+      "upper_numerators": [
+        118,
+        1,
+        240
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100001101101001",
+      "lower_numerators": [
+        118,
+        0,
+        239
+      ],
+      "upper_numerators": [
+        119,
+        1,
+        240
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100001101101100",
+      "lower_numerators": [
+        119,
+        0,
+        238
+      ],
+      "upper_numerators": [
+        120,
+        1,
+        239
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100001101101101",
+      "lower_numerators": [
+        119,
+        0,
+        239
+      ],
+      "upper_numerators": [
+        120,
+        1,
+        240
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101001000101",
+      "lower_numerators": [
+        121,
+        0,
+        237
+      ],
+      "upper_numerators": [
+        122,
+        1,
+        238
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101001001000",
+      "lower_numerators": [
+        120,
+        0,
+        238
+      ],
+      "upper_numerators": [
+        121,
+        1,
+        239
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101001001100",
+      "lower_numerators": [
+        121,
+        0,
+        238
+      ],
+      "upper_numerators": [
+        122,
+        1,
+        239
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101001100001",
+      "lower_numerators": [
+        122,
+        0,
+        237
+      ],
+      "upper_numerators": [
+        123,
+        1,
+        238
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101001100101",
+      "lower_numerators": [
+        123,
+        0,
+        237
+      ],
+      "upper_numerators": [
+        124,
+        1,
+        238
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101100101001",
+      "lower_numerators": [
+        126,
+        0,
+        235
+      ],
+      "upper_numerators": [
+        127,
+        1,
+        236
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101100101101",
+      "lower_numerators": [
+        127,
+        0,
+        235
+      ],
+      "upper_numerators": [
+        128,
+        1,
+        236
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101101000000",
+      "lower_numerators": [
+        124,
+        0,
+        236
+      ],
+      "upper_numerators": [
+        125,
+        1,
+        237
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101101000001",
+      "lower_numerators": [
+        124,
+        0,
+        237
+      ],
+      "upper_numerators": [
+        125,
+        1,
+        238
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101101000100",
+      "lower_numerators": [
+        125,
+        0,
+        236
+      ],
+      "upper_numerators": [
+        126,
+        1,
+        237
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101100101101100000",
+      "lower_numerators": [
+        126,
+        0,
+        236
+      ],
+      "upper_numerators": [
+        127,
+        1,
+        237
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000000000001",
+      "lower_numerators": [
+        112,
+        0,
+        241
+      ],
+      "upper_numerators": [
+        113,
+        1,
+        242
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000000000101",
+      "lower_numerators": [
+        113,
+        0,
+        241
+      ],
+      "upper_numerators": [
+        114,
+        1,
+        242
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000000100000",
+      "lower_numerators": [
+        114,
+        0,
+        240
+      ],
+      "upper_numerators": [
+        115,
+        1,
+        241
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000000100001",
+      "lower_numerators": [
+        114,
+        0,
+        241
+      ],
+      "upper_numerators": [
+        115,
+        1,
+        242
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000000100100",
+      "lower_numerators": [
+        115,
+        0,
+        240
+      ],
+      "upper_numerators": [
+        116,
+        1,
+        241
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "001101101101000100000000",
+      "lower_numerators": [
+        116,
+        0,
+        240
+      ],
+      "upper_numerators": [
+        117,
+        1,
+        241
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101000101101101101101001",
+      "lower_numerators": [
+        190,
+        0,
+        191
+      ],
+      "upper_numerators": [
+        191,
+        1,
+        192
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101000101101101101101100",
+      "lower_numerators": [
+        191,
+        0,
+        190
+      ],
+      "upper_numerators": [
+        192,
+        1,
+        191
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101000101101101101101101",
+      "lower_numerators": [
+        191,
+        0,
+        191
+      ],
+      "upper_numerators": [
+        192,
+        1,
+        192
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101001001",
+      "lower_numerators": [
+        148,
+        0,
+        223
+      ],
+      "upper_numerators": [
+        149,
+        1,
+        224
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101001101",
+      "lower_numerators": [
+        149,
+        0,
+        223
+      ],
+      "upper_numerators": [
+        150,
+        1,
+        224
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101100101",
+      "lower_numerators": [
+        151,
+        0,
+        221
+      ],
+      "upper_numerators": [
+        152,
+        1,
+        222
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101101000",
+      "lower_numerators": [
+        150,
+        0,
+        222
+      ],
+      "upper_numerators": [
+        151,
+        1,
+        223
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101101001",
+      "lower_numerators": [
+        150,
+        0,
+        223
+      ],
+      "upper_numerators": [
+        151,
+        1,
+        224
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101001101101100",
+      "lower_numerators": [
+        151,
+        0,
+        222
+      ],
+      "upper_numerators": [
+        152,
+        1,
+        223
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101000101001",
+      "lower_numerators": [
+        154,
+        0,
+        219
+      ],
+      "upper_numerators": [
+        155,
+        1,
+        220
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101000101101",
+      "lower_numerators": [
+        155,
+        0,
+        219
+      ],
+      "upper_numerators": [
+        156,
+        1,
+        220
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101001000001",
+      "lower_numerators": [
+        152,
+        0,
+        221
+      ],
+      "upper_numerators": [
+        153,
+        1,
+        222
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101001000100",
+      "lower_numerators": [
+        153,
+        0,
+        220
+      ],
+      "upper_numerators": [
+        154,
+        1,
+        221
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101001000101",
+      "lower_numerators": [
+        153,
+        0,
+        221
+      ],
+      "upper_numerators": [
+        154,
+        1,
+        222
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101001100000",
+      "lower_numerators": [
+        154,
+        0,
+        220
+      ],
+      "upper_numerators": [
+        155,
+        1,
+        221
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100000101",
+      "lower_numerators": [
+        157,
+        0,
+        217
+      ],
+      "upper_numerators": [
+        158,
+        1,
+        218
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100001000",
+      "lower_numerators": [
+        156,
+        0,
+        218
+      ],
+      "upper_numerators": [
+        157,
+        1,
+        219
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100001001",
+      "lower_numerators": [
+        156,
+        0,
+        219
+      ],
+      "upper_numerators": [
+        157,
+        1,
+        220
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100001100",
+      "lower_numerators": [
+        157,
+        0,
+        218
+      ],
+      "upper_numerators": [
+        158,
+        1,
+        219
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100100001",
+      "lower_numerators": [
+        158,
+        0,
+        217
+      ],
+      "upper_numerators": [
+        159,
+        1,
+        218
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100100100",
+      "lower_numerators": [
+        159,
+        0,
+        216
+      ],
+      "upper_numerators": [
+        160,
+        1,
+        217
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001000101101100100101",
+      "lower_numerators": [
+        159,
+        0,
+        217
+      ],
+      "upper_numerators": [
+        160,
+        1,
+        218
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000000101101001",
+      "lower_numerators": [
+        134,
+        0,
+        231
+      ],
+      "upper_numerators": [
+        135,
+        1,
+        232
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000000101101101",
+      "lower_numerators": [
+        135,
+        0,
+        231
+      ],
+      "upper_numerators": [
+        136,
+        1,
+        232
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000001000",
+      "lower_numerators": [
+        128,
+        0,
+        234
+      ],
+      "upper_numerators": [
+        129,
+        1,
+        235
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000001001",
+      "lower_numerators": [
+        128,
+        0,
+        235
+      ],
+      "upper_numerators": [
+        129,
+        1,
+        236
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000001100",
+      "lower_numerators": [
+        129,
+        0,
+        234
+      ],
+      "upper_numerators": [
+        130,
+        1,
+        235
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000100001",
+      "lower_numerators": [
+        130,
+        0,
+        233
+      ],
+      "upper_numerators": [
+        131,
+        1,
+        234
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000100101",
+      "lower_numerators": [
+        131,
+        0,
+        233
+      ],
+      "upper_numerators": [
+        132,
+        1,
+        234
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001000101000",
+      "lower_numerators": [
+        130,
+        0,
+        234
+      ],
+      "upper_numerators": [
+        131,
+        1,
+        235
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001100000000",
+      "lower_numerators": [
+        132,
+        0,
+        232
+      ],
+      "upper_numerators": [
+        133,
+        1,
+        233
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001100000001",
+      "lower_numerators": [
+        132,
+        0,
+        233
+      ],
+      "upper_numerators": [
+        133,
+        1,
+        234
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001100000100",
+      "lower_numerators": [
+        133,
+        0,
+        232
+      ],
+      "upper_numerators": [
+        134,
+        1,
+        233
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000001100100000",
+      "lower_numerators": [
+        134,
+        0,
+        232
+      ],
+      "upper_numerators": [
+        135,
+        1,
+        233
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001001000",
+      "lower_numerators": [
+        136,
+        0,
+        230
+      ],
+      "upper_numerators": [
+        137,
+        1,
+        231
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001001001",
+      "lower_numerators": [
+        136,
+        0,
+        231
+      ],
+      "upper_numerators": [
+        137,
+        1,
+        232
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001001100",
+      "lower_numerators": [
+        137,
+        0,
+        230
+      ],
+      "upper_numerators": [
+        138,
+        1,
+        231
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001100001",
+      "lower_numerators": [
+        138,
+        0,
+        229
+      ],
+      "upper_numerators": [
+        139,
+        1,
+        230
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001100101",
+      "lower_numerators": [
+        139,
+        0,
+        229
+      ],
+      "upper_numerators": [
+        140,
+        1,
+        230
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100001101000",
+      "lower_numerators": [
+        138,
+        0,
+        230
+      ],
+      "upper_numerators": [
+        139,
+        1,
+        231
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100100001101",
+      "lower_numerators": [
+        141,
+        0,
+        227
+      ],
+      "upper_numerators": [
+        142,
+        1,
+        228
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100100101001",
+      "lower_numerators": [
+        142,
+        0,
+        227
+      ],
+      "upper_numerators": [
+        143,
+        1,
+        228
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100100101100",
+      "lower_numerators": [
+        143,
+        0,
+        226
+      ],
+      "upper_numerators": [
+        144,
+        1,
+        227
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100100101101",
+      "lower_numerators": [
+        143,
+        0,
+        227
+      ],
+      "upper_numerators": [
+        144,
+        1,
+        228
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100101000000",
+      "lower_numerators": [
+        140,
+        0,
+        228
+      ],
+      "upper_numerators": [
+        141,
+        1,
+        229
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100101000001",
+      "lower_numerators": [
+        140,
+        0,
+        229
+      ],
+      "upper_numerators": [
+        141,
+        1,
+        230
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001000100101000100",
+      "lower_numerators": [
+        141,
+        0,
+        228
+      ],
+      "upper_numerators": [
+        142,
+        1,
+        229
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000000101",
+      "lower_numerators": [
+        145,
+        0,
+        225
+      ],
+      "upper_numerators": [
+        146,
+        1,
+        226
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000001000",
+      "lower_numerators": [
+        144,
+        0,
+        226
+      ],
+      "upper_numerators": [
+        145,
+        1,
+        227
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000001100",
+      "lower_numerators": [
+        145,
+        0,
+        226
+      ],
+      "upper_numerators": [
+        146,
+        1,
+        227
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000100000",
+      "lower_numerators": [
+        146,
+        0,
+        224
+      ],
+      "upper_numerators": [
+        147,
+        1,
+        225
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000100001",
+      "lower_numerators": [
+        146,
+        0,
+        225
+      ],
+      "upper_numerators": [
+        147,
+        1,
+        226
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000000100100",
+      "lower_numerators": [
+        147,
+        0,
+        224
+      ],
+      "upper_numerators": [
+        148,
+        1,
+        225
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001001100000100000000",
+      "lower_numerators": [
+        148,
+        0,
+        224
+      ],
+      "upper_numerators": [
+        149,
+        1,
+        225
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101001101101",
+      "lower_numerators": [
+        171,
+        0,
+        207
+      ],
+      "upper_numerators": [
+        172,
+        1,
+        208
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101000101",
+      "lower_numerators": [
+        173,
+        0,
+        205
+      ],
+      "upper_numerators": [
+        174,
+        1,
+        206
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101001000",
+      "lower_numerators": [
+        172,
+        0,
+        206
+      ],
+      "upper_numerators": [
+        173,
+        1,
+        207
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101001001",
+      "lower_numerators": [
+        172,
+        0,
+        207
+      ],
+      "upper_numerators": [
+        173,
+        1,
+        208
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101001100",
+      "lower_numerators": [
+        173,
+        0,
+        206
+      ],
+      "upper_numerators": [
+        174,
+        1,
+        207
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101100000",
+      "lower_numerators": [
+        174,
+        0,
+        204
+      ],
+      "upper_numerators": [
+        175,
+        1,
+        205
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101100001",
+      "lower_numerators": [
+        174,
+        0,
+        205
+      ],
+      "upper_numerators": [
+        175,
+        1,
+        206
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100000101101100100",
+      "lower_numerators": [
+        175,
+        0,
+        204
+      ],
+      "upper_numerators": [
+        176,
+        1,
+        205
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001001001",
+      "lower_numerators": [
+        160,
+        0,
+        215
+      ],
+      "upper_numerators": [
+        161,
+        1,
+        216
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001001100",
+      "lower_numerators": [
+        161,
+        0,
+        214
+      ],
+      "upper_numerators": [
+        162,
+        1,
+        215
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001001101",
+      "lower_numerators": [
+        161,
+        0,
+        215
+      ],
+      "upper_numerators": [
+        162,
+        1,
+        216
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001100101",
+      "lower_numerators": [
+        163,
+        0,
+        213
+      ],
+      "upper_numerators": [
+        164,
+        1,
+        214
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001101000",
+      "lower_numerators": [
+        162,
+        0,
+        214
+      ],
+      "upper_numerators": [
+        163,
+        1,
+        215
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000001101100",
+      "lower_numerators": [
+        163,
+        0,
+        214
+      ],
+      "upper_numerators": [
+        164,
+        1,
+        215
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000100001101",
+      "lower_numerators": [
+        165,
+        0,
+        211
+      ],
+      "upper_numerators": [
+        166,
+        1,
+        212
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000100101001",
+      "lower_numerators": [
+        166,
+        0,
+        211
+      ],
+      "upper_numerators": [
+        167,
+        1,
+        212
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000100101100",
+      "lower_numerators": [
+        167,
+        0,
+        210
+      ],
+      "upper_numerators": [
+        168,
+        1,
+        211
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000100101101",
+      "lower_numerators": [
+        167,
+        0,
+        211
+      ],
+      "upper_numerators": [
+        168,
+        1,
+        212
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000101000000",
+      "lower_numerators": [
+        164,
+        0,
+        212
+      ],
+      "upper_numerators": [
+        165,
+        1,
+        213
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000101000001",
+      "lower_numerators": [
+        164,
+        0,
+        213
+      ],
+      "upper_numerators": [
+        165,
+        1,
+        214
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001000101000100",
+      "lower_numerators": [
+        165,
+        0,
+        212
+      ],
+      "upper_numerators": [
+        166,
+        1,
+        213
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001001000000000",
+      "lower_numerators": [
+        160,
+        0,
+        216
+      ],
+      "upper_numerators": [
+        161,
+        1,
+        217
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000000001",
+      "lower_numerators": [
+        168,
+        0,
+        209
+      ],
+      "upper_numerators": [
+        169,
+        1,
+        210
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000000100",
+      "lower_numerators": [
+        169,
+        0,
+        208
+      ],
+      "upper_numerators": [
+        170,
+        1,
+        209
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000000101",
+      "lower_numerators": [
+        169,
+        0,
+        209
+      ],
+      "upper_numerators": [
+        170,
+        1,
+        210
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000001000",
+      "lower_numerators": [
+        168,
+        0,
+        210
+      ],
+      "upper_numerators": [
+        169,
+        1,
+        211
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000100000",
+      "lower_numerators": [
+        170,
+        0,
+        208
+      ],
+      "upper_numerators": [
+        171,
+        1,
+        209
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100001100000100100",
+      "lower_numerators": [
+        171,
+        0,
+        208
+      ],
+      "upper_numerators": [
+        172,
+        1,
+        209
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101001001",
+      "lower_numerators": [
+        180,
+        0,
+        199
+      ],
+      "upper_numerators": [
+        181,
+        1,
+        200
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101001101",
+      "lower_numerators": [
+        181,
+        0,
+        199
+      ],
+      "upper_numerators": [
+        182,
+        1,
+        200
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101100101",
+      "lower_numerators": [
+        183,
+        0,
+        197
+      ],
+      "upper_numerators": [
+        184,
+        1,
+        198
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101101000",
+      "lower_numerators": [
+        182,
+        0,
+        198
+      ],
+      "upper_numerators": [
+        183,
+        1,
+        199
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101101001",
+      "lower_numerators": [
+        182,
+        0,
+        199
+      ],
+      "upper_numerators": [
+        183,
+        1,
+        200
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100000101101100",
+      "lower_numerators": [
+        183,
+        0,
+        198
+      ],
+      "upper_numerators": [
+        184,
+        1,
+        199
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000001001",
+      "lower_numerators": [
+        176,
+        0,
+        203
+      ],
+      "upper_numerators": [
+        177,
+        1,
+        204
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000001100",
+      "lower_numerators": [
+        177,
+        0,
+        202
+      ],
+      "upper_numerators": [
+        178,
+        1,
+        203
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000001101",
+      "lower_numerators": [
+        177,
+        0,
+        203
+      ],
+      "upper_numerators": [
+        178,
+        1,
+        204
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000100001",
+      "lower_numerators": [
+        178,
+        0,
+        201
+      ],
+      "upper_numerators": [
+        179,
+        1,
+        202
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000100100",
+      "lower_numerators": [
+        179,
+        0,
+        200
+      ],
+      "upper_numerators": [
+        180,
+        1,
+        201
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000100101",
+      "lower_numerators": [
+        179,
+        0,
+        201
+      ],
+      "upper_numerators": [
+        180,
+        1,
+        202
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001000101000",
+      "lower_numerators": [
+        178,
+        0,
+        202
+      ],
+      "upper_numerators": [
+        179,
+        1,
+        203
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001001000000",
+      "lower_numerators": [
+        176,
+        0,
+        204
+      ],
+      "upper_numerators": [
+        177,
+        1,
+        205
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100001100000000",
+      "lower_numerators": [
+        180,
+        0,
+        200
+      ],
+      "upper_numerators": [
+        181,
+        1,
+        201
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100000001101",
+      "lower_numerators": [
+        185,
+        0,
+        195
+      ],
+      "upper_numerators": [
+        186,
+        1,
+        196
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100000100101",
+      "lower_numerators": [
+        187,
+        0,
+        193
+      ],
+      "upper_numerators": [
+        188,
+        1,
+        194
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100000101000",
+      "lower_numerators": [
+        186,
+        0,
+        194
+      ],
+      "upper_numerators": [
+        187,
+        1,
+        195
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100000101001",
+      "lower_numerators": [
+        186,
+        0,
+        195
+      ],
+      "upper_numerators": [
+        187,
+        1,
+        196
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100000101100",
+      "lower_numerators": [
+        187,
+        0,
+        194
+      ],
+      "upper_numerators": [
+        188,
+        1,
+        195
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100001000000",
+      "lower_numerators": [
+        184,
+        0,
+        196
+      ],
+      "upper_numerators": [
+        185,
+        1,
+        197
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100001000001",
+      "lower_numerators": [
+        184,
+        0,
+        197
+      ],
+      "upper_numerators": [
+        185,
+        1,
+        198
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100001000100",
+      "lower_numerators": [
+        185,
+        0,
+        196
+      ],
+      "upper_numerators": [
+        186,
+        1,
+        197
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100100000000",
+      "lower_numerators": [
+        188,
+        0,
+        192
+      ],
+      "upper_numerators": [
+        189,
+        1,
+        193
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100100000001",
+      "lower_numerators": [
+        188,
+        0,
+        193
+      ],
+      "upper_numerators": [
+        189,
+        1,
+        194
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100100000100",
+      "lower_numerators": [
+        189,
+        0,
+        192
+      ],
+      "upper_numerators": [
+        190,
+        1,
+        193
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101001100100100100100000",
+      "lower_numerators": [
+        190,
+        0,
+        192
+      ],
+      "upper_numerators": [
+        191,
+        1,
+        193
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100000101101101101101",
+      "lower_numerators": [
+        223,
+        0,
+        159
+      ],
+      "upper_numerators": [
+        224,
+        1,
+        160
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001000101101101101",
+      "lower_numerators": [
+        207,
+        0,
+        175
+      ],
+      "upper_numerators": [
+        208,
+        1,
+        176
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001000101101001",
+      "lower_numerators": [
+        198,
+        0,
+        183
+      ],
+      "upper_numerators": [
+        199,
+        1,
+        184
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001000101101100",
+      "lower_numerators": [
+        199,
+        0,
+        182
+      ],
+      "upper_numerators": [
+        200,
+        1,
+        183
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001000101101101",
+      "lower_numerators": [
+        199,
+        0,
+        183
+      ],
+      "upper_numerators": [
+        200,
+        1,
+        184
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001000101001",
+      "lower_numerators": [
+        194,
+        0,
+        187
+      ],
+      "upper_numerators": [
+        195,
+        1,
+        188
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001000101100",
+      "lower_numerators": [
+        195,
+        0,
+        186
+      ],
+      "upper_numerators": [
+        196,
+        1,
+        187
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001000101101",
+      "lower_numerators": [
+        195,
+        0,
+        187
+      ],
+      "upper_numerators": [
+        196,
+        1,
+        188
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001001000001",
+      "lower_numerators": [
+        192,
+        0,
+        189
+      ],
+      "upper_numerators": [
+        193,
+        1,
+        190
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001001000100",
+      "lower_numerators": [
+        193,
+        0,
+        188
+      ],
+      "upper_numerators": [
+        194,
+        1,
+        189
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001001000101",
+      "lower_numerators": [
+        193,
+        0,
+        189
+      ],
+      "upper_numerators": [
+        194,
+        1,
+        190
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001001001000",
+      "lower_numerators": [
+        192,
+        0,
+        190
+      ],
+      "upper_numerators": [
+        193,
+        1,
+        191
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001001100000",
+      "lower_numerators": [
+        194,
+        0,
+        188
+      ],
+      "upper_numerators": [
+        195,
+        1,
+        189
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001100000001",
+      "lower_numerators": [
+        196,
+        0,
+        185
+      ],
+      "upper_numerators": [
+        197,
+        1,
+        186
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001100000100",
+      "lower_numerators": [
+        197,
+        0,
+        184
+      ],
+      "upper_numerators": [
+        198,
+        1,
+        185
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001100000101",
+      "lower_numerators": [
+        197,
+        0,
+        185
+      ],
+      "upper_numerators": [
+        198,
+        1,
+        186
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001100001000",
+      "lower_numerators": [
+        196,
+        0,
+        186
+      ],
+      "upper_numerators": [
+        197,
+        1,
+        187
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001001100100000",
+      "lower_numerators": [
+        198,
+        0,
+        184
+      ],
+      "upper_numerators": [
+        199,
+        1,
+        185
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100000101101",
+      "lower_numerators": [
+        203,
+        0,
+        179
+      ],
+      "upper_numerators": [
+        204,
+        1,
+        180
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001000101",
+      "lower_numerators": [
+        201,
+        0,
+        181
+      ],
+      "upper_numerators": [
+        202,
+        1,
+        182
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001001000",
+      "lower_numerators": [
+        200,
+        0,
+        182
+      ],
+      "upper_numerators": [
+        201,
+        1,
+        183
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001001100",
+      "lower_numerators": [
+        201,
+        0,
+        182
+      ],
+      "upper_numerators": [
+        202,
+        1,
+        183
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001100000",
+      "lower_numerators": [
+        202,
+        0,
+        180
+      ],
+      "upper_numerators": [
+        203,
+        1,
+        181
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001100001",
+      "lower_numerators": [
+        202,
+        0,
+        181
+      ],
+      "upper_numerators": [
+        203,
+        1,
+        182
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100001100100",
+      "lower_numerators": [
+        203,
+        0,
+        180
+      ],
+      "upper_numerators": [
+        204,
+        1,
+        181
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100000101",
+      "lower_numerators": [
+        205,
+        0,
+        177
+      ],
+      "upper_numerators": [
+        206,
+        1,
+        178
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100001000",
+      "lower_numerators": [
+        204,
+        0,
+        178
+      ],
+      "upper_numerators": [
+        205,
+        1,
+        179
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100001001",
+      "lower_numerators": [
+        204,
+        0,
+        179
+      ],
+      "upper_numerators": [
+        205,
+        1,
+        180
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100001100",
+      "lower_numerators": [
+        205,
+        0,
+        178
+      ],
+      "upper_numerators": [
+        206,
+        1,
+        179
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100100000",
+      "lower_numerators": [
+        206,
+        0,
+        176
+      ],
+      "upper_numerators": [
+        207,
+        1,
+        177
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100100001",
+      "lower_numerators": [
+        206,
+        0,
+        177
+      ],
+      "upper_numerators": [
+        207,
+        1,
+        178
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001001100100100100",
+      "lower_numerators": [
+        207,
+        0,
+        176
+      ],
+      "upper_numerators": [
+        208,
+        1,
+        177
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100000101101101",
+      "lower_numerators": [
+        215,
+        0,
+        167
+      ],
+      "upper_numerators": [
+        216,
+        1,
+        168
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100000101101111",
+      "lower_numerators": [
+        215,
+        1,
+        167
+      ],
+      "upper_numerators": [
+        216,
+        2,
+        168
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001000101101",
+      "lower_numerators": [
+        211,
+        0,
+        171
+      ],
+      "upper_numerators": [
+        212,
+        1,
+        172
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001000101",
+      "lower_numerators": [
+        209,
+        0,
+        173
+      ],
+      "upper_numerators": [
+        210,
+        1,
+        174
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001001000",
+      "lower_numerators": [
+        208,
+        0,
+        174
+      ],
+      "upper_numerators": [
+        209,
+        1,
+        175
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001001001",
+      "lower_numerators": [
+        208,
+        0,
+        175
+      ],
+      "upper_numerators": [
+        209,
+        1,
+        176
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001001100",
+      "lower_numerators": [
+        209,
+        0,
+        174
+      ],
+      "upper_numerators": [
+        210,
+        1,
+        175
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001100000",
+      "lower_numerators": [
+        210,
+        0,
+        172
+      ],
+      "upper_numerators": [
+        211,
+        1,
+        173
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001100001",
+      "lower_numerators": [
+        210,
+        0,
+        173
+      ],
+      "upper_numerators": [
+        211,
+        1,
+        174
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001001100100",
+      "lower_numerators": [
+        211,
+        0,
+        172
+      ],
+      "upper_numerators": [
+        212,
+        1,
+        173
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100000101",
+      "lower_numerators": [
+        213,
+        0,
+        169
+      ],
+      "upper_numerators": [
+        214,
+        1,
+        170
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100001000",
+      "lower_numerators": [
+        212,
+        0,
+        170
+      ],
+      "upper_numerators": [
+        213,
+        1,
+        171
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100001001",
+      "lower_numerators": [
+        212,
+        0,
+        171
+      ],
+      "upper_numerators": [
+        213,
+        1,
+        172
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100001100",
+      "lower_numerators": [
+        213,
+        0,
+        170
+      ],
+      "upper_numerators": [
+        214,
+        1,
+        171
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100100000",
+      "lower_numerators": [
+        214,
+        0,
+        168
+      ],
+      "upper_numerators": [
+        215,
+        1,
+        169
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100100001",
+      "lower_numerators": [
+        214,
+        0,
+        169
+      ],
+      "upper_numerators": [
+        215,
+        1,
+        170
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100100010",
+      "lower_numerators": [
+        214,
+        1,
+        168
+      ],
+      "upper_numerators": [
+        215,
+        2,
+        169
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100100100",
+      "lower_numerators": [
+        215,
+        0,
+        168
+      ],
+      "upper_numerators": [
+        216,
+        1,
+        169
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100001100100110",
+      "lower_numerators": [
+        215,
+        1,
+        168
+      ],
+      "upper_numerators": [
+        216,
+        2,
+        169
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100000101101",
+      "lower_numerators": [
+        219,
+        0,
+        163
+      ],
+      "upper_numerators": [
+        220,
+        1,
+        164
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100000101111",
+      "lower_numerators": [
+        219,
+        1,
+        163
+      ],
+      "upper_numerators": [
+        220,
+        2,
+        164
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001000101",
+      "lower_numerators": [
+        217,
+        0,
+        165
+      ],
+      "upper_numerators": [
+        218,
+        1,
+        166
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001000111",
+      "lower_numerators": [
+        217,
+        1,
+        165
+      ],
+      "upper_numerators": [
+        218,
+        2,
+        166
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001000",
+      "lower_numerators": [
+        216,
+        0,
+        166
+      ],
+      "upper_numerators": [
+        217,
+        1,
+        167
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001001",
+      "lower_numerators": [
+        216,
+        0,
+        167
+      ],
+      "upper_numerators": [
+        217,
+        1,
+        168
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001010",
+      "lower_numerators": [
+        216,
+        1,
+        166
+      ],
+      "upper_numerators": [
+        217,
+        2,
+        167
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001011",
+      "lower_numerators": [
+        216,
+        1,
+        167
+      ],
+      "upper_numerators": [
+        217,
+        2,
+        168
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001100",
+      "lower_numerators": [
+        217,
+        0,
+        166
+      ],
+      "upper_numerators": [
+        218,
+        1,
+        167
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001001110",
+      "lower_numerators": [
+        217,
+        1,
+        166
+      ],
+      "upper_numerators": [
+        218,
+        2,
+        167
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100000",
+      "lower_numerators": [
+        218,
+        0,
+        164
+      ],
+      "upper_numerators": [
+        219,
+        1,
+        165
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100001",
+      "lower_numerators": [
+        218,
+        0,
+        165
+      ],
+      "upper_numerators": [
+        219,
+        1,
+        166
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100010",
+      "lower_numerators": [
+        218,
+        1,
+        164
+      ],
+      "upper_numerators": [
+        219,
+        2,
+        165
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100011",
+      "lower_numerators": [
+        218,
+        1,
+        165
+      ],
+      "upper_numerators": [
+        219,
+        2,
+        166
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100100",
+      "lower_numerators": [
+        219,
+        0,
+        164
+      ],
+      "upper_numerators": [
+        220,
+        1,
+        165
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100001100110",
+      "lower_numerators": [
+        219,
+        1,
+        164
+      ],
+      "upper_numerators": [
+        220,
+        2,
+        165
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100000101",
+      "lower_numerators": [
+        221,
+        0,
+        161
+      ],
+      "upper_numerators": [
+        222,
+        1,
+        162
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100000111",
+      "lower_numerators": [
+        221,
+        1,
+        161
+      ],
+      "upper_numerators": [
+        222,
+        2,
+        162
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001000",
+      "lower_numerators": [
+        220,
+        0,
+        162
+      ],
+      "upper_numerators": [
+        221,
+        1,
+        163
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001001",
+      "lower_numerators": [
+        220,
+        0,
+        163
+      ],
+      "upper_numerators": [
+        221,
+        1,
+        164
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001010",
+      "lower_numerators": [
+        220,
+        1,
+        162
+      ],
+      "upper_numerators": [
+        221,
+        2,
+        163
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001011",
+      "lower_numerators": [
+        220,
+        1,
+        163
+      ],
+      "upper_numerators": [
+        221,
+        2,
+        164
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001100",
+      "lower_numerators": [
+        221,
+        0,
+        162
+      ],
+      "upper_numerators": [
+        222,
+        1,
+        163
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100001110",
+      "lower_numerators": [
+        221,
+        1,
+        162
+      ],
+      "upper_numerators": [
+        222,
+        2,
+        163
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100100000",
+      "lower_numerators": [
+        222,
+        0,
+        160
+      ],
+      "upper_numerators": [
+        223,
+        1,
+        161
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100100001",
+      "lower_numerators": [
+        222,
+        0,
+        161
+      ],
+      "upper_numerators": [
+        223,
+        1,
+        162
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100001100100100100100",
+      "lower_numerators": [
+        223,
+        0,
+        160
+      ],
+      "upper_numerators": [
+        224,
+        1,
+        161
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100000101101101101",
+      "lower_numerators": [
+        239,
+        0,
+        143
+      ],
+      "upper_numerators": [
+        240,
+        1,
+        144
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001000101101101",
+      "lower_numerators": [
+        231,
+        0,
+        151
+      ],
+      "upper_numerators": [
+        232,
+        1,
+        152
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001000101101",
+      "lower_numerators": [
+        227,
+        0,
+        155
+      ],
+      "upper_numerators": [
+        228,
+        1,
+        156
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001000101",
+      "lower_numerators": [
+        225,
+        0,
+        157
+      ],
+      "upper_numerators": [
+        226,
+        1,
+        158
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001001000",
+      "lower_numerators": [
+        224,
+        0,
+        158
+      ],
+      "upper_numerators": [
+        225,
+        1,
+        159
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001001001",
+      "lower_numerators": [
+        224,
+        0,
+        159
+      ],
+      "upper_numerators": [
+        225,
+        1,
+        160
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001001100",
+      "lower_numerators": [
+        225,
+        0,
+        158
+      ],
+      "upper_numerators": [
+        226,
+        1,
+        159
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001100000",
+      "lower_numerators": [
+        226,
+        0,
+        156
+      ],
+      "upper_numerators": [
+        227,
+        1,
+        157
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001100001",
+      "lower_numerators": [
+        226,
+        0,
+        157
+      ],
+      "upper_numerators": [
+        227,
+        1,
+        158
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001001100100",
+      "lower_numerators": [
+        227,
+        0,
+        156
+      ],
+      "upper_numerators": [
+        228,
+        1,
+        157
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100000101",
+      "lower_numerators": [
+        229,
+        0,
+        153
+      ],
+      "upper_numerators": [
+        230,
+        1,
+        154
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100001000",
+      "lower_numerators": [
+        228,
+        0,
+        154
+      ],
+      "upper_numerators": [
+        229,
+        1,
+        155
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100001001",
+      "lower_numerators": [
+        228,
+        0,
+        155
+      ],
+      "upper_numerators": [
+        229,
+        1,
+        156
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100001100",
+      "lower_numerators": [
+        229,
+        0,
+        154
+      ],
+      "upper_numerators": [
+        230,
+        1,
+        155
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100100000",
+      "lower_numerators": [
+        230,
+        0,
+        152
+      ],
+      "upper_numerators": [
+        231,
+        1,
+        153
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100100001",
+      "lower_numerators": [
+        230,
+        0,
+        153
+      ],
+      "upper_numerators": [
+        231,
+        1,
+        154
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001001100100100",
+      "lower_numerators": [
+        231,
+        0,
+        152
+      ],
+      "upper_numerators": [
+        232,
+        1,
+        153
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100000101101",
+      "lower_numerators": [
+        235,
+        0,
+        147
+      ],
+      "upper_numerators": [
+        236,
+        1,
+        148
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001000101",
+      "lower_numerators": [
+        233,
+        0,
+        149
+      ],
+      "upper_numerators": [
+        234,
+        1,
+        150
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001001000",
+      "lower_numerators": [
+        232,
+        0,
+        150
+      ],
+      "upper_numerators": [
+        233,
+        1,
+        151
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001001001",
+      "lower_numerators": [
+        232,
+        0,
+        151
+      ],
+      "upper_numerators": [
+        233,
+        1,
+        152
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001001100",
+      "lower_numerators": [
+        233,
+        0,
+        150
+      ],
+      "upper_numerators": [
+        234,
+        1,
+        151
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001100000",
+      "lower_numerators": [
+        234,
+        0,
+        148
+      ],
+      "upper_numerators": [
+        235,
+        1,
+        149
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001100001",
+      "lower_numerators": [
+        234,
+        0,
+        149
+      ],
+      "upper_numerators": [
+        235,
+        1,
+        150
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100001100100",
+      "lower_numerators": [
+        235,
+        0,
+        148
+      ],
+      "upper_numerators": [
+        236,
+        1,
+        149
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100000101",
+      "lower_numerators": [
+        237,
+        0,
+        145
+      ],
+      "upper_numerators": [
+        238,
+        1,
+        146
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100001000",
+      "lower_numerators": [
+        236,
+        0,
+        146
+      ],
+      "upper_numerators": [
+        237,
+        1,
+        147
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100001001",
+      "lower_numerators": [
+        236,
+        0,
+        147
+      ],
+      "upper_numerators": [
+        237,
+        1,
+        148
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100001100",
+      "lower_numerators": [
+        237,
+        0,
+        146
+      ],
+      "upper_numerators": [
+        238,
+        1,
+        147
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100100000",
+      "lower_numerators": [
+        238,
+        0,
+        144
+      ],
+      "upper_numerators": [
+        239,
+        1,
+        145
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100100001",
+      "lower_numerators": [
+        238,
+        0,
+        145
+      ],
+      "upper_numerators": [
+        239,
+        1,
+        146
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100001100100100100",
+      "lower_numerators": [
+        239,
+        0,
+        144
+      ],
+      "upper_numerators": [
+        240,
+        1,
+        145
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100000101101101",
+      "lower_numerators": [
+        247,
+        0,
+        135
+      ],
+      "upper_numerators": [
+        248,
+        1,
+        136
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001000101101",
+      "lower_numerators": [
+        243,
+        0,
+        139
+      ],
+      "upper_numerators": [
+        244,
+        1,
+        140
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001000101",
+      "lower_numerators": [
+        241,
+        0,
+        141
+      ],
+      "upper_numerators": [
+        242,
+        1,
+        142
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001001000",
+      "lower_numerators": [
+        240,
+        0,
+        142
+      ],
+      "upper_numerators": [
+        241,
+        1,
+        143
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001001001",
+      "lower_numerators": [
+        240,
+        0,
+        143
+      ],
+      "upper_numerators": [
+        241,
+        1,
+        144
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001001100",
+      "lower_numerators": [
+        241,
+        0,
+        142
+      ],
+      "upper_numerators": [
+        242,
+        1,
+        143
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001100000",
+      "lower_numerators": [
+        242,
+        0,
+        140
+      ],
+      "upper_numerators": [
+        243,
+        1,
+        141
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001100001",
+      "lower_numerators": [
+        242,
+        0,
+        141
+      ],
+      "upper_numerators": [
+        243,
+        1,
+        142
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001001100100",
+      "lower_numerators": [
+        243,
+        0,
+        140
+      ],
+      "upper_numerators": [
+        244,
+        1,
+        141
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100000101",
+      "lower_numerators": [
+        245,
+        0,
+        137
+      ],
+      "upper_numerators": [
+        246,
+        1,
+        138
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100001000",
+      "lower_numerators": [
+        244,
+        0,
+        138
+      ],
+      "upper_numerators": [
+        245,
+        1,
+        139
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100001001",
+      "lower_numerators": [
+        244,
+        0,
+        139
+      ],
+      "upper_numerators": [
+        245,
+        1,
+        140
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100001100",
+      "lower_numerators": [
+        245,
+        0,
+        138
+      ],
+      "upper_numerators": [
+        246,
+        1,
+        139
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100100000",
+      "lower_numerators": [
+        246,
+        0,
+        136
+      ],
+      "upper_numerators": [
+        247,
+        1,
+        137
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100100001",
+      "lower_numerators": [
+        246,
+        0,
+        137
+      ],
+      "upper_numerators": [
+        247,
+        1,
+        138
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100001100100100",
+      "lower_numerators": [
+        247,
+        0,
+        136
+      ],
+      "upper_numerators": [
+        248,
+        1,
+        137
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100000101101",
+      "lower_numerators": [
+        251,
+        0,
+        131
+      ],
+      "upper_numerators": [
+        252,
+        1,
+        132
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001000101",
+      "lower_numerators": [
+        249,
+        0,
+        133
+      ],
+      "upper_numerators": [
+        250,
+        1,
+        134
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001001000",
+      "lower_numerators": [
+        248,
+        0,
+        134
+      ],
+      "upper_numerators": [
+        249,
+        1,
+        135
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001001001",
+      "lower_numerators": [
+        248,
+        0,
+        135
+      ],
+      "upper_numerators": [
+        249,
+        1,
+        136
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001001100",
+      "lower_numerators": [
+        249,
+        0,
+        134
+      ],
+      "upper_numerators": [
+        250,
+        1,
+        135
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001100000",
+      "lower_numerators": [
+        250,
+        0,
+        132
+      ],
+      "upper_numerators": [
+        251,
+        1,
+        133
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001100001",
+      "lower_numerators": [
+        250,
+        0,
+        133
+      ],
+      "upper_numerators": [
+        251,
+        1,
+        134
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100001100100",
+      "lower_numerators": [
+        251,
+        0,
+        132
+      ],
+      "upper_numerators": [
+        252,
+        1,
+        133
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100000101",
+      "lower_numerators": [
+        253,
+        0,
+        129
+      ],
+      "upper_numerators": [
+        254,
+        1,
+        130
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100001000",
+      "lower_numerators": [
+        252,
+        0,
+        130
+      ],
+      "upper_numerators": [
+        253,
+        1,
+        131
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100001001",
+      "lower_numerators": [
+        252,
+        0,
+        131
+      ],
+      "upper_numerators": [
+        253,
+        1,
+        132
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100001100",
+      "lower_numerators": [
+        253,
+        0,
+        130
+      ],
+      "upper_numerators": [
+        254,
+        1,
+        131
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100100000",
+      "lower_numerators": [
+        254,
+        0,
+        128
+      ],
+      "upper_numerators": [
+        255,
+        1,
+        129
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100100001",
+      "lower_numerators": [
+        254,
+        0,
+        129
+      ],
+      "upper_numerators": [
+        255,
+        1,
+        130
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "101100100100100100100100",
+      "lower_numerators": [
+        255,
+        0,
+        128
+      ],
+      "upper_numerators": [
+        256,
+        1,
+        129
+      ],
+      "denominator": 256,
+      "region": "near_axis"
+    },
+    {
+      "path": "110110110110110110110110",
+      "lower_numerators": [
+        255,
+        255,
+        0
+      ],
+      "upper_numerators": [
+        256,
+        256,
+        1
+      ],
+      "denominator": 256,
+      "region": "dense_balanced_corner"
+    }
+  ],
+  "implication": "Every positive-penalty singular affine-weak global winner in the strict parameter domain lies in the retained union, subject to the stated physical-singularity reduction.",
+  "not_claimed": [
+    "complete affine exclusion",
+    "other-chamber exclusion",
+    "model-wide singularity absence",
+    "model-wide continuum absence"
+  ],
+  "false_completion_rejected": true,
+  "evidence_sha256": {
+    "experiments/output/affine-singular-exact-cover-v1.json": "0b381f39e473dff145075b74785f90fbff03a2780e7459c389dceb045d2430d7",
+    "certificates/affine-exact-cover-replay-v1.json": "2ad3cc6f93030a25add656186fb1f977acc63dc9068233e7ca916cc439631772",
+    "experiments/output/affine-singular-multiplier-v1.json": "b58fc4442234778e8fedc7297d208ea18e177337d95591f52f16233b07a6776c",
+    "certificates/affine-multiplier-replay-v1.json": "58cec2bf98cb06bf7c2dd0c71e51d4b77b196bd6194dcc7cc143de9312a9cd46",
+    "experiments/output/affine-singular-trial-multiplier-v1.json": "fdfbf21b457efb90be6c3e987de1696ceeac2c012dc557de78e6930b1cb52869",
+    "certificates/affine-trial-witness-replay-v1.json": "cc16de138466fd446fb22294f027a644a7ff87f5f61c4ef6086b4c3c783b6f83",
+    "certificates/affine-trial-cut-check-v1.json": "3f3a13c1358267cbea277d76f79b6d50d42bcd18c74e865fca80767346439691"
+  },
+  "environment": {
+    "python": "3.13.4",
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "source_sha256": "097b92a00ab885b7075b397f3941d1c4cfd3bd5380e94b4db28b2836b2e86e36"
+}

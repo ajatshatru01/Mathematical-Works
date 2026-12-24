@@ -1,0 +1,21 @@
+{
+  "status": "strict mixed singular global winners excluded",
+  "lower": "11/16",
+  "upper": "3/4",
+  "counts": {
+    "E": 1623,
+    "gap1": 1468,
+    "penalty": 705,
+    "negative": 23,
+    "positive": 1548,
+    "gap2": 4,
+    "scalar": 3306
+  },
+  "leaves": 8677,
+  "input_hash": "264659655db32ae32d17a68e496544139551112758fe3d19ce692ba3a2efaf3b",
+  "source": "aca4e04b345501fa9697c0c3eccc5e89e291559374f0c21f0d77165ff84d91e1",
+  "wrong_sign_and_missing_leaf_rejected": true,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0"
+}

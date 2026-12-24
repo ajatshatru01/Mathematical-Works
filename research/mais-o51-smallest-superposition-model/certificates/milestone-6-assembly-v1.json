@@ -1,0 +1,17 @@
+{
+  "status": "verified assembly and provenance gate",
+  "date": "2026-12-07",
+  "scope": "Documentation and pinned-evidence integrity; not new global exclusion or external audit",
+  "pinned_checks": 211,
+  "false_digest_rejected": true,
+  "evidence_sha256": {
+    "certificates/end-to-end-completeness-audit-v1.json": "d2d5f22b650bc253f03a109f0ef36c3ff793ae4de1ee6747a549de5fdabd3aae",
+    "certificates/established-case-reconciliation-v1.json": "cb077d73271c34102b584434b0bfe161b88872a5d397baa2a96e0b2db2a66352"
+  },
+  "source_hashes": {
+    "results/final-classification-theorem.md": "d067d1e75b3bb73c9c4c1e3fe0ce02c2004e90633b11c8fc04346749506f034e",
+    "results/milestone-6-completion-reconciliation.md": "bdb1937c7decf6b797990762951dce04707860b5a90b1b9eb88d9c8adca3f3ad",
+    "experiments/check_final_assembly.py": "577855c6430231317d46cb46492f05fef4542233d2b0c9b6f057679acca478e8"
+  },
+  "python": "3.13.4"
+}

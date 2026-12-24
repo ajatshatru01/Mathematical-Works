@@ -1,0 +1,41 @@
+{
+  "status": "exact transverse residual and weighted order checks",
+  "jacobian": "8/3",
+  "orders": [
+    [
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ]
+  ],
+  "false_cubic_order_rejected": true,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "source": "afee4d85b8d34007de118de1081a56ea992b8a0d91268c7770c1ca50ce11f65a"
+}

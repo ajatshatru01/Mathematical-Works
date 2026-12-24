@@ -1,0 +1,91 @@
+{
+  "base": "16cc06ba74df975d62d30ca9c49430f2f7448776212a19e23e3603efc570cbaf",
+  "source": "225b1ef3cd1aa0a87ea750703170a1be03dbe550a4dd0653e84eb069030c656e",
+  "reports": {
+    "h2124": {
+      "tree": "98b1956ca3a29a3273d00a680c6b1aa4e4a42564f0c443759c6a0d33adc77a7a",
+      "audit": "1e6bbe2b03c1131256edcbc3265b36ddf2b29d5b9fc84773a8342ec5bbf1c110",
+      "parents": 94,
+      "leaves": 8942,
+      "pending_for_quartic": 0,
+      "counts": {
+        "axis": 3556,
+        "det": 3171,
+        "bias": 1168,
+        "cubic": 978,
+        "joint": 20,
+        "negative": 3,
+        "centered-det": 3,
+        "penalty": 43
+      }
+    },
+    "h24": {
+      "tree": "2bc747c802a503e5dca84611b74258f720d7a2efaff584f5a48f4089c69cec08",
+      "audit": "358df95d9c503971fdab8f5eb20604389f007b1569eb2bdef402586c30bb7743",
+      "parents": 24,
+      "leaves": 14330,
+      "pending_for_quartic": 488,
+      "counts": {
+        "axis": 2265,
+        "bias": 2921,
+        "cubic": 4780,
+        "det": 3148,
+        "negative-fold": 184,
+        "negative": 872,
+        "joint": 128,
+        "centered-det": 6,
+        "penalty": 26
+      },
+      "reduced": "da5dcb0e31da23745a657b954844da48a8cebecab7dc695c018cdd65a641c841",
+      "quartic_counts": {
+        "reduced": 1922
+      }
+    },
+    "h2527": {
+      "tree": "c63012451c11ca1ba87b64f0650e2e70a34f2032b4fde27debff8853c45ef049",
+      "audit": "766164d25cb3290c20523b57f3032be98887fb502685c81ca31d1f2e8645213f",
+      "parents": 41,
+      "leaves": 29974,
+      "pending_for_quartic": 317,
+      "counts": {
+        "axis": 625,
+        "negative-fold": 702,
+        "det": 7088,
+        "cubic": 9666,
+        "bias": 6661,
+        "negative": 5246,
+        "joint": 240,
+        "direct-fourth": 7714,
+        "centered-det": 26,
+        "penalty": 65
+      },
+      "reduced": "e298e6f7eac2c2c010115ebc4684c7faaa7f54a5e446463a2693667d5a84b66c",
+      "quartic_counts": {
+        "reduced": 568
+      }
+    },
+    "h27": {
+      "tree": "8c9e5462d73f6b79c390c79c2a58c74e2ed978c4252d1ac7a71d6c325e27bf64",
+      "audit": "476e217732dcc2071ca7304a1b1bf53cffb638c95ada9df502e27d0b969094a6",
+      "parents": 14,
+      "leaves": 12800,
+      "pending_for_quartic": 0,
+      "counts": {
+        "axis": 179,
+        "negative": 2697,
+        "negative-fold": 377,
+        "bias": 2978,
+        "cubic": 3341,
+        "det": 3513,
+        "joint": 49,
+        "direct-fourth": 7406,
+        "centered-det": 6,
+        "penalty": 69
+      }
+    }
+  },
+  "common": [],
+  "mixed": [],
+  "missing_and_altered_rejected": true,
+  "status": "complete strict interiors"
+}

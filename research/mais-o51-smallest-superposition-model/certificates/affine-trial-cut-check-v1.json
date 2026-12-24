@@ -1,0 +1,22 @@
+{
+  "status": "verified trial identities and exact original-loss cross-check",
+  "scope": "Symbolic trial coefficient/comparison restoration plus one exact physical cross-check for each cut; no completed singularity exclusion",
+  "records": [
+    {
+      "divisor": 4,
+      "original_objective_identity": true,
+      "trial_objective_identity": true,
+      "restored_comparison_identity": true,
+      "false_sign_and_value_rejected": true
+    },
+    {
+      "divisor": 2,
+      "original_objective_identity": true,
+      "trial_objective_identity": true,
+      "restored_comparison_identity": true,
+      "false_sign_and_value_rejected": true
+    }
+  ],
+  "cut_sha256": "1810a87d7aaefcc9acf2bf1c9d099f9571478dd11cb46e10d6923ccd8bd34c8d",
+  "source_sha256": "ca2899d7512901e0a463f9b265f9b6b1400fcc312d74fba2587e72c1fe9e86b1"
+}

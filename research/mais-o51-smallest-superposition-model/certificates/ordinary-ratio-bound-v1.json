@@ -1,0 +1,54 @@
+{
+  "bounds": [
+    {
+      "chart": "common",
+      "denominator": "9/4 - s/4",
+      "degree": [
+        8,
+        5,
+        3,
+        3
+      ],
+      "min": "0",
+      "max": "14274111600"
+    },
+    {
+      "chart": "common",
+      "denominator": "7/3 - s/3",
+      "degree": [
+        8,
+        5,
+        3,
+        3
+      ],
+      "min": "0",
+      "max": "449467200"
+    },
+    {
+      "chart": "common",
+      "denominator": "5/2 - s/2",
+      "degree": [
+        8,
+        5,
+        3,
+        3
+      ],
+      "min": "0",
+      "max": "746550000"
+    },
+    {
+      "chart": "mixed",
+      "denominator": "s + 1",
+      "degree": [
+        8,
+        5,
+        3,
+        2
+      ],
+      "min": "0",
+      "max": "1209600"
+    }
+  ],
+  "python": "3.13.4",
+  "source": "c3fdc70a367f7163098c1dc3e63dbde887e08943fda33f929eeeb3e91493e2d6"
+}

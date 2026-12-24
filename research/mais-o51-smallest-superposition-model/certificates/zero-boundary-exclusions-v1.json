@@ -1,0 +1,73 @@
+{
+  "status": "verified",
+  "scope": "zero-penalty weak chamber, asymmetric interference and ratio exclusions near S1 and S2",
+  "records": [
+    {
+      "boundary": "S1",
+      "test": "weak ++-- exclusion",
+      "leaves": 10
+    },
+    {
+      "boundary": "S1",
+      "test": "asymmetric common interference below one half",
+      "leaves": 1523
+    },
+    {
+      "boundary": "S1",
+      "test": "common ratio exclusion",
+      "ratio": [
+        "0",
+        "9/25"
+      ],
+      "leaves": 1
+    },
+    {
+      "boundary": "S1",
+      "test": "common ratio exclusion",
+      "ratio": [
+        "2/3",
+        "1"
+      ],
+      "leaves": 93
+    },
+    {
+      "boundary": "S2",
+      "test": "weak ++-- exclusion",
+      "leaves": 12
+    },
+    {
+      "boundary": "S2",
+      "test": "asymmetric common interference below one half",
+      "leaves": 6835
+    },
+    {
+      "boundary": "S2",
+      "test": "common ratio exclusion",
+      "ratio": [
+        "0",
+        "9/25"
+      ],
+      "leaves": 1
+    },
+    {
+      "boundary": "S2",
+      "test": "common ratio exclusion",
+      "ratio": [
+        "2/3",
+        "1"
+      ],
+      "leaves": 106
+    }
+  ],
+  "false_sign_rejected": true,
+  "python": "3.13.4",
+  "source_hashes": {
+    "experiments/check_zero_boundary_exclusions.py": "aa60934e919a611761d2a0f492aca3538da7206d6a47359c03e13e3cfa86b83a",
+    "experiments/probe_dense_finite_bias.py": "8c656788b8444b02b55fafbb827ec1f98bc7698ea8320d7138cb21f8549bf847",
+    "experiments/check_intermediate_exchange.py": "bccf7adcffb964accbe059289f9e610a5b8d162b739dfa5f83268dcf963c58bf",
+    "experiments/check_central_rays.py": "f12c9deb08c848b8422d1e17c5fb36e41c783571d72318cb76183dfc9df184e3",
+    "experiments/probe_low_chambers.py": "450959983aa69ed52c1321301c1d0013f360d57e5e2d5cd2c9d5205c089612f8",
+    "experiments/check_unequal_low_exchange_preconditioned.py": "b0297c36a92af41bc10ca44d2dbc98530f856408c99c8409fbc3c0aabd671776",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef"
+  }
+}

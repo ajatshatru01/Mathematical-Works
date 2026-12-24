@@ -1,0 +1,27 @@
+{
+  "status": "verified focused synthetic boundary controls",
+  "records": [
+    {
+      "case": "chamber_change_corner_2",
+      "truth": true
+    },
+    {
+      "case": "chamber_change_corner_3",
+      "truth": false
+    },
+    {
+      "case": "continuous_winning_fiber",
+      "truth": true
+    },
+    {
+      "case": "zero_penalty_phase_closure",
+      "truth": true
+    }
+  ],
+  "scope": "Tests predicate semantics, not occurrence of these exceptional phenomena in MAIS.",
+  "source_hashes": {
+    "experiments/check_exceptional_event_labels.py": "155633367ec1c0469d3c7cd619db71c8c7a31b8e407188880c21d19cc74f9c08",
+    "solver/critical_graph_events.py": "055b1db538f5859a88e6b0a1af6e0cd55f9f0db67fe09bafa666600e217e5d9e",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18"
+  }
+}

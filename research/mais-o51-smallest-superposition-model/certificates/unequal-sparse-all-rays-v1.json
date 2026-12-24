@@ -1,0 +1,68 @@
+{
+  "status": "verified",
+  "scope": "all positive-penalty rays for 0<q<=2^-60 and 0<I<=q",
+  "participation_dependency_sha256": "0619c5c1b5ce05fc25d9edb12878a3c40ad1e96cff11dc5e663dfd80b0dfe928",
+  "q_upper": "1/1152921504606846976",
+  "participating_k_window": [
+    "4267/10000",
+    "1"
+  ],
+  "all_winner_interference_window": [
+    "1/5",
+    "99/100"
+  ],
+  "quotient_shape_order": [
+    "x",
+    "y",
+    "h",
+    "t"
+  ],
+  "quotient_shape_box": [
+    [
+      "-5",
+      "5"
+    ],
+    [
+      "-3",
+      "3"
+    ],
+    [
+      "-1",
+      "1"
+    ],
+    [
+      "1/5",
+      "99/100"
+    ]
+  ],
+  "quotient_value_error_per_unit_z": "6702449182727275842600915379955206786493/19218751714857043125669525366767616000",
+  "quotient_Hessian_entry_error_per_unit_z": "1178913389926438528663544837672514348024947/14414063786142782344252144025075712000",
+  "margins": {
+    "strict quotient Hessian negativity on enlarged box": "2745784060658045410038183709463078452999711169/19346228926231621298440366301744370926223360000",
+    "threshold maximum lower margin": "1/20",
+    "threshold maximum upper margin": "4869/42670",
+    "threshold exclusion gap outside [.2,.7]": "6588233/50331648000",
+    "g0 derivative factor increases in t": "78311/125000",
+    "g0 increases on [.99,1]": "2177/15000",
+    "trial gap minimized at k=1": "3570399/100000000",
+    "global exclusion of interference >=.99": "7289931454088628690892132384240152794461391543/1592282216150750724151470477509824767590400000000",
+    "strong chamber strict positive corner": "268435081/26843545600",
+    "strong chamber negative corner": "265845599156983173543132057909906637/1329227995784915870597964051066650625",
+    "weak mixed corner 1/5": "32622803835038513228495331392989503989593819/203892524681077134544095404558467688808354375",
+    "weak mixed corner 99/100": "8074132810716151298854359396659692102768573/815570098724308538176381618233870755233417500",
+    "strong bias normalized y bound": "132922799578491585906874900499818087/265845599156983174119592810213330125",
+    "weak bias normalized h bound": "265845598538013154476902672763768013/265845599156983174119592810213330125"
+  },
+  "false_gap_rejected": true,
+  "false_curvature_rejected": true,
+  "source_hashes": {
+    "experiments/check_unequal_sparse_all_rays.py": "a3bed9df1f97169f46b7d5b1fa123ea672b02189c8d9a1013a68a02415d36bc2",
+    "solver/sparse_threshold_chart.py": "7b70391da5fbe5e4327528ba30dfc52ef3ac608c5e9bb7ef2ff5a29749c7af3c",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+  },
+  "python": "3.13.4",
+  "versions": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5"
+  }
+}

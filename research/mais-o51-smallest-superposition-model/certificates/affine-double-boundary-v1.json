@@ -1,0 +1,210 @@
+{
+  "status": "verified limiting polynomial identities and exclusion argument",
+  "chart": "d=q*y; 1-h=q^2*z; x=8*z-1",
+  "limiting_conditions": "0<y<=1/2, 0<x<=4*y, T=0, P>=0",
+  "proof": "x<=2. For x>=3/4, T=x*(4*x-9)+4*y*(3-4*x)<0. Hence x<3/4. The identity (3-4*x)*P-(x-1)*T=-2*x^2 contradicts P>=0 and T=0.",
+  "scope": "Excludes finite limiting shapes with y>0 and x>0 in this chart. Does not prove a uniform finite-q exclusion. x=0 forces y=0 in the closed limiting system; that degenerate corner and unbounded scaled coordinates remain separate.",
+  "records": [
+    {
+      "polynomial": "importance_num",
+      "q_order": 2,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              0,
+              1
+            ],
+            "-48"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "6"
+          ]
+        ]
+      }
+    },
+    {
+      "polynomial": "importance_den",
+      "q_order": 2,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              1,
+              0
+            ],
+            "-24"
+          ]
+        ]
+      }
+    },
+    {
+      "polynomial": "weak",
+      "q_order": 2,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              1,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "1/2"
+          ]
+        ]
+      }
+    },
+    {
+      "polynomial": "axis1_num",
+      "q_order": 3,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              1,
+              0
+            ],
+            "-24"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "48"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "-6"
+          ]
+        ]
+      }
+    },
+    {
+      "polynomial": "axis2_num",
+      "q_order": 7,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              3,
+              1
+            ],
+            "-144"
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            "36"
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            "288"
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            "-180"
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "polynomial": "fold",
+      "q_order": 4,
+      "leading": {
+        "variables": [
+          "y",
+          "z"
+        ],
+        "terms": [
+          [
+            [
+              1,
+              1
+            ],
+            "-82944"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "18144"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "165888"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-88128"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "8424"
+          ]
+        ]
+      }
+    }
+  ],
+  "false_identity_sign_rejected": true,
+  "input_sha256": "48050305e36e15f8e801d6d8f1aba2dab0263f9902cfecf73d78e0f7c6181c59",
+  "source_sha256": "432a815134d5929c5862f43cfb4aae18fe0a3a4311a9f2260335222bc73230f5"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "scope": "environment supplement for the listed completed structural certificates",
+  "python": "3.13.4",
+  "packages": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "python-flint": "0.9.0",
+    "scipy": "1.18.1"
+  },
+  "certificate_hashes": {
+    "unequal-parameter-rectangle-v1.json": "9352204bbbd482d677ac69990c5c31378ea3b58bcd01591e28ab4697cbeb1338",
+    "unequal-parameter-rectangle-expanded-v1.json": "debb1f3bcdfdb95d7a1752ffaa57475e21a16ddeea00ce17cb542f2986ef7bc4",
+    "unequal-internal-exchange-v4.json": "1c57e477b4f847331ef141ddefd167c46b7896d7b48f0aae0d684293c90dbe13",
+    "unequal-exchange-ray-threshold-v1.json": "657cd81f90923fc09588730e72f241269816d7510e1f312d87ea22cf5e30eae3",
+    "unequal-exchange-tail-v3.json": "8f8b3eabfa6134a66dbadf1950445d4b2f08227b87bb9a534bedcb6b3b5b3edd",
+    "unequal-activation-transition-v2.json": "e972108d9f0a2983673d964e52103e52fa99c5d75ab253b2ee7468ea5a9707ad",
+    "unequal-activation-band-v2.json": "03ccd9bcfb17df5dd3ee5a427f7201ddd0bd8855c103e5d48fe2f5764b77804d",
+    "unequal-affine-continuation-v1.json": "742cc5930a2a661d0cfaa542c825957ae40db6d6eaf2b51faf77a06160b88aa7",
+    "unequal-activation-ray-threshold-v1.json": "5f30ff7bae077febd983c975055d43e175cdb3b81a9aabe7daca5c4eca4e6ba6",
+    "unequal-activation-upper-ray-v2.json": "65c77c8e5b09b8d41cf103af31d917292184eb4d25cd6e8e77f4895679d4a98c"
+  },
+  "note": "Exact polynomial checks; numerical roots are hints certified by rational contractions. Local replay logs additionally record command, CPU, memory and completion status."
+}

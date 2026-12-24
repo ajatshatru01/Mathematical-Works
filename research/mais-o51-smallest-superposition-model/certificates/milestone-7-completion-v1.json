@@ -1,0 +1,17 @@
+{
+  "milestone": 7,
+  "status": "complete",
+  "criterion": "exact algorithmic classification",
+  "successful_jobs": 109,
+  "anchor_selector": {
+    "required": false,
+    "executed": false
+  },
+  "next_milestone": 8,
+  "evidence": {
+    "results/milestone-7-completion.md": "6c892c9b76b03635ea20ed5d8e3fd8aa37abfbf14943f2174791369dc0bd890a",
+    "results/milestone-7-export-audit.md": "8ace3f8838fa6ad359bdb01f5755cc11c4cda152afac8c5121fdb5b0663167d2",
+    "certificates/milestone-7-export-audit-v1.json": "65557892a19e399f3870029336424d78ed315214ead4fe4eb6438d5cc6b328b9",
+    "experiments/check_m7_completion.py": "8bcacdaf9ab666e28252d77b008784323079d85af0feef42296d19d87bae6eed"
+  }
+}

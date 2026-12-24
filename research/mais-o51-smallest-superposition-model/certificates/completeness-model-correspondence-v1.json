@@ -1,0 +1,15 @@
+{
+  "status": "verified exact model correspondence",
+  "counts": {
+    "scalar_identities": 12,
+    "interface_jets": 8,
+    "stationary_systems": 72
+  },
+  "false_identity_rejected": true,
+  "scope": "Identities for all parameter symbols; no numerical sampling. Global existence and axis optimality are imported analytic theorems.",
+  "source_hashes": {
+    "experiments/check_completeness_model_correspondence.py": "ee884ba70af8a37afe0c410b5bdddca4a716ce0da725baa0888e23df09ac7723",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+  }
+}

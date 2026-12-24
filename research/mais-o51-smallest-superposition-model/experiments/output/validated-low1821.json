@@ -1,0 +1,22 @@
+{
+  "completed": 13539,
+  "available": 13539,
+  "counts": {
+    "bias": 4046,
+    "cubic": 5380,
+    "centered-det": 169,
+    "axis": 480,
+    "penalty": 1030,
+    "det": 903,
+    "signal": 16,
+    "negative-fold": 1515
+  },
+  "finished": true,
+  "chart": "common",
+  "digest": "19d7e2f4b81e55b03b0916f29c5c5ff37cf89b0b65de31ed893097608d46511a",
+  "source": "075066661092f5e110762c73a8880f7a885a64c5cdf6c803466c68de300b6aa3",
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0",
+  "precision": 224
+}

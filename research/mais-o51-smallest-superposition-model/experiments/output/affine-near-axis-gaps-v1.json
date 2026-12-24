@@ -1,0 +1,340 @@
+{
+  "status": "partial boundary multiplier exclusions",
+  "processed": 11,
+  "excluded": [
+    {
+      "path": "001001001001001101001011",
+      "proofs": {
+        "interior_cusp": {
+          "open_face_multiplier": {
+            "names": [
+              "negative_importance_num",
+              "negative_penalty_num",
+              "axis1",
+              "axis2",
+              "swap_num",
+              "fold",
+              "trial_4",
+              "trial_2",
+              "gap_axis1",
+              "gap_axis2",
+              "negative_fold",
+              "extra_positive",
+              "extra_negative",
+              "axis_positive",
+              "axis_negative"
+            ],
+            "shifts": [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "integer_weights": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              120590,
+              406300,
+              0,
+              0,
+              10230,
+              0,
+              496137,
+              0,
+              0,
+              15319
+            ]
+          }
+        },
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        },
+        "activation_seam": {
+          "single_open_face": "extra_positive"
+        }
+      }
+    },
+    {
+      "path": "101100100001100001100100",
+      "proofs": {
+        "common": {
+          "single_open_face": "gap_axis1"
+        }
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "path": "001001001001001001001001",
+      "proofs": {}
+    },
+    {
+      "path": "001001001001001001001101",
+      "proofs": {
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        }
+      }
+    },
+    {
+      "path": "001001001001001001001111",
+      "proofs": {
+        "interior_cusp": {
+          "open_face_multiplier": {
+            "names": [
+              "negative_importance_num",
+              "negative_penalty_num",
+              "weak",
+              "axis1",
+              "axis2",
+              "swap_num",
+              "fold",
+              "trial_4",
+              "trial_2",
+              "gap_axis1",
+              "gap_axis2",
+              "negative_fold",
+              "extra_positive",
+              "extra_negative",
+              "axis_positive",
+              "axis_negative"
+            ],
+            "shifts": [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "integer_weights": [
+              0,
+              0,
+              8,
+              0,
+              0,
+              0,
+              833,
+              520921,
+              0,
+              0,
+              3273,
+              0,
+              519771,
+              0,
+              3770,
+              0
+            ]
+          }
+        },
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        }
+      }
+    },
+    {
+      "path": "001001001001001001101001",
+      "proofs": {
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        },
+        "activation_seam": {
+          "single_open_face": "extra_positive"
+        }
+      }
+    },
+    {
+      "path": "001001001001001001101011",
+      "proofs": {
+        "interior_cusp": {
+          "open_face_multiplier": {
+            "names": [
+              "negative_importance_num",
+              "negative_penalty_num",
+              "weak",
+              "axis1",
+              "axis2",
+              "swap_num",
+              "fold",
+              "trial_4",
+              "trial_2",
+              "gap_axis1",
+              "gap_axis2",
+              "negative_fold",
+              "extra_positive",
+              "extra_negative",
+              "axis_positive",
+              "axis_negative"
+            ],
+            "shifts": [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "integer_weights": [
+              0,
+              0,
+              5,
+              0,
+              133986,
+              0,
+              0,
+              393623,
+              0,
+              0,
+              2688,
+              0,
+              518274,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        }
+      }
+    },
+    {
+      "path": "001001001001001001101101",
+      "proofs": {
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        },
+        "activation_seam": {
+          "single_open_face": "extra_positive"
+        }
+      }
+    },
+    {
+      "path": "001001001001001001101111",
+      "proofs": {
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        }
+      }
+    },
+    {
+      "path": "001001001001001101001001",
+      "proofs": {
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        },
+        "activation_seam": {
+          "single_open_face": "extra_positive"
+        }
+      }
+    },
+    {
+      "path": "001001001001001101011001",
+      "proofs": {
+        "interior_cusp": {
+          "open_face_multiplier": {
+            "names": [
+              "negative_importance_num",
+              "negative_penalty_num",
+              "weak",
+              "axis1",
+              "axis2",
+              "swap_num",
+              "fold",
+              "trial_4",
+              "trial_2",
+              "gap_axis1",
+              "gap_axis2",
+              "negative_fold",
+              "extra_positive",
+              "extra_negative",
+              "axis_positive",
+              "axis_negative"
+            ],
+            "shifts": [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            "integer_weights": [
+              0,
+              0,
+              31,
+              0,
+              54683,
+              0,
+              0,
+              500859,
+              0,
+              0,
+              16207,
+              0,
+              476796,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "interior_zero_interference_derivative": {
+          "single_open_face": "extra_negative"
+        }
+      }
+    }
+  ],
+  "false_face_control_rejected": true,
+  "parent_sha256": "4db197afe0cfc815b17d69a9fb9e9726d42814158ffc089f80c5ba1e644cbe37",
+  "map_sha256": "48050305e36e15f8e801d6d8f1aba2dab0263f9902cfecf73d78e0f7c6181c59",
+  "trial_cuts_sha256": "1810a87d7aaefcc9acf2bf1c9d099f9571478dd11cb46e10d6923ccd8bd34c8d",
+  "saturation_sha256": "7ae652499d21a0543804b21bd2517fd1faf667d75716779923456248b1e95a15",
+  "gap_saturation_sha256": "7fab0cd40cf66e895279a7ff528d00a4ea26d804a7f588195e9dd7bccfd1f138",
+  "source_sha256": "64de64c869375f6705ec8c6f0e02ca675dc2f4ee16b34d2e06ebf207f718979c"
+}

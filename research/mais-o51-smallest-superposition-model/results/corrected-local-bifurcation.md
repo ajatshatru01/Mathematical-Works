@@ -2,6 +2,12 @@
 
 Date: 2026-11-27. Status: `verified` for the local coefficients, admissible minimizing slopes, and positive reduced quartic at the I=1 cubic-zero point. Global phase selection is `unverified`.
 
+**Scope update, 2026-12-05:** `milestone-6-local-tricritical-unfolding.md`
+now proves the global disappearance interpretation near (S0,1), using
+the subsequently completed equal-importance exhaustion and the unequal
+orientation bound. The local calculation below remains unchanged. This
+does not promote its cubic-zero curve to a global boundary at all sparsities.
+
 Consider the negative-cross-weight S-I branch near the axis (w1,w2)=(1,0), with a=1+kappa*zeta, c=zeta^2/a, b1=theta*zeta, b2=(1-c+zeta)mu, zeta>0. Work with fixed S in (0,1) and fixed I>0; the favored-axis interpretation uses I<=1. For theta in (0,1), these biases are in the claimed chambers for all sufficiently small zeta.
 
 The exact chamber expansion is

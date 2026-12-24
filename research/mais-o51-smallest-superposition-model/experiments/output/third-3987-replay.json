@@ -1,0 +1,62 @@
+{
+  "status": "EXACT_COMPUTATIONAL_CERTIFICATE",
+  "global_optimality_verified": true,
+  "params": [
+    "1/3",
+    "1",
+    "3987/1000000"
+  ],
+  "minimizer_orbits": 1,
+  "weight_configurations": 4,
+  "candidate": {
+    "root_existence_verified": true,
+    "root_uniqueness_in_box_verified": true,
+    "strict_local_minimum_verified": true,
+    "global_optimality_verified": false,
+    "parameters": {
+      "S": "1/3",
+      "I": "1",
+      "lambda": "3987/1000000"
+    },
+    "chambers": [
+      "++-+",
+      "++-+"
+    ],
+    "precision_decimal_digits": 100,
+    "objective_interval": "[0.10949194 +/- 6.21e-9]",
+    "contraction_row_bounds": [
+      "[+/- 3.60e-6]",
+      "[+/- 3.72e-6]",
+      "[+/- 2.31e-6]",
+      "[+/- 2.25e-7]"
+    ],
+    "hessian_leading_minors": [
+      "[0.3745603 +/- 5.33e-8]",
+      "[0.0730340 +/- 7.55e-8]",
+      "[0.011910 +/- 4.76e-7]",
+      "[0.020773 +/- 7.36e-7]"
+    ]
+  },
+  "counts": {
+    "scalar": 414,
+    "outside_orientation": 504,
+    "linear_gradient": 3980,
+    "loss": 41912,
+    "positive_bias_cover": 248,
+    "gradient": 289,
+    "local": 1
+  },
+  "elapsed_seconds": 143.6792341999244,
+  "proof": "Exact compact window, complete two-sign cover, strict convexity and independently certified stationary root",
+  "environment": {
+    "python": "3.13.4",
+    "packages": {
+      "sympy": "1.14.0",
+      "python-flint": "0.9.0",
+      "mpmath": "1.3.0"
+    }
+  },
+  "bundle_sha256": "b7db4eb037bef35a3dbff6a2c50c01fbb75d88a6e6f3b55a99c4967fd8f2a9bd",
+  "inputs_unchanged": true,
+  "total_replay_seconds": 163.5227864999324
+}

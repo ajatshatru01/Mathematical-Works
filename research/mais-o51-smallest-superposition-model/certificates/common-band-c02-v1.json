@@ -1,0 +1,23 @@
+{
+  "lower": "1/16",
+  "upper": "3/32",
+  "status": "strict common/common singular global winners excluded",
+  "leaves": 744,
+  "roots": 135,
+  "counts": {
+    "penalty": 401,
+    "axis": 18,
+    "bias": 57,
+    "negative-fold": 11,
+    "det": 138,
+    "cubic": 27,
+    "negative": 92
+  },
+  "missing_leaf_rejected": true,
+  "parent": "53acd31c2c149e04b4aeb5f0e972e9d97dc7ee2b38101fd20d51b826f57db81b",
+  "input_hash": "6c1d5622789258fd19ad26ca9b91b2f93bbb9f84c362959d9bfb301297114e3d",
+  "source": "513b85b13723739665c813dcc05840da8cf44eb37d4cca7a24b8ffc08a444735",
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "verified regularity identities with analytic positive-curvature dependency",
+  "bound": "At every positive nondead stationary opposite-sign bias, F_bb=2S+2(1-S)/t*(h(b)-h(b-t))>2S",
+  "dependency": "results/directive-foundations-2026-11-28.md B2: h(b)>0>=h(b-t), and h_prime(b)=1 for b>0",
+  "consequence": "E_g=N*beta_g*F_bb>0 for mixed 0<d<1 and common 0<d<=1, including their positive-bias activation interfaces",
+  "rows": [
+    {
+      "chamber": "++--",
+      "bias_scale_derivative": "d*(1 - d)",
+      "identities_verified": true
+    },
+    {
+      "chamber": "++-+",
+      "bias_scale_derivative": "d**2",
+      "identities_verified": true
+    }
+  ],
+  "false_derivative_sign_rejected": true,
+  "false_bound_Fbb_ge_2_rejected": "583/376",
+  "scope": "Eliminates bias-coordinate singularity. Does not exclude singular weight Schur complements or continuous global fibers in remaining chambers.",
+  "source_sha256": "bfdb0dfa684f04374a105cd17b60005b154f651cafa2506d0a299212526a6043"
+}

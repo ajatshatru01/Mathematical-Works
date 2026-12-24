@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "scope": "symmetric upper equal-importance axis-tie root",
+  "inequality": "partial_signal R < 0",
+  "polynomial": "-h**4*s**2/6 + h**4*s/3 - h**4/6 + 2*h**3*s**2/3 - 4*h**3*s/3 + 2*h**3/3 - h**2*s**2 + 2*h**2*s - h**2 + 2*h*s**2/3 - 4*h*s/3 + 2*h/3 - 5*s**2/12 + s/2 - 1/12",
+  "box": [
+    [
+      "115323/1000000",
+      "115723/1000000"
+    ],
+    [
+      "38169/50000",
+      "76339/100000"
+    ]
+  ],
+  "leaves": 1,
+  "reversed_sign_rejected": true,
+  "python": "3.13.4",
+  "versions": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5"
+  },
+  "source_hashes": {
+    "experiments/check_unequal_common_orientation.py": "d3213a9918ec794ee23f34355ff39862e5ef147c3a3690f46976ef2741d96388",
+    "experiments/check_sparse_exchange.py": "ddbb70f4c7893cb52b2cfc2224350da9df5c22aac77e0546aa15b3e17f396988",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef"
+  }
+}

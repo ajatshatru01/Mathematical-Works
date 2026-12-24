@@ -1,0 +1,98 @@
+{
+  "status": "verified exact input and model axis-region checks",
+  "checks": [
+    {
+      "case": "repeated_rational_root",
+      "selected_parameter": "1",
+      "configurations": 4
+    },
+    {
+      "case": "singular_isolated_tuple",
+      "selected_parameter": "1",
+      "configurations": 4
+    },
+    {
+      "case": "repeated_algebraic_root",
+      "selected_parameter": "[[1, 0, -2], 2]",
+      "configurations": 4
+    },
+    {
+      "case": "ambiguous_input",
+      "rejected": true
+    },
+    {
+      "case": "nonisolated_input",
+      "rejected": true
+    },
+    {
+      "case": "empty_input",
+      "rejected": true
+    },
+    {
+      "case": "equal_importance_axes",
+      "parameters": [
+        "1/2",
+        "1",
+        "1"
+      ],
+      "configurations": 4,
+      "backend": "global axis-bound theorem"
+    },
+    {
+      "case": "algebraic_sparsity_axes",
+      "parameters": [
+        "[[2,0,-1],2]",
+        "1",
+        "1"
+      ],
+      "configurations": 4,
+      "backend": "global axis-bound theorem"
+    },
+    {
+      "case": "algebraic_importance_axes",
+      "parameters": [
+        "1/2",
+        "[[1,0,-2],2]",
+        "1"
+      ],
+      "configurations": 2,
+      "backend": "global axis-bound theorem"
+    },
+    {
+      "case": "finite_participation_axis_region",
+      "parameters": [
+        "3/5",
+        "1/50",
+        "1/1000000"
+      ],
+      "configurations": 2,
+      "backend": "explicit participation lower-bound theorem"
+    },
+    {
+      "case": "dual_participation_axis_region",
+      "parameters": [
+        "3/5",
+        "50",
+        "1/20000"
+      ],
+      "configurations": 2,
+      "backend": "explicit participation lower-bound theorem"
+    },
+    {
+      "case": "sparse_axis_region",
+      "parameters": [
+        "1152921504606846975/1152921504606846976",
+        "1/115292150460684697600",
+        "1/1361129467683753853853498429727072845824"
+      ],
+      "configurations": 2,
+      "backend": "explicit participation lower-bound theorem"
+    }
+  ],
+  "positive_dimensional_fiber_control": "synthetic continuum retained; no occurrence claim for MAIS",
+  "scope_limits": [
+    "No non-axis equal-importance or coexistence selector validation here",
+    "Sparse test covers the certified axis subregion, not the participating sparse branch"
+  ],
+  "source_sha256": "b8afefdf1d762ae533da7596ba9fc4cae3ea60c477340cf56a610f7ccfbd9304"
+}

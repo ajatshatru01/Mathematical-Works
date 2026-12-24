@@ -1,0 +1,18 @@
+{
+  "status": "verified equal-magnitude non-axis singular-global-winner exclusion",
+  "square_excluded": 2789,
+  "square_endpoint_boxes": 335,
+  "cone_excluded": 47,
+  "last_corner_boxes": 2,
+  "missing_leaf_and_false_sign_rejected": true,
+  "scope": "0<S<1, I>0, lambda>0, equal weight magnitudes only; unequal-magnitude common and mixed remain open",
+  "inputs_sha256": {
+    "experiments/output/symmetric-quartic-homogeneous-v1.json": "5f99a585c0113160aa9874f10f157865be0d9716debb430b44458d640e11b690",
+    "certificates/symmetric-quartic-audit-v1.json": "da9b0343968895d4500322be7a0085b1880a8cb4bdb5b5afc6178dc6012e0dc7",
+    "experiments/output/symmetric-physical-curvature-v1.json": "29b0fa8c07b1d0bd7956ffebbbe22d661657064e65268e0694cd3316754332dd",
+    "experiments/output/symmetric-singular-cover-v1.json": "3840bf484fb9955e3628ba823f5309516fe4658f3c8ba8058e1931489370f64d",
+    "experiments/output/symmetric-sparse-endpoint-v1.json": "d504433768161dbef37d483a81e9c0434e02c3bf51674d75bd359b198d5cf543",
+    "certificates/symmetric-last-corner-v1.json": "7b293debd31120d950986a22e4ab19ca288ae1a01ae89d44a765d3d88c43a76a"
+  },
+  "source_sha256": "fcfd49416ee9b3deee801e639fdbac7e3c97bc89b6fc9787e4dd48a22a25e616"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "five root boxes compatible; displaced cubic and kernel rejected",
+  "records": [
+    [
+      "mixed",
+      "4/5"
+    ],
+    [
+      "common",
+      "7/25"
+    ],
+    [
+      "common",
+      "62343/100000"
+    ],
+    [
+      "common",
+      "31451/50000"
+    ],
+    [
+      "common",
+      "33727/50000"
+    ]
+  ],
+  "scope": "formula controls only",
+  "source": "3bb0dd4efa22eaa3f4334f2a8f2ae6ee3f213d0d1c0ca103f947109c996f664e"
+}

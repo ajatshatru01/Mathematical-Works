@@ -1,0 +1,64 @@
+{
+  "status": "verified focused physical output checks",
+  "axis_ray": [
+    {
+      "penalty_root_index": 1,
+      "penalty_is_section": true,
+      "axis_configurations": 4,
+      "nonaxis_orbits": 0,
+      "configurations": 4,
+      "winning_cells": [
+        {
+          "graph_cell": 4991,
+          "fiber_dimension": 0,
+          "kind": "axis",
+          "feature": 2
+        },
+        {
+          "graph_cell": 5133,
+          "fiber_dimension": 0,
+          "kind": "axis",
+          "feature": 1
+        }
+      ]
+    },
+    {
+      "penalty_root_index": 2,
+      "penalty_is_section": false,
+      "axis_configurations": 4,
+      "nonaxis_orbits": 0,
+      "configurations": 4,
+      "winning_cells": [
+        {
+          "graph_cell": 8366,
+          "fiber_dimension": 0,
+          "kind": "axis",
+          "feature": 2
+        },
+        {
+          "graph_cell": 8508,
+          "fiber_dimension": 0,
+          "kind": "axis",
+          "feature": 1
+        }
+      ]
+    }
+  ],
+  "axis_proof_dependency": "Global axis-bound theorem at S=1/2,I=1,lambda>=5/48; this test does not rerun unrestricted competition.",
+  "algebraic_prefix_fiber_count": 2,
+  "original_objective_identities": [
+    [
+      "++-+",
+      "++--"
+    ],
+    [
+      "++-+",
+      "++++"
+    ]
+  ],
+  "source_hashes": {
+    "experiments/check_physical_ray_output.py": "b56fc0878154b07ceee6a8a733769ff0d5b3bbb3f200a453249626d7631a0224",
+    "solver/critical_graph_ray.py": "70c0661a70f6b673d858c2676cf4bbbe68ad31860fbd0cd5397b575004107e07",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18"
+  }
+}

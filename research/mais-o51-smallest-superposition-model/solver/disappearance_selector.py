@@ -10,6 +10,7 @@ from fractions import Fraction
 from functools import lru_cache
 from itertools import product
 import json
+import os
 from pathlib import Path
 import sys
 
@@ -18,10 +19,20 @@ from z3.z3num import Numeral, RealVar, isolate_roots
 from threshold_cells import cells, distinct, factors, project, rational, value, roots
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"algebraic"))
 from unified_loss import chamber_moment
+from progress_log import stage,emit
 
 S,I,L,U,R,H,J=sp.symbols("S I lambda gain r h1 h2",real=True)
 SHAPE=(R,H,J)
 CODES=("++--","++-+","++++")
+
+
+def shape_order():
+    """Lifting order; projection eliminates the last listed variable first."""
+    names=os.environ.get('MAIS_SHAPE_ORDER','r,h1,h2').split(',')
+    byname=dict(zip(('r','h1','h2'),SHAPE))
+    if len(names)!=3 or set(names)!=set(byname):
+        raise ValueError('MAIS_SHAPE_ORDER must permute r,h1,h2')
+    return tuple(byname[name] for name in names)
 
 
 def numerator(expr):
@@ -51,13 +62,26 @@ class Chamber:
     axis_gain: sp.Expr
 
 
-def build(s,i,mode,lam=L):
+def geometrically_possible(codes):
+    """Exact positive-bias feasibility exclusion, independent of parameters.
+
+    For two ++-- outputs A=1-h1-r>0 and B=r*(1-h2)-1>0.
+    But r*A+B=-(r-1)^2-r*(h1+h2)<0. No such shape exists.
+    Other codes are retained; geometric feasibility alone is not optimality.
+    """
+    return tuple(codes)!=("++--","++--")
+
+
+def build(s,i,mode,lam=L,include_infeasible=False):
     q=1-s
     v=q/3-q*q/4
     D=(1+i)*q/3-i*v
     cases=[]
     for ca,cb in product(CODES,repeat=2):
         if (ca,cb)==("++++","++++"):
+            continue
+        if not include_infeasible and not geometrically_possible((ca,cb)):
+            emit('chamber_pruned',chamber=[ca,cb],reason='positive_bias_geometry_contradiction')
             continue
         left,bl=moments(s,True,ca)
         right,br=moments(s,False,cb)
@@ -115,9 +139,10 @@ def shape_fiber(case,levels,order,parent,mode,keep=True):
                     B=value(n,order,point)/value(b,order,point)
                     gain=value(case.axis_gain if mode=="threshold" else U,order,point)
                     scale=gain/B
-                    r,h1,h2=point[-3:]
+                    r,h1,h2=(point[order.index(symbol)] for symbol in SHAPE)
                     corners=((h1-one,h1+r-one),(h2-one,h2+one/r-one))
                     nodes.append({"codes":case.codes,"shape_cells":path,"dimension":dim,
+                                  "shape_variable_order":[str(symbol) for symbol in order[-3:]],
                                   "strong_feature":1 if r>one else 2 if r<one else "equal",
                                   "interfaces":[[k for k,c in enumerate(row,2) if c.is_zero()] for row in corners],
                                   "sample":[v.sexpr() for v in (r,h1,h2)],
@@ -234,22 +259,25 @@ def normalized_run(sarg,iarg,mode,penalty=None):
         shared.append(L)
     if mode!="threshold":
         shared.append(U)
-    order=tuple(shared)+SHAPE
+    order=tuple(shared)+shape_order()
     D,cases=build(s,i,mode,lam)
     m=len(shared)
     local=[]
     base={sp.sympify(p) for p in (s,1-s,i,1-i,lam)}
     if mode!="threshold":
         base.add(U-D)
-    for case in cases:
+    for case_index,case in enumerate(cases,1):
         # Refine by magnitude ordering as well as activation corners. Without
         # this cut a sample's weight ordering need not label its whole cell.
         polys=[p for p,rel in case.tests]+[case.boundary,R-1]
-        lev=descend(polys,order,m-1)
+        with stage('chamber_projection',chamber=list(case.codes),index=case_index,total=len(cases)):
+            lev=descend(polys,order,m-1)
         base.update(lev.pop(m-1))
         local.append(lev)
-    common=descend(base,shared,len(fixed))
+    with stage('common_projection',input_polynomials=len(base)):
+        common=descend(base,shared,len(fixed))
     def walk(point,path,descriptions):
+        emit('base_lift',depth=len(point),cell_indices=path)
         j=len(point)
         sm=sv if sv is not None else (point[shared.index(S)] if S in shared[:j] else None)
         im=iv if iv is not None else (point[shared.index(I)] if I in shared[:j] else None)

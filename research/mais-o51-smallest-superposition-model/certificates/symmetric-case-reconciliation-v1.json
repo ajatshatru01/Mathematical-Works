@@ -1,0 +1,76 @@
+{
+  "status": "verified",
+  "scope": "Universal symmetric stationary family and exact transport of two independent algebraic roots; global exclusions inherited separately",
+  "universal_symmetric_family_identity": true,
+  "records": [
+    {
+      "case": "symmetric-half",
+      "unique_positive_root_in_source_interval": true,
+      "scale_penalty_and_original_value_transport": true,
+      "wrong_penalty_rejected": true,
+      "configurations": 2
+    },
+    {
+      "case": "three-fifths-coexistence",
+      "unique_positive_root_in_source_interval": true,
+      "scale_penalty_and_original_value_transport": true,
+      "wrong_penalty_rejected": true,
+      "configurations": 6
+    }
+  ],
+  "equal_importance_count_patterns": [
+    [
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      4
+    ],
+    [
+      1,
+      1,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      1,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      6
+    ],
+    [
+      0,
+      1,
+      1,
+      8
+    ],
+    [
+      1,
+      1,
+      1,
+      10
+    ]
+  ],
+  "false_value_penalty_and_family_count_rejected": true,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "source_hashes": {
+    "experiments/reconcile_symmetric_cases.py": "f34d8b369b496b9cecdd74b2ba3893647a208af65436a75ba6da3a46435b090b",
+    "experiments/check_unequal_stationary_maps.py": "ce93298523e0bfbccc47e1cfb1b98057a7cdb838842a0c4fa41fea95aaa66302",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/symmetric-half-1-001.json": "b5806d22087db220b9e001e1b6fdc6ee0a48c60170bd6ec924003eabbd839aae",
+    "certificates/exact-tie-three-fifths.json": "48fe8e97422809447089c86074ae5d200e4ec1dd2bf0394024563526aafa0425",
+    "results/milestone-4-complete.md": "4d715787b41c0de2bfe478bddf24ae4dc54b2567b9b3fa0219ca56cbe7f0616a"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "verified focused completeness contract",
+  "degenerate_merger_reported": true,
+  "orientation_change_reported": true,
+  "continuous_dimension_change_reported": true,
+  "false_threshold_tail_rejected": true,
+  "false_value_fiber_rejected": true,
+  "failed_proposal_reaches_exact_fallback": true,
+  "invalid_domain_rejected_before_solver": true,
+  "scope": "Adversarial output/control-flow checks; synthetic fibers are not claimed as MAIS occurrences.",
+  "source_hashes": {
+    "experiments/check_completeness_contract.py": "17aa4ac2cd8b803111755c7baf25da07e1b68bf524e3dd5e534c39ade074975c",
+    "solver/classification_contract.py": "b07a5ab66706867645d2cda72dbe86e5271ee4200af28d48ad50692eb1205bd9",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea",
+    "solver/complete_exact_ray_v3.py": "4bff00b9355e3a75306933fe2aa3ce6dca2f684df4d8ab34a7022280e9800b4b"
+  }
+}

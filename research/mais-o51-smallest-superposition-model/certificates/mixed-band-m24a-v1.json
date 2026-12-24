@@ -1,0 +1,95 @@
+{
+  "increments": [
+    {
+      "digest": "d0561274782a1c13bfd5b8562330af148f257fd96404286dc8613ce2e2035f54",
+      "length": 18396,
+      "counts": {
+        "axis": 6773,
+        "signal": 799,
+        "penalty": 4281,
+        "bias": 2425,
+        "det": 3361,
+        "centered-det": 742,
+        "negative-fold": 15
+      },
+      "source": "63dc4b72ae77615979f77f6fbaad6a8a60df1c6069e552fecc882d86b2ec23d9",
+      "python": "3.13.4",
+      "flint": "0.9.0",
+      "sympy": "1.14.0",
+      "precision": 224
+    },
+    {
+      "digest": "982039e4bfbc657e06dd9594d723d5f40b2b1777b9fcd545d776ed719325bac1",
+      "length": 6604,
+      "counts": {
+        "cubic": 146,
+        "penalty": 1256,
+        "bias": 569,
+        "det": 3300,
+        "centered-det": 109,
+        "axis": 1224
+      },
+      "source": "63dc4b72ae77615979f77f6fbaad6a8a60df1c6069e552fecc882d86b2ec23d9",
+      "python": "3.13.4",
+      "flint": "0.9.0",
+      "sympy": "1.14.0",
+      "precision": 224
+    },
+    {
+      "digest": "081b30d6e59e9cf138d1fc06f0497a903fddaed78872a98c54280a90484376a3",
+      "length": 10000,
+      "counts": {
+        "axis": 2684,
+        "det": 3059,
+        "cubic": 2927,
+        "bias": 1256,
+        "centered-det": 18,
+        "penalty": 24,
+        "negative-fold": 32
+      },
+      "source": "63dc4b72ae77615979f77f6fbaad6a8a60df1c6069e552fecc882d86b2ec23d9",
+      "python": "3.13.4",
+      "flint": "0.9.0",
+      "sympy": "1.14.0",
+      "precision": 224
+    },
+    {
+      "digest": "aceedeb0dd7406c8714355b940eca851886ec7cdc9f5db74fe2e30576f9f8292",
+      "length": 6764,
+      "counts": {
+        "bias": 1120,
+        "axis": 678,
+        "cubic": 2678,
+        "det": 1730,
+        "negative-fold": 241,
+        "centered-det": 4,
+        "penalty": 313
+      },
+      "source": "63dc4b72ae77615979f77f6fbaad6a8a60df1c6069e552fecc882d86b2ec23d9",
+      "python": "3.13.4",
+      "flint": "0.9.0",
+      "sympy": "1.14.0",
+      "precision": 224
+    }
+  ],
+  "status": "strict mixed singular global winners excluded",
+  "lower": "3/4",
+  "upper": "13/16",
+  "counts": {
+    "E": 1970,
+    "gap1": 1508,
+    "penalty": 383,
+    "P": 1,
+    "gap2": 27,
+    "negative": 54,
+    "positive": 1848,
+    "scalar": 41764
+  },
+  "leaves": 47555,
+  "input_hash": "c5550b6e6f7a1df7e495232c13fbe9abf48461016e75be6781618d075f6e4c26",
+  "source": "760b999650a69d73fc928a1ee5acf56f6dfb74790fdac8b89df2c67f5e93756d",
+  "wrong_sign_and_missing_leaf_rejected": true,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0"
+}

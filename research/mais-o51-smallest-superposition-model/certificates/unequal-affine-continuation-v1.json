@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "scope": "unique affine-weak stationary branch on 0<=d<=11/20; not global exhaustion",
+  "S": "3/10",
+  "I": "99999/100000",
+  "equation": "93099069*d**5*f**3/50000000 - 279297207*d**5*f**2/50000000 + 279297207*d**5*f/50000000 - 93099069*d**5/50000000 + 343*d**4*f**7/1000 - 2401*d**4*f**6/1000 + 7203*d**4*f**5/1000 - 2401*d**4*f**4/200 + 2401*d**4*f**3/200 - 7203*d**4*f**2/1000 + 2401*d**4*f/1000 - 343*d**4/1000 - 441*d**3*f**6/500 - 777*d**3*f**5/250 + 2331*d**3*f**4/100 - 2132900931*d**3*f**3/50000000 + 1621202793*d**3*f**2/50000000 - 464102793*d**3*f/50000000 + 408796941*d**3/50000000 - 1029*d**2*f**4/100 + 18669*d**2*f**3/500 - 2633398803*d**2*f**2/50000000 + 292054503*d**2*f/25000000 - 44102793*d**2/50000000 - 196*d*f**3/25 + 588*d*f**2/25 - 588*d*f/25 - 699601*d/5000000 + 126*f**2/25 + 318*f/25 - 147/50",
+  "penalty_numerator": "-72410387*d**4*f**3/2000000000 + 217231161*d**4*f**2/2000000000 - 217231161*d**4*f/2000000000 + 72410387*d**4/2000000000 + 343*d**2*f**6/240000 - 5929*d**2*f**5/120000 + 4459*d**2*f**4/48000 - 1710080449*d**2*f**3/36000000000 + 693330449*d**2*f**2/12000000000 - 1273980449*d**2*f/12000000000 - 3750913691*d**2/36000000000 - 343*d*f**4/12000 + 2401*d*f**3/60000 + 195999069*d*f**2/2000000000 + 724839493*d*f/3000000000 - 377293483*d/6000000000 + 49*f**3/2000 - 1029*f**2/40000 - 441*f/20000 + 27929069/1200000000",
+  "penalty_denominator": "49*d**2*f**3/150 - 49*d**2*f**2/50 + 49*d**2*f/50 - 49*d**2/150 + 7/5",
+  "scale_numerator": "49*d**2*f**3/300 - 49*d**2*f**2/100 + 49*d**2*f/100 - 49*d**2/300 + 7/10",
+  "scale_denominator": "-49*d**2*f**3/300 + 49*d**2*f**2/100 - 49*d**2*f/100 + 49*d**2/300 + 21*d*f**2/100 + 79*d*f/50 - 49*d/100 + 7/10",
+  "weak_feasibility": "-343*d**4*f**3/6000 + 343*d**4*f**2/2000 - 343*d**4*f/2000 + 343*d**4/6000 - 637*d**3*f**3/6000 + 637*d**3*f**2/2000 - 637*d**3*f/2000 + 637*d**3/6000 - 343*d**2*f**3/6000 + 343*d**2*f**2/2000 - 343*d**2*f/2000 - 1127*d**2/6000 + 147*d*f**2/2000 + 553*d*f/1000 - 1253*d/2000 + 49/200",
+  "domain": [
+    [
+      "0",
+      "11/20"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "check_leaves": {
+    "positive scale numerator": 1,
+    "positive scale denominator": 1,
+    "left bias sign": 1,
+    "right bias sign": 1,
+    "simple increasing bias root": 1,
+    "strictly decreasing penalty": 13,
+    "strictly increasing interference": 1,
+    "unique oriented interface": 2,
+    "affine feasible at small ratio": 1,
+    "affine infeasible at large ratio": 2
+  },
+  "false_derivative_rejected": true,
+  "axis_limit_rule": "unique 0<f<1 root E(0,f)=0; lambda_loc=V(0,f)/(2*N(0,f))",
+  "python": "3.13.4",
+  "source_hashes": {
+    "experiments/check_unequal_affine_continuation.py": "aa9f5a807ac6ea27a84900a673fa40b918feb5a1d69807da75208d92652322bb",
+    "experiments/check_dense_stationary_shape.py": "ec39c1c46a832c789d3fc1d7feec9f8f8bd84fc3f9ccf5fe86a95e2138bb42be",
+    "experiments/check_central_rays.py": "f12c9deb08c848b8422d1e17c5fb36e41c783571d72318cb76183dfc9df184e3",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "replays": [
+    {
+      "large": false,
+      "counts": {
+        "cubic": 56,
+        "fold": 91,
+        "fourth": 8,
+        "strong-bias": 3
+      },
+      "leaves": 158,
+      "input": "1312c87a4f59541bd1cccc32d317f8912c6930d6e6fda18a113894c4046221f0"
+    },
+    {
+      "large": true,
+      "counts": {
+        "same": 9,
+        "cubic": 21,
+        "axis-cubic": 52,
+        "domain": 41,
+        "fold": 23,
+        "fourth": 25
+      },
+      "leaves": 171,
+      "input": "73286f1d7dc1fbdbaf34a432505498d35f4c1b7a23c2f51fceae809239622df5"
+    }
+  ],
+  "missing_and_wrong_sign_rejected": true,
+  "precision": 256,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "sources": {
+    "verify_mixed_corner": "61f991abe9efa9673884dfabeef73fc205f215cc56f0a9b54731691498a0526f",
+    "mixed_corner_search": "ab18774e1c6bf3448a95178f21cb2d2bf7ebf40c5d2b4f9739fe9a578abf05a1",
+    "mixed_axis_jet": "3c26bbe7cad7f1ebe52b2ccfd4f7f959f614c6d0f6c77b3f0616aa68c01b7180"
+  }
+}

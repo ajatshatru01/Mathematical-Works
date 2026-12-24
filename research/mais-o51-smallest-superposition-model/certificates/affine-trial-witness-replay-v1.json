@@ -1,0 +1,13 @@
+{
+  "status": "verified partial feasible-trial exclusions",
+  "replayed_exclusions": 641,
+  "unresolved": 426,
+  "false_missing_region_rejected": true,
+  "false_zero_multiplier_rejected": true,
+  "false_internal_face_rejected": true,
+  "optimizer_called": false,
+  "integer_arithmetic": "unbounded Python integers",
+  "scope": "Trial witness replay; not a complete affine or model-wide theorem",
+  "input_sha256": "fdfbf21b457efb90be6c3e987de1696ceeac2c012dc557de78e6930b1cb52869",
+  "source_sha256": "9547cd5da4a9338d11cd2f6d94c2ed0bf39f3775ff888ddc5536ffd8a0e36706"
+}

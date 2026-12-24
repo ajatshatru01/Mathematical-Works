@@ -1,0 +1,11 @@
+{
+  "status": "independently verified physical reduced quartic maps",
+  "generic_implicit_bias_jet_checked": true,
+  "scale_elimination_jet_checked": true,
+  "false_quartic_coefficient_rejected": true,
+  "independent_moment_series_checked": true,
+  "restricted_family_monotonicity_replayed": true,
+  "scope": "At zero antisymmetric curvature, a negative reported quartic excludes a local minimum. Does not itself certify the covering regions.",
+  "input_sha256": "5f99a585c0113160aa9874f10f157865be0d9716debb430b44458d640e11b690",
+  "source_sha256": "69a34b042e1e3ccc34dd09f752be7542e854310d66e091cb5f715a2c4bcacc66"
+}

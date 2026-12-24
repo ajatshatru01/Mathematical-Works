@@ -1,0 +1,11 @@
+{
+  "status": "verified partial multiplier exclusions",
+  "replayed_exclusions": 4206,
+  "unresolved": 1067,
+  "false_missing_region_rejected": true,
+  "false_zero_multiplier_rejected": true,
+  "optimizer_called": false,
+  "scope": "Checks the stored multiplier exclusions, not completion of the affine or model-wide theorem",
+  "input_sha256": "b58fc4442234778e8fedc7297d208ea18e177337d95591f52f16233b07a6776c",
+  "source_sha256": "39422b48f0ee12feaec4e42f2d78ce50fc861e7cc77a7347cf1dfd73b2ea1228"
+}

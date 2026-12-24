@@ -18,8 +18,8 @@
   },
   "C1_C2_anchors": {
     "certified": true,
-    "lam_loc_certificate": "C:\\Users\\ajats\\Mathematical-Works\\research\\mais-o51-smallest-superposition-model\\certificates\\slice-half-1-lam_loc.json",
-    "lam_023_certificate": "C:\\Users\\ajats\\Mathematical-Works\\research\\mais-o51-smallest-superposition-model\\certificates\\slice-half-1-023.json",
+    "lam_loc_certificate": "certificates/slice-half-1-lam_loc.json",
+    "lam_023_certificate": "certificates/slice-half-1-023.json",
     "t_II_at_023": "[0.6416938649572805085601382576077081029589487917992889825175 +/- 9.24e-59]",
     "b_II_at_023": "[0.184564285250299469395198610988730889477124881710185354237 +/- 3.49e-58]",
     "elapsed_loc": 106.02260770002613,

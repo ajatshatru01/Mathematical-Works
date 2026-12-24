@@ -1,0 +1,37 @@
+{
+  "status": "verified",
+  "scope": "continuous disappearance threshold; axes alone at and above threshold",
+  "S": "3/10",
+  "I": "99999/100000",
+  "proof_inputs": {
+    "center": [
+      "21313319064128942193463971019538646033193671337249/100000000000000000000000000000000000000000000000000",
+      "630116509288231748780053983591058005464232353023/50000000000000000000000000000000000000000000000000"
+    ],
+    "radius": "1/10000000000000000000000000000000000000000",
+    "penalty_band": [
+      "630116509238231748780053983591058005464232353023/50000000000000000000000000000000000000000000000000",
+      "630116509338231748780053983591058005464232353023/50000000000000000000000000000000000000000000000000"
+    ]
+  },
+  "equations": [
+    "126*f**2/25 + 318*f/25 - 147/50",
+    "7*ell/5 - 49*f**3/2000 + 1029*f**2/40000 + 441*f/20000 - 27929069/1200000000"
+  ],
+  "root_contraction_ratio": "1264088942008294675855698791885402380577866207351979/61951594006934155721254867828206231333941341961644580000000000",
+  "exclusion_leaves": 34,
+  "threshold_configurations": 2,
+  "affine_family_sha256": "742cc5930a2a661d0cfaa542c825957ae40db6d6eaf2b51faf77a06160b88aa7",
+  "false_root_rejected": true,
+  "false_axis_optimum_rejected": true,
+  "python": "3.13.4",
+  "source_hashes": {
+    "experiments/check_unequal_activation_ray_threshold.py": "d674e6b32560e8a07c8de120796c178f624b591b0255eff2b9db74975c12c3fe",
+    "experiments/check_unequal_affine_continuation.py": "aa9f5a807ac6ea27a84900a673fa40b918feb5a1d69807da75208d92652322bb",
+    "experiments/check_unequal_internal_exchange.py": "6326901c060df73379464c9290898449631d71ee51c5cc33ac0313ea43de6242",
+    "experiments/check_unequal_parameter_rectangle.py": "2ff7ef43629147ead35bb7b155b27c7447319024fb21c9c8fd1b7e24df005250",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef"
+  }
+}

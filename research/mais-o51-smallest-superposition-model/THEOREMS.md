@@ -1,5 +1,45 @@
 # Theorem register
 
+## 2026-12-23 — Strict-interior singularity excluded
+
+**Verified computationally.** For 0<S<1, I>0 and λ>0, every non-axis
+global winner in strict common/common or strict mixed-weak has positive
+definite physical Hessian. The [unequal-magnitude proof](results/intermediate-singularity-bands.md)
+and [equal-magnitude exclusion](results/symmetric-singularity-exclusion.md)
+cover both orders and all ties. See the [final certificate](certificates/hybrid-join-complete.json).
+The [affine-weak theorem](results/affine-singularity-exclusion-complete.md)
+also includes its activation seam. The [singular interface example](results/singular-interface-winner.md)
+and [finiteness theorem](results/finite-minimizing-fibers.md) are compatible
+with this result. No classification of the entire singular interface
+locus is asserted here.
+
+## 2026-12-21 — Finite fibers and singular winners
+
+Every admissible triple has finitely many global minimizing configurations,
+at most 9184 by a coarse algebraic bound. See
+[finite minimizing fibers](results/finite-minimizing-fibers.md).
+An [isolated singular global winner](results/singular-interface-winner.md)
+exists at the mixed/common interface. [Strict interior tests](results/strict-interior-singularity-tests.md)
+exhibit singular local minima that lose globally. The strict-interior
+occurrence question was closed by the 2026-12-23 result above.
+
+## Superseding status - 2026-12-07
+
+**Milestone 6 complete under the revised exact-algorithmic criterion.**
+See [the assembled theorem](results/final-classification-theorem.md) and
+[status reconciliation](results/milestone-6-completion-reconciliation.md).
+The completeness audit and established-case reconciliation are closed at
+their stated scopes. Rational/algebraic inputs have a finite exact procedure;
+arbitrary real inputs have a semialgebraic characterization.
+
+Milestones 7-8 remain open for final independent dependency/export replay,
+adversarial audit, the deferred unrestricted anchor benchmark and publication
+assembly. Practical unrestricted non-axis ray execution is not claimed.
+Earlier status entries below are historical and superseded where they describe
+these completed Milestone 6 obligations as open. Evidence and failures remain
+preserved. Existence does not require global coercivity in all bias directions.
+
+
 **Milestone 6 progress (verified, exact whole-ray certificate).** At S=3/5,
 I=9/10 every 0<lambda<lambda_c has exactly one sign orbit (two configurations),
 with original feature 1 larger and both chambers ++-+. There is no internal

@@ -1,0 +1,36 @@
+{
+  "status": "independently verified complete exclusion of all 425 near-axis boxes",
+  "target_boxes": 425,
+  "saturated_cusp_exclusions": 414,
+  "saturated_axis_comparison_exclusions": 2,
+  "sparse_chart_exclusions": 9,
+  "unresolved_target_boxes": 0,
+  "candidate_degeneracy": "covered by the completed partition and corrected v2 comparison; not a singular global winner in the audited region",
+  "scope": "Positive-penalty affine-weak non-axis global winners in the strict model domain. No physical Hessian singularity in the audited near-axis remainder.",
+  "remaining_affine_boxes": 1,
+  "remaining_affine_region": "255/256<=q,d<1; 0<h<=1/256",
+  "other_chambers": "not resolved by this certificate",
+  "false_out_of_chart_box_rejected": true,
+  "false_incomplete_partition_rejected": true,
+  "evidence_sha256": {
+    "experiments/output/affine-singular-trial-multiplier-v1.json": "fdfbf21b457efb90be6c3e987de1696ceeac2c012dc557de78e6930b1cb52869",
+    "experiments/output/affine-near-axis-saturated-v1.json": "4db197afe0cfc815b17d69a9fb9e9726d42814158ffc089f80c5ba1e644cbe37",
+    "certificates/affine-near-axis-cusp-replay-v1.json": "f2a37f5e807d3c70299705cdd4e20c2aee40bb934492094ec9f67f023596d580",
+    "experiments/output/affine-near-axis-gaps-v1.json": "c9259706cd2206914bce29b1be01aa7c62baa9eedf050b320fba1f2e072432ad",
+    "certificates/affine-near-axis-gaps-replay-v1.json": "f47739b8ebe9181d3e1847c22f9bb14cc6af01ee9bedd278486ebccd1b896024",
+    "certificates/affine-sparse-bounds-v1.json": "30c8e1a3a28aaf42911b38f1d5ae1c5cab9a449893cb0d5fbc9987be3985077a",
+    "certificates/affine-sparse-bounds-replay-v1.json": "97d44ca243fbbe3a4c518dcb282112e3f23c357b9d7e05a414549bad5a5b942f",
+    "experiments/output/affine-sparse-cover-v1.json": "defe15b7096d88389f0e874f9dee0f44347d4c418040b963b746a858b45d47c5",
+    "certificates/affine-sparse-chart-replay-v1.json": "2bf3c46fe4e3909d45d91b911a8dca588284924a1b5bb2c34d2d1d53a0d0f658",
+    "certificates/affine-axis-saturation-replay-v1.json": "f9d7dca79e034f00e45d5249f84afe3085264ad4098ca460efc63dbce61a3da5",
+    "certificates/affine-axis-candidate-exclusion-v2.json": "90c1d88371ccf1db24ad731fe8c59cbb6640c7e3647daea83b9ca5f816f7011e",
+    "certificates/affine-exclusion-audit-summary-v1.json": "463868c7935fc99f36ddf90a1af93b05599df5ed78c792df6b867cf9fedaac14"
+  },
+  "environment": {
+    "python": "3.13.4",
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "source_sha256": "85a0498c9638cb39e3435ffd5c095abd3405e1e0d6b608419013ca68cd2e631e"
+}

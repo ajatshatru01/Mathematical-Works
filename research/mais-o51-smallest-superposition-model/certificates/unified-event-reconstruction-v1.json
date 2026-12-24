@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "scope": "Exact rational-center original-objective correspondence and serialization controls; not an independent root or global exclusion proof",
+  "results": [
+    {
+      "input": "unified-low-exchange-v1.json",
+      "sha256": "a331b41ab8cb47d36493ac8b8f78a50ed898da43dcec085e78966cce0db2830a",
+      "orbits": 2,
+      "rejected_corruptions": [
+        "same_sign",
+        "wrong_count",
+        "wrong_penalty_coordinate",
+        "wrong_loss"
+      ]
+    },
+    {
+      "input": "unified-activation-v1.json",
+      "sha256": "d1e01e81e020ccca596f38979ecfb5c27c69a0e1dbbd8f3f3192f00f096598a2",
+      "orbits": 1,
+      "rejected_corruptions": [
+        "same_sign",
+        "wrong_count",
+        "wrong_penalty_coordinate",
+        "wrong_loss"
+      ]
+    }
+  ],
+  "checker_sha256": "b9f58b7feb0ccec5a6ed430e3c259d840180e91c228098fdcfe511dc168cfb06"
+}

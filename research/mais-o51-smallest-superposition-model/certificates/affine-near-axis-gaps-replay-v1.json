@@ -1,0 +1,14 @@
+{
+  "status": "verified partial near-axis exclusions",
+  "stage": "gaps",
+  "replayed_exclusions": 2,
+  "unresolved": 9,
+  "false_missing_region_rejected": true,
+  "false_zero_multiplier_rejected": true,
+  "false_internal_face_rejected": true,
+  "optimizer_called": false,
+  "integer_arithmetic": "unbounded Python integers",
+  "scope": "Trial witness replay; not a complete affine or model-wide theorem",
+  "input_sha256": "c9259706cd2206914bce29b1be01aa7c62baa9eedf050b320fba1f2e072432ad",
+  "source_sha256": "4a62d7a180fcdbe18793eee3cc0319a1929d2eec3b2690d38105f63a887874f3"
+}

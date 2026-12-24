@@ -1,0 +1,31 @@
+{
+  "lower": "9/32",
+  "upper": "5/16",
+  "leaves": 11489,
+  "counts": {
+    "diagonal": 272,
+    "bias": 1937,
+    "centered-det": 51,
+    "axis": 433,
+    "det": 2758,
+    "penalty": 2040,
+    "signal": 1,
+    "negative-fold": 639,
+    "negative": 499,
+    "cubic": 3357,
+    "joint": 62
+  },
+  "inputs": [
+    "64f17c3fb730e6af712deedb1c453b2adb52c7fd68ef85b983252e5cd0e01c40",
+    "6404c6136ffc542c699409f2600001494b75841e7190083a6f270926120544e4",
+    "82c5142bd2f4d741675981955d71f6387face6af1c17cef3a41b3896567120f3"
+  ],
+  "parent": "53acd31c2c149e04b4aeb5f0e972e9d97dc7ee2b38101fd20d51b826f57db81b",
+  "missing_rejected": true,
+  "opposite_sign_rejected": true,
+  "source": "624af860d91a3cf6e064a0ddb14357ffd83dafeae074d8d7d8ffd39973505b75",
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0",
+  "precision": 224
+}

@@ -1,0 +1,15 @@
+{
+  "leaves": 43466,
+  "counts": {
+    "stationarity": 24921,
+    "cubic": 2086,
+    "domain": 16459
+  },
+  "source": "8fe8d99679ca2177f960007df34ab5e6769521f5deef0dfc10a7c0b37a62d4a7",
+  "input": "693f13f4538843dbfbb9d15bdd6bfb49ade7da54a324ef88018a18b327e2d012",
+  "missing_and_wrong_sign_rejected": true,
+  "precision": 256,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0"
+}

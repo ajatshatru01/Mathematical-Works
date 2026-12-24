@@ -1,0 +1,18 @@
+{
+  "status": "verified necessary equations and sign-preserving comparisons for d>0",
+  "steps_by_case": {
+    "cusp": 2,
+    "interference_derivative": 0,
+    "weak": 0,
+    "axis1": 1,
+    "axis2": 2
+  },
+  "false_saturation_rejected": true,
+  "comparison_signs_checked": true,
+  "scope": "Algebraic implications only; does not itself exclude all near-axis boxes",
+  "input_sha256": {
+    "affine-axis-saturation-v1.json": "7ae652499d21a0543804b21bd2517fd1faf667d75716779923456248b1e95a15",
+    "affine-axis-gap-saturation-v2.json": "7fab0cd40cf66e895279a7ff528d00a4ea26d804a7f588195e9dd7bccfd1f138"
+  },
+  "source_sha256": "c5cb5fa577279dac3d6feb4b1228374f7715ad1a43807d01a0fc889cc803de1a"
+}

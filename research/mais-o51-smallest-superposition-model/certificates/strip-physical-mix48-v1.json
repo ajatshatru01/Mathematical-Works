@@ -1,0 +1,29 @@
+{
+  "mixed": true,
+  "core": "5f2f014da6c5c00386cd698eb88fa3f4c33f3cbfdb7516db145d928cfef092ff",
+  "domain": [
+    1,
+    5,
+    4,
+    8
+  ],
+  "leaves": 64861,
+  "counts": {
+    "axis": 23,
+    "stationarity": 12024,
+    "gradient": 12849,
+    "value": 725,
+    "fold": 13772,
+    "third": 17653,
+    "empty": 37,
+    "fourth": 6111,
+    "axis-full": 1667
+  },
+  "input": "00bd25fd60c4d4c52e91972a57ae12fcc53c02b2447820c38cedf47e1465f433",
+  "source": "3e13e11f82997b6ce1d1437bfdf08dc340c170cf729f6a2b22b6af857b3d88ef",
+  "missing_and_reversal_rejected": true,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "precision": 256
+}

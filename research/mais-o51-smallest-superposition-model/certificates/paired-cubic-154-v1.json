@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "cubic": 154
+  },
+  "missing_rejected": true,
+  "cusp_rejected": true,
+  "parent": "64f17c3fb730e6af712deedb1c453b2adb52c7fd68ef85b983252e5cd0e01c40",
+  "pilot": "30acc7cc663c99b62c1bd61bd959c6161fa45894967aa5b8b36f9c8af85f6361",
+  "source": "bc78a74b5717e316823fe282c25fb7aa6e4bdcdf7fc973a69bd8e8da817f0e43",
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "precision": 224
+}

@@ -42,6 +42,8 @@ def main() -> None:
     c4 = hs.certify_C4_middle_t_exclusion(dps=36)
     print("  C4:", json.dumps(c4), flush=True)
     c12 = hs.certify_C1_C2_anchors(cert_dir=ROOT / "certificates", dps=60)
+    for key in ("lam_loc_certificate", "lam_023_certificate"):
+        c12[key] = Path(c12[key]).resolve().relative_to(ROOT.resolve()).as_posix()
     print("  C1/C2:", json.dumps(c12), flush=True)
 
     # CLI independent replay checks on saved anchor certificates

@@ -1,0 +1,23 @@
+{
+  "bands": {
+    "common": {
+      "through": "5/16",
+      "previous": "9/32",
+      "leaves": 11489,
+      "certificate": "ba22595ea689511858e243dec7946bbe926f4811ddfd25011eadcc916f0c6f26"
+    },
+    "mixed": {
+      "through": "13/16",
+      "previous": "3/4",
+      "leaves": 47555,
+      "certificate": "27f4e51afc128d0fdeba847dfad39ec1f51e36464904155bea2651f05d5a6cc0"
+    }
+  },
+  "prior": "488e6e47423ec745c31413d0a9a18dc7ab3246165e75126b04731a550a347054",
+  "source": "6046882ace22237ce816444e24217ab11a47de01f8a9f056d034ed9a5eac9a22",
+  "rejected": [
+    "gap",
+    "inflated endpoint",
+    "omitted band"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "partial partition only",
+  "tag": "mixed",
+  "lo": 27,
+  "hi": 32,
+  "polynomial": 4604,
+  "determinant": 196,
+  "open": 1855,
+  "by_s": {
+    "31": 736,
+    "30": 278,
+    "29": 281,
+    "28": 288,
+    "27": 272
+  },
+  "missing_and_opposite_rejected": true,
+  "inputs": [
+    "bd24cbba97d6a1992d2ef24e1d38c35b612745140934fe3ff2aadaac3a1f6de8",
+    "5ab64bfb671e7559208f244c8d28b4a684769e4d899ac8f580651348ac1268a0"
+  ],
+  "source": "bd5aa299d60cf9567b1659418d64001fe6d2a66cc1d91f1f92bd0de2263e6518",
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0"
+}

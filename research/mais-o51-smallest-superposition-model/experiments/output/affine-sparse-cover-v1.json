@@ -1,0 +1,319 @@
+{
+  "status": "complete sparse-chart exclusion",
+  "cases": {
+    "cusp": {
+      "visited": 19,
+      "excluded": [
+        {
+          "path": "00",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "010",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "011000",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "0110010",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0110011",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "011010",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "0110110",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0110111",
+          "proof": [
+            "combination",
+            1
+          ]
+        },
+        {
+          "path": "0111",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "1",
+          "proof": [
+            "cusp",
+            -1
+          ]
+        }
+      ],
+      "unresolved": []
+    },
+    "zero_interference_derivative": {
+      "visited": 1,
+      "excluded": [
+        {
+          "path": "",
+          "proof": [
+            "derivative",
+            -1
+          ]
+        }
+      ],
+      "unresolved": []
+    },
+    "activation_seam": {
+      "visited": 59,
+      "excluded": [
+        {
+          "path": "00",
+          "proof": [
+            "weak",
+            1
+          ]
+        },
+        {
+          "path": "0100000",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0100001000",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0100001001",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "0100001010",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0100001011",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "01000011",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "0100010",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0100011000",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0100011001",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "0100011010",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0100011011",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "01000111",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "01001",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "0101",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "0110000",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0110001000",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0110001001",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "0110001010",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0110001011",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "01100011",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "0110010",
+          "proof": [
+            "fold",
+            1
+          ]
+        },
+        {
+          "path": "0110011000",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0110011001",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "0110011010",
+          "proof": [
+            "low",
+            1
+          ]
+        },
+        {
+          "path": "0110011011",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "01100111",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "01101",
+          "proof": [
+            "weak",
+            -1
+          ]
+        },
+        {
+          "path": "0111",
+          "proof": [
+            "fold",
+            -1
+          ]
+        },
+        {
+          "path": "1",
+          "proof": [
+            "high",
+            1
+          ]
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "max_depth": 24,
+  "max_nodes_per_case": 10000,
+  "split_axes": [
+    2,
+    1,
+    0
+  ],
+  "input_sha256": "a471f8e39e66aea860b1fdc8c5b136e7d222490c3f9fa5736d61bc183ebc1eca",
+  "source_sha256": "629c70503238be91667669ba3fcd08c1f6dfbc6e54fc2c18e6bd1d2dc4105d3f"
+}

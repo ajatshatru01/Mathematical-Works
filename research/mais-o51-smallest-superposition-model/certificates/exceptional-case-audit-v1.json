@@ -1,0 +1,368 @@
+{
+  "status": "verified focused exceptional-case audit",
+  "synthetic_controls": [
+    {
+      "case": "repeated_and_merged",
+      "scope": "synthetic algorithm-support control, not model occurrence",
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [],
+          "count": 0,
+          "dimension": -1
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            2
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            5,
+            7
+          ],
+          "count": 2,
+          "dimension": 0
+        }
+      ],
+      "missing_tower_rejected": true
+    },
+    {
+      "case": "nullified_continuum",
+      "scope": "synthetic algorithm-support control, not model occurrence",
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [
+            1
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            3,
+            4,
+            5
+          ],
+          "count": "continuum",
+          "dimension": 1
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            7
+          ],
+          "count": 1,
+          "dimension": 0
+        }
+      ],
+      "missing_tower_rejected": true
+    },
+    {
+      "case": "intersecting_root_loci",
+      "scope": "synthetic algorithm-support control, not model occurrence",
+      "fibers": [
+        {
+          "base_root_indices": [
+            0,
+            0
+          ],
+          "fiber_cells": [
+            1,
+            3
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            0,
+            1
+          ],
+          "fiber_cells": [
+            6
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            0,
+            2
+          ],
+          "fiber_cells": [
+            9,
+            11
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            0,
+            3
+          ],
+          "fiber_cells": [
+            14,
+            16
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            0,
+            4
+          ],
+          "fiber_cells": [
+            19,
+            21
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1,
+            0
+          ],
+          "fiber_cells": [
+            24,
+            26
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1,
+            1
+          ],
+          "fiber_cells": [
+            29
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1,
+            2
+          ],
+          "fiber_cells": [
+            32,
+            34
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2,
+            0
+          ],
+          "fiber_cells": [
+            37,
+            39
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2,
+            1
+          ],
+          "fiber_cells": [
+            42,
+            44
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2,
+            2
+          ],
+          "fiber_cells": [
+            47,
+            49
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2,
+            3
+          ],
+          "fiber_cells": [
+            52
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2,
+            4
+          ],
+          "fiber_cells": [
+            55,
+            57
+          ],
+          "count": 2,
+          "dimension": 0
+        }
+      ],
+      "missing_tower_rejected": true
+    },
+    {
+      "case": "degree_drop",
+      "scope": "synthetic algorithm-support control, not model occurrence",
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [],
+          "count": 0,
+          "dimension": -1
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            2
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            5,
+            7
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            3
+          ],
+          "fiber_cells": [
+            10
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            4
+          ],
+          "fiber_cells": [
+            13,
+            15
+          ],
+          "count": 2,
+          "dimension": 0
+        }
+      ],
+      "missing_tower_rejected": true
+    }
+  ],
+  "fresh_model_activation": {
+    "parameters": [
+      "3/10",
+      "99999/100000"
+    ],
+    "event": "activation",
+    "root": {
+      "ratio": "110584017251140352946744617719988025087034806618658952868232503467682351571453966533931108597984328770420896885413955323232801686861687912153562197478391901176512244771315227897908380611688042466352920748845116892682071391535179804019554219453020541502610053884730048161691571247729583977731044432942167332929774289332213546937544510399411386869834964433557578160349624277850228866428241371758853228082878545338605295225372228670205150657958434452591819469236192497461339996372021300576740650687094970614553575009332993905437211768647258934375396204538047055770051025184887976909980570284549748811292333463292142144467720349851115127075321402112103721325081970668406576603504929109064336514686182365601472768242929121595309106450312856004296362416771239551223539503037803967373937312555597197103844699664072691470424479598831856478766425482124239432490273782451108566102479494970051314002594066873617628164845160229219797301443328867184607297104142088389671535530138454822009898877926824811900541920738133687087863360940671709721947454011971841444529005564725225166907575764372004271441423191815328111326001587487698289085363653615312817711638026252520998182298585858703304554285299543333877255434893040474339312334435788097273620733507680071837/2516392432308237741671031190456751392779222084683258958428715281776143013678678074896771759257849950062928141632636582929586794925024858747985291173470491682983924557571148070421061296038785779776797512213330556025568913038877874213664895665406571884706262850546301306638311793748784800636715609123576072850071754279373455323275482503442605642410870005524923216729101018410893263803477141100242435279057198333958742071065727948987548160430772571145430008180581793694509493151285506275583004504169431482396801368175795902362761101942510912870236620418869531362008792520924740224167186260188951511470683601460232399647337253577319308109212782965432910130669764841903946308828133539980634462857937169345334333022759819375336846930396357044377992924488309769597855471696965730285833039030581729261031957159490282966270445744623012434054338038621609401912135391575319737918575529203457020187044997887005030302383359865181813853234518911958134264243278350604870867584341675115814041757267440966613801118327685529995466063476040581194867114053870042548034076166939236046861207160408971476541931885471959368480381496886222267562013563614369820085211867500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "false_displaced_root_rejected": true,
+      "variables": [
+        "d",
+        "f",
+        "normalized_penalty"
+      ],
+      "equations": [
+        "-72410387*d**6*f**3/2000000000 + 217231161*d**6*f**2/2000000000 - 217231161*d**6*f/2000000000 + 72410387*d**6/2000000000 - 2401*d**5*f**7/360000 + 16807*d**5*f**6/360000 - 16807*d**5*f**5/120000 + 16807*d**5*f**4/72000 - 16807*d**5*f**3/72000 + 16807*d**5*f**2/120000 - 16807*d**5*f/360000 + 2401*d**5/360000 + 343*d**4*f**6/20000 + 1813*d**4*f**5/30000 - 1813*d**4*f**4/4000 + 4976768839*d**4*f**3/6000000000 - 3782806517*d**4*f**2/6000000000 + 360968839*d**4*f/2000000000 - 953859529*d**4/6000000000 + 2401*d**3*f**4/12000 - 43561*d**3*f**3/60000 + 2048199069*d**3*f**2/2000000000 - 681460507*d**3*f/3000000000 + 102906517*d**3/6000000000 + 343*d**2*f**3/2250 - 343*d**2*f**2/750 + 343*d**2*f/750 + 4897207*d**2/1800000000 - 49*d*f**2/500 - 371*d*f/1500 + 343*d/6000",
+        "72410387*d**6*f**3/4000000000 - 217231161*d**6*f**2/4000000000 + 217231161*d**6*f/4000000000 - 72410387*d**6/4000000000 - 2401*d**5*f**7/720000 + 16807*d**5*f**6/720000 - 16807*d**5*f**5/240000 + 16807*d**5*f**4/144000 - 16807*d**5*f**3/144000 + 16807*d**5*f**2/240000 - 16807*d**5*f/720000 + 2401*d**5/720000 + 343*d**4*f**6/48000 + 637*d**4*f**5/8000 - 15337*d**4*f**4/48000 + 49*d**4*f**3*normalized_penalty/150 + 8320193483*d**4*f**3/18000000000 - 49*d**4*f**2*normalized_penalty/50 - 2238068483*d**4*f**2/6000000000 + 49*d**4*f*normalized_penalty/50 + 1178443483*d**4*f/6000000000 - 49*d**4*normalized_penalty/150 + 13895861*d**4/562500000 + 1029*d**3*f**4/8000 - 16121*d**3*f**3/40000 + 1656200931*d**3*f**2/4000000000 - 710379831*d**3*f/2000000000 + 285831161*d**3/4000000000 + 931*d**2*f**3/18000 - 24353*d**2*f**2/120000 + 15043*d**2*f/60000 + 7*d**2*normalized_penalty/5 - 7889*d**2/360000 - 49*d*f**2/1000 - 371*d*f/3000 + 343*d/12000",
+        "-343*d**4*f**3/6000 + 343*d**4*f**2/2000 - 343*d**4*f/2000 + 343*d**4/6000 - 637*d**3*f**3/6000 + 637*d**3*f**2/2000 - 637*d**3*f/2000 + 637*d**3/6000 - 343*d**2*f**3/6000 + 343*d**2*f**2/2000 - 343*d**2*f/2000 - 1127*d**2/6000 + 147*d*f**2/2000 + 553*d*f/1000 - 1253*d/2000 + 49/200"
+      ],
+      "center": [
+        "9629251787179436799938160237682265993785072203893/20000000000000000000000000000000000000000000000000",
+        "9541229192590931509451706439417722740025173126367/25000000000000000000000000000000000000000000000000",
+        "103662494270336974333111388178563081695852411939/50000000000000000000000000000000000000000000000000"
+      ],
+      "radius": "1/10000000000000000000000000000000000000000"
+    },
+    "canonical_chambers": [
+      "++-+",
+      "++++"
+    ],
+    "physical_orbits_at_event": 1,
+    "configurations_at_event": 2,
+    "global_exhaustion_dependency": {
+      "certificate": "certificates\\unequal-activation-transition-v2.json",
+      "sha256": "e972108d9f0a2983673d964e52103e52fa99c5d75ab253b2ee7468ea5a9707ad",
+      "source_hashes_match": true
+    },
+    "duplicate_common_representation_not_counted": true
+  },
+  "fresh_triple_slope_separation": true,
+  "triple_global_exhaustion": "Inherited established equal-importance proof, not replayed here",
+  "model_occurrence": {
+    "activation_interface": "established",
+    "exchange_meets_disappearance": "established at equal-importance SB",
+    "all_intersections_in_three_parameter_domain": "not explicitly enumerated; exact event/closure procedure available",
+    "repeated_stationary_roots": "not established by synthetic controls",
+    "merged_nonaxis_global_branches": "not established by synthetic controls",
+    "positive_dimensional_global_fiber": "neither occurrence nor universal absence established here"
+  },
+  "false_threshold_tail_rejected": true,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "evidence_sha256": {
+    "certificates/unified-activation-v1.json": "d1e01e81e020ccca596f38979ecfb5c27c69a0e1dbbd8f3f3192f00f096598a2",
+    "certificates/unified-low-exchange-v1.json": "a331b41ab8cb47d36493ac8b8f78a50ed898da43dcec085e78966cce0db2830a",
+    "certificates/unified-validation-summary-v1.json": "7d012bac6db2666c31b13f64068c0884bbb0a06f447e8af0070cc40358f8d88b",
+    "certificates/exceptional-event-labels-v1.json": "f18b970d1b5a62371d71a5801a1c94704216fe408ba97cccf1d964ff205fa0d0",
+    "certificates/exact-graph-exceptional-fibers-v1.json": "60654a404aa6915dd9dea94aaafd99a9e53fcec35c79604cf5fec8799f1629d7",
+    "results/milestone-4-sparse-exchange.md": "d198f99f0540070dade2d4b1250fb4d0ea1d6c5a821c81ab95ffd2d17e19db70",
+    "results/milestone-4-global-crossing.md": "da9fea87afcb8d1a47f1d6e7c7b01b8d67d747cc7dcd3c9091f7c988653a6bd2",
+    "results/milestone-4-complete.md": "4d715787b41c0de2bfe478bddf24ae4dc54b2567b9b3fa0219ca56cbe7f0616a"
+  },
+  "source_hashes": {
+    "experiments/audit_exceptional_cases.py": "b7859b1db5914ab45a598cab86e7460af54d95412ef4be5c1ae6b50a6df371d0",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18",
+    "solver/classification_contract.py": "b07a5ab66706867645d2cda72dbe86e5271ee4200af28d48ad50692eb1205bd9",
+    "experiments/check_inverse_event_transport.py": "69c27b68e402d4f0928c29d4825a22365eca6d62d1ef65dd0465b3ae2246b854",
+    "experiments/check_sparse_exchange_slopes.py": "7bdb6618e9b87e854dc779fee726781defccb803d4c0473ff75c89be143d3b93",
+    "experiments/check_sparse_exchange.py": "ddbb70f4c7893cb52b2cfc2224350da9df5c22aac77e0546aa15b3e17f396988",
+    "experiments/check_exact_graph_fibers.py": "81abb5835ae5698bc7e2bd3af830b702f6413dc8ecff8716fd37a792fb694c9d"
+  }
+}

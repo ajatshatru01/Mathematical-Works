@@ -1,0 +1,12 @@
+{
+  "square": true,
+  "scale": true,
+  "bias": true,
+  "schur": true,
+  "signs": [
+    1,
+    -1
+  ],
+  "false_clip_sign_rejected": true,
+  "source": "ffcbeb98dbfc2ede1a7dc6599d44bdb3825e4270d9d1d3c4d933e5951bec151b"
+}

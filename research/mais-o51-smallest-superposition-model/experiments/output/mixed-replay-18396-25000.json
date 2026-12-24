@@ -1,0 +1,17 @@
+{
+  "digest": "982039e4bfbc657e06dd9594d723d5f40b2b1777b9fcd545d776ed719325bac1",
+  "length": 6604,
+  "counts": {
+    "cubic": 146,
+    "penalty": 1256,
+    "bias": 569,
+    "det": 3300,
+    "centered-det": 109,
+    "axis": 1224
+  },
+  "source": "63dc4b72ae77615979f77f6fbaad6a8a60df1c6069e552fecc882d86b2ec23d9",
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0",
+  "precision": 224
+}

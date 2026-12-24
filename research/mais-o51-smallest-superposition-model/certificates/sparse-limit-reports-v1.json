@@ -1,0 +1,13 @@
+{
+  "hashes": {
+    "sparse-singular-limit": "2d7315c68a109ecffaaaaa02bb558495614522ff974e50fbe3b21dff30e97b3b",
+    "sparse-transverse-orders": "f787a61d2bf34f35865e9cb31520421a544042d2bf1ee72a757a863abdb519df",
+    "sparse-limit-height": "23ab23b7d44c22207b035177fd984cd046f0cf92a840a763eb14a9baff5cdba0"
+  },
+  "rejected": [
+    "exponent",
+    "degree",
+    "height"
+  ],
+  "source": "599eff1685516086f1670e82d7c7aa3a71f0af5a4b5f759861a5f42772b1b22a"
+}

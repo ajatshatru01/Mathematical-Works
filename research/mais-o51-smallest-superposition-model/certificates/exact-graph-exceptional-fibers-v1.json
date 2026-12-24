@@ -1,0 +1,1831 @@
+{
+  "status": "verified backend controls",
+  "scope": "Singular/merged/continuous algebraic fibers and self-contained output. These are synthetic controls, not claims that each event occurs in MAIS.",
+  "records": [
+    {
+      "case": "merged_repeated_branches",
+      "graph": {
+        "variable_order": [
+          "penalty",
+          "branch"
+        ],
+        "free_variables": [
+          "penalty",
+          "branch"
+        ],
+        "fixed_prefix": [],
+        "projection_levels": [
+          [
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ]
+        ],
+        "cells": [
+          {
+            "root_cell_indices": [
+              0,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 1.0)",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "0.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "1.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "(- 1.0)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "2.0"
+            ],
+            "truth": false
+          }
+        ],
+        "cell_semantics": "At each level odd indices are sections in the ordered distinct real roots of its specialized projection polynomials; even indices are intervening sectors. Nullified polynomials add no roots. All levels, including quantified levels, are retained."
+      },
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [],
+          "count": 0,
+          "dimension": -1
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            2
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            5,
+            7
+          ],
+          "count": 2,
+          "dimension": 0
+        }
+      ],
+      "false_missing_projection_rejected": true
+    },
+    {
+      "case": "continuous_exceptional_fiber",
+      "graph": {
+        "variable_order": [
+          "penalty",
+          "branch"
+        ],
+        "free_variables": [
+          "penalty",
+          "branch"
+        ],
+        "fixed_prefix": [],
+        "projection_levels": [
+          [
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ]
+        ],
+        "cells": [
+          {
+            "root_cell_indices": [
+              0,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 1.0)",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              0,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 1.0)",
+              "0.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              0,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 1.0)",
+              "1.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "(- 1.0)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "0.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "0.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "1.0"
+            ],
+            "truth": false
+          }
+        ],
+        "cell_semantics": "At each level odd indices are sections in the ordered distinct real roots of its specialized projection polynomials; even indices are intervening sectors. Nullified polynomials add no roots. All levels, including quantified levels, are retained."
+      },
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [
+            1
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            3,
+            4,
+            5
+          ],
+          "count": "continuum",
+          "dimension": 1
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            7
+          ],
+          "count": 1,
+          "dimension": 0
+        }
+      ],
+      "false_missing_projection_rejected": true
+    },
+    {
+      "case": "degree_drop",
+      "graph": {
+        "variable_order": [
+          "penalty",
+          "branch"
+        ],
+        "free_variables": [
+          "penalty",
+          "branch"
+        ],
+        "fixed_prefix": [],
+        "projection_levels": [
+          [
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "4"
+                ],
+                [
+                  [
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            }
+          ]
+        ],
+        "cells": [
+          {
+            "root_cell_indices": [
+              0,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 5.0 4.0))",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 4.0))",
+              "1.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "(- (/ 1.0 4.0))",
+              "2.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 4.0))",
+              "3.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 8.0))",
+              "(root-obj (+ (^ x 2) (* (- 6) x) 1) 1)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 8.0))",
+              "(root-obj (+ (^ x 2) (* (- 8) x) 8) 1)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 8.0))",
+              "4.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 8.0))",
+              "(root-obj (+ (^ x 2) (* (- 8) x) 8) 2)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 8.0))",
+              "(root-obj (+ (^ x 2) (* (- 10) x) 17) 2)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              3,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "(root-obj (+ (^ x 2) (* 3 x) 1) 1)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "(root-obj (+ (^ x 2) x (- 1)) 1)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              4,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "(- (/ 1.0 2.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "(root-obj (+ (^ x 2) x (- 1)) 2)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              4,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "1.0",
+              "(root-obj (+ (^ x 2) (* (- 1) x) (- 1)) 2)"
+            ],
+            "truth": false
+          }
+        ],
+        "cell_semantics": "At each level odd indices are sections in the ordered distinct real roots of its specialized projection polynomials; even indices are intervening sectors. Nullified polynomials add no roots. All levels, including quantified levels, are retained."
+      },
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [],
+          "count": 0,
+          "dimension": -1
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            2
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            5,
+            7
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            3
+          ],
+          "fiber_cells": [
+            10
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            4
+          ],
+          "fiber_cells": [
+            13,
+            15
+          ],
+          "count": 2,
+          "dimension": 0
+        }
+      ],
+      "false_missing_projection_rejected": true
+    },
+    {
+      "case": "quantified_competitor_selection",
+      "graph": {
+        "variable_order": [
+          "penalty",
+          "branch"
+        ],
+        "free_variables": [
+          "penalty",
+          "branch"
+        ],
+        "fixed_prefix": [],
+        "projection_levels": [
+          [
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty"
+              ],
+              "terms": [
+                [
+                  [
+                    1
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            },
+            {
+              "variables": [
+                "penalty",
+                "branch"
+              ],
+              "terms": [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "1"
+                ]
+              ]
+            }
+          ]
+        ],
+        "cells": [
+          {
+            "root_cell_indices": [
+              0,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 2.0)",
+              "(- 3.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              0,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 2.0)",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              0,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 2.0)",
+              "(- (/ 3.0 2.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              0,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 2.0)",
+              "(- 1.0)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              0,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 2.0)",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              0,
+              5
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 2.0)",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              0,
+              6
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- 2.0)",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 1.0)",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "(- 1.0)",
+              "(- 1.0)"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 1.0)",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              1,
+              3
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "(- 1.0)",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              1,
+              4
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- 1.0)",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "(- (/ 3.0 4.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "(- (/ 1.0 2.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "(/ 1.0 4.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              2,
+              5
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              2,
+              6
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(- (/ 1.0 2.0))",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "(- (/ 1.0 2.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              3
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              4
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "(/ 1.0 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              3,
+              5
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "0.0",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              3,
+              6
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "0.0",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "(- (/ 1.0 4.0))"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "(/ 1.0 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "(/ 3.0 4.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              4,
+              5
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              4,
+              6
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "(/ 1.0 2.0)",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              5,
+              0
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              5,
+              1
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "1.0",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              5,
+              2
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              5,
+              3
+            ],
+            "section_flags": [
+              true,
+              true
+            ],
+            "dimension": 0,
+            "sample": [
+              "1.0",
+              "1.0"
+            ],
+            "truth": true
+          },
+          {
+            "root_cell_indices": [
+              5,
+              4
+            ],
+            "section_flags": [
+              true,
+              false
+            ],
+            "dimension": 1,
+            "sample": [
+              "1.0",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              0
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "2.0",
+              "(- 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              1
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "2.0",
+              "(- 1.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              2
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "2.0",
+              "0.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              3
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "2.0",
+              "1.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              4
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "2.0",
+              "(/ 3.0 2.0)"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              5
+            ],
+            "section_flags": [
+              false,
+              true
+            ],
+            "dimension": 1,
+            "sample": [
+              "2.0",
+              "2.0"
+            ],
+            "truth": false
+          },
+          {
+            "root_cell_indices": [
+              6,
+              6
+            ],
+            "section_flags": [
+              false,
+              false
+            ],
+            "dimension": 2,
+            "sample": [
+              "2.0",
+              "3.0"
+            ],
+            "truth": false
+          }
+        ],
+        "cell_semantics": "At each level odd indices are sections in the ordered distinct real roots of its specialized projection polynomials; even indices are intervening sectors. Nullified polynomials add no roots. All levels, including quantified levels, are retained."
+      },
+      "fibers": [
+        {
+          "base_root_indices": [
+            0
+          ],
+          "fiber_cells": [
+            3,
+            5
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            1
+          ],
+          "fiber_cells": [
+            8,
+            10
+          ],
+          "count": 2,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            2
+          ],
+          "fiber_cells": [
+            17
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            3
+          ],
+          "fiber_cells": [
+            24
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            4
+          ],
+          "fiber_cells": [
+            31
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            5
+          ],
+          "fiber_cells": [
+            36
+          ],
+          "count": 1,
+          "dimension": 0
+        },
+        {
+          "base_root_indices": [
+            6
+          ],
+          "fiber_cells": [],
+          "count": 0,
+          "dimension": -1
+        }
+      ],
+      "false_missing_projection_rejected": true
+    }
+  ],
+  "source_hashes": {
+    "experiments/check_exact_graph_fibers.py": "81abb5835ae5698bc7e2bd3af830b702f6413dc8ecff8716fd37a792fb694c9d",
+    "solver/exact_graph_cells.py": "a246a29d041e3b85880c1af47f9fc6195390b297e969c5b5dfe52b8d5607520b"
+  }
+}

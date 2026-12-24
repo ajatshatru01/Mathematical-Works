@@ -1,0 +1,60 @@
+{
+  "status": "verified assembled-ray output checks",
+  "scope": "Fresh event root replay and structural checks; global interval exclusions inherited. Not unrestricted ray-selector validation.",
+  "input_sha256": "3c282040668816752329e86d1982ffb8143a143a5f1f01a77ad2c6fcaccb75d3",
+  "events": [
+    "T",
+    "A",
+    "C"
+  ],
+  "event_queries": [
+    {
+      "penalty": "T",
+      "winners": [
+        "high",
+        "low"
+      ],
+      "configurations": 4
+    },
+    {
+      "penalty": "A",
+      "winners": [
+        "affine"
+      ],
+      "configurations": 2
+    },
+    {
+      "penalty": "C",
+      "winners": [
+        "axis"
+      ],
+      "configurations": 2
+    }
+  ],
+  "point_comparisons": [
+    {
+      "penalty": "1/2000",
+      "winner": "high",
+      "fresh_point_report_sha256": "f0830c7c10761beef3f27e4ddb3d359dba346b09424677da8cf00ebc7130f2a9"
+    },
+    {
+      "penalty": "1/1000",
+      "winner": "low",
+      "fresh_point_report_sha256": "05cc021a5f4cb3f9e462e2a641bde62fad8c9ac7257f1d42bb2f306413163168"
+    },
+    {
+      "penalty": "1/250",
+      "winner": "affine",
+      "fresh_point_report_sha256": "21e5bfaac1ef2cf614b76d1a050b11c5d235363e731a544adc8d25736b39510f"
+    }
+  ],
+  "duality_involution_passed": true,
+  "false_claims_rejected": [
+    "double_counted_interface",
+    "missing_penalty_panel",
+    "reversed_event_order",
+    "displaced_serialized_event_root",
+    "decimal_center_treated_as_exact_event"
+  ],
+  "source_sha256": "421afa8cb49b43ab3c4c96592a556a85bd1dc9689d806bae3221c76d6cc5bf32"
+}

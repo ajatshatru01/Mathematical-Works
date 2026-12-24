@@ -1,0 +1,22 @@
+{
+  "results": {
+    "h24": {
+      "input": "437402dc26fccc8b870afee82cd218275a41e6b43b204881c13814aacd4fe051",
+      "roots": 488,
+      "counts": {
+        "reduced": 1922
+      },
+      "tested": 3356
+    }
+  },
+  "reversed_derivatives_rejected": true,
+  "sources": {
+    "audit_reduced_common": "5c92ce68882f15c76721c92e7cb7284a3157fd0fcb39e840410600e79203a90a",
+    "physical_reduced_fourth": "481e37cb064df86aa766d85d74f3a84b537235eb010a48710cca36bbc29a4d8f",
+    "audit_hybrid_common": "117c7d9a96905819a985f9a5d2c3933a5ea189d72894961551d007ebe61f91e4"
+  },
+  "precision": 256,
+  "python": "3.13.4",
+  "flint": "0.9.0",
+  "sympy": "1.14.0"
+}

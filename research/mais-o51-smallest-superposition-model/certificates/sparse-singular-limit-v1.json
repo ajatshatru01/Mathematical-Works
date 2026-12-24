@@ -1,0 +1,11 @@
+{
+  "mixed_third": "-(d**2 + 1)**4*(15*d**2 + 1)/(32*d**3)",
+  "common_third": "-(d - 1)*(d + 1)*(d**2 + 1)**4*(5*d**4 + 9*d**2 + 5)/(32*d**7)",
+  "common_fourth_at_one": -38,
+  "corner_limit": "-4*k",
+  "lead": "-r**3*t**2*w/12 - r**2*t**3*w/3 + r*t**4*(w/4 - 1/6) + t**4*w*(1 - w)/3",
+  "negative_controls": 4,
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "source": "ead673d20980b395f358df55ea05b1f9151bbdf61af1de2e085b7ae6b302fd53"
+}

@@ -1,0 +1,16 @@
+{
+  "common_parents": 1278,
+  "primary": 177391,
+  "residual_parents": 805,
+  "refined": 2490,
+  "mixed_tiles": 104,
+  "mixed_leaves": 148449,
+  "controls": [
+    "missing",
+    "overlap",
+    "duplicate"
+  ],
+  "source": "1dfaf6c6026c38426d2e93e9292989d0a40c4f3fa7eb54c47628208e7c21e275",
+  "python": "3.13.4",
+  "scope": "coverage only, assumes component exclusions"
+}

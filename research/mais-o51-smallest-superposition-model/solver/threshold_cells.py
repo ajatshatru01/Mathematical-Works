@@ -6,8 +6,13 @@ floating approximation. Nullified polynomials impose no sections on a fiber.
 from functools import lru_cache
 from itertools import combinations
 import sympy as sp
+import os
 from z3.z3num import Numeral, RealVar, isolate_roots
 from z3 import RealVal
+from progress_log import stage,emit
+from exact_resultant import resultant as exact_resultant
+from projection_checkpoint import cached_projection
+from exact_determinant import determinant as polynomial_determinant
 
 
 def rational(value):
@@ -19,7 +24,8 @@ def rational(value):
 def factors(expr):
     if not expr.free_symbols:
         return ()
-    return tuple(p for p, _ in sp.factor_list(expr)[1])
+    with stage('factorization',variables=len(expr.free_symbols)):
+        return tuple(p for p, _ in sp.factor_list(expr)[1])
 
 
 def polynomial_prefixes(expr, variable):
@@ -44,7 +50,8 @@ def gcd_pivots(a,b):
         return
     # The resultant fast path also handles fixed-degree coprime polynomials.
     v=sp.Dummy()
-    result=sp.resultant(sp.Poly.from_list(a,v).as_expr(),sp.Poly.from_list(b,v).as_expr(),v)
+    with stage('resultant',left_degree=m,right_degree=n):
+        result=exact_resultant(sp.Poly.from_list(a,v).as_expr(),sp.Poly.from_list(b,v).as_expr(),v)
     yield result
     if result!=0 and not result.free_symbols:
         return
@@ -54,10 +61,21 @@ def gcd_pivots(a,b):
         for coeff,count in ((a,n-j),(b,m-j)):
             for shift in range(count):
                 rows.append(([0]*shift+coeff+[0]*size)[:size])
-        yield sp.Matrix(rows).det(method="domain-ge")
+        with stage('subresultant_determinant',matrix_size=size,index=j):
+            backend=os.environ.get('MAIS_DETERMINANT_BACKEND','flint')
+            if backend not in ('sympy','flint'):
+                raise ValueError('MAIS_DETERMINANT_BACKEND must be sympy or flint')
+            determinant=(polynomial_determinant(rows) if backend=='flint' else
+                         sp.Matrix(rows).det(method="domain-ge"))
+        yield determinant
 
 
 def project(polys,var):
+    return cached_projection(polys,var,_project_uncached)
+
+
+def _project_uncached(polys,var):
+    emit('projection_start',variable=str(var),input_polynomials=len(polys))
     out=set()
     def add(expr):
         out.update(factors(expr))
@@ -75,11 +93,15 @@ def project(polys,var):
             for coeff in gcd_pivots(a,deriv):
                 add(coeff)
         active.append(prefixes)
-    for left,right in combinations(active,2):
+    pairs=len(active)*(len(active)-1)//2
+    for pair_index,(left,right) in enumerate(combinations(active,2),1):
+        emit('projection_pair',variable=str(var),pair_index=pair_index,pairs=pairs,
+             output_factors_so_far=len(out))
         for a in left:
             for b in right:
                 for coeff in gcd_pivots(a,b):
                     add(coeff)
+    emit('projection_end',variable=str(var),output_polynomials=len(out))
     return tuple(sorted(out,key=sp.default_sort_key))
 
 
@@ -123,7 +145,8 @@ def roots(expr,order,sample):
     poly=RealVar(0)
     for i in range(1,n):
         poly=poly*x+RealVar(i)
-    return isolate_roots(poly,coeffs)
+    with stage('root_isolation',variable=str(var),degree=len(coeffs)-1):
+        return isolate_roots(poly,coeffs)
 
 
 def distinct(values):

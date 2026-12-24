@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "status": "verified scoped checks; milestone 6 remains open",
+  "checks": [
+    {
+      "certificate": "certificates/participating-sparse-output-v1.json",
+      "sha256": "8b938a719fd1ac95d44c8d873fd623f69adf9b41f00d6679017f38dc693464a1",
+      "log_directory": "experiments/output/participating-sparse-output-v2",
+      "elapsed_seconds": 9.031339299981482,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/exact-graph-exceptional-fibers-v1.json",
+      "sha256": "60654a404aa6915dd9dea94aaafd99a9e53fcec35c79604cf5fec8799f1629d7",
+      "log_directory": "experiments/output/exact-graph-exceptional-fibers-v1",
+      "elapsed_seconds": 3.1335625000065193,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/exact-event-components-v1.json",
+      "sha256": "f85e48fea9a8d03b88a03a12b59fd4e734779da6bf01f038bf40b57f6dd5f9db",
+      "log_directory": "experiments/output/exact-event-components-v1",
+      "elapsed_seconds": 4.030161499977112,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/physical-ray-output-controls-v1.json",
+      "sha256": "82520e6ef45453fd38faca355d48d91d1cb459942d117588f3a706cfeaf72457",
+      "log_directory": "experiments/output/physical-ray-output-controls-v1",
+      "elapsed_seconds": 21.359948900004383,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/exact-event-ordering-v2.json",
+      "sha256": "9def4ee93748107e226cd0ccafc6550a2516218e84ae5e692bd937dad8e7a567",
+      "log_directory": "experiments/output/exact-event-ordering-v2",
+      "elapsed_seconds": 2.824638199992478,
+      "exit_code": 0
+    },
+    {
+      "certificate": "certificates/exceptional-event-labels-v1.json",
+      "sha256": "f18b970d1b5a62371d71a5801a1c94704216fe408ba97cccf1d964ff205fa0d0",
+      "log_directory": "experiments/output/exceptional-event-labels-v1",
+      "elapsed_seconds": 164.2602130000014,
+      "exit_code": 0
+    }
+  ],
+  "remaining": "Complete source-to-theorem audit and required full-model reconciliation of the assembled general selector. Do not substitute synthetic controls for model occurrence or an unrestricted ray replay."
+}

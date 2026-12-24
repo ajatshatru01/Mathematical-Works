@@ -1,0 +1,36 @@
+{
+  "charts": [
+    {
+      "chart": "++-+",
+      "degrees": [
+        4,
+        7,
+        8,
+        7
+      ],
+      "isolated_complex_bound": 1568
+    },
+    {
+      "chart": "++--",
+      "degrees": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "isolated_complex_bound": 384
+    },
+    {
+      "chart": "++++",
+      "degrees": [
+        7,
+        7,
+        7
+      ],
+      "isolated_complex_bound": 343
+    }
+  ],
+  "configuration_bound": 9184,
+  "status": "degree and scaling checks only; see analytic finiteness proof",
+  "source": "7efba7f0da5567103bd283e782dbe25ecdf1c4e23bd932b2863bdfd9ab3784a5"
+}

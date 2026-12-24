@@ -1,0 +1,26 @@
+{
+  "status": "independently verified complete sparse-chart exclusion",
+  "leaves_by_case": {
+    "cusp": 10,
+    "zero_interference_derivative": 1,
+    "activation_seam": 30
+  },
+  "Horner_substitutions_checked": [
+    "fold",
+    "cusp",
+    "interference_derivative",
+    "weak",
+    "axis1",
+    "axis2",
+    "gap_axis1",
+    "gap_axis2",
+    "negative_importance_num",
+    "negative_penalty_num"
+  ],
+  "false_missing_leaf_rejected": true,
+  "false_reversed_proof_rejected": true,
+  "scope": "All three cases in the bounded sparse chart; original-region coverage requires the sparse-bounds certificate",
+  "cover_sha256": "defe15b7096d88389f0e874f9dee0f44347d4c418040b963b746a858b45d47c5",
+  "chart_sha256": "a471f8e39e66aea860b1fdc8c5b136e7d222490c3f9fa5736d61bc183ebc1eca",
+  "source_sha256": "ae6fd3daa427792302ab18b5f1f5ff79a4324e108c097176362db04593143a86"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "strict common/common singular winners excluded for 0<S<=1/32",
+  "parent": "53acd31c2c149e04b4aeb5f0e972e9d97dc7ee2b38101fd20d51b826f57db81b",
+  "input_hash": "c2e1547ffcdabfe24149395b773d1f5ddf8bd229ffeb75cf3ea7a6133bcb2846",
+  "roots": 76,
+  "integer": 480,
+  "bias": 64,
+  "quartic": 2999,
+  "leaves": 2972,
+  "lost_leaf_and_flipped_sign_rejected": true,
+  "source": "96a57aee4eef4c68364872aa0a205b6935945e806b03a8dc550af18aba9683ef",
+  "python": "3.13.4",
+  "sympy": "1.14.0",
+  "flint": "0.9.0"
+}

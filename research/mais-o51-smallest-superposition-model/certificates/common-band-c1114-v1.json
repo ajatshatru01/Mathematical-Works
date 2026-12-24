@@ -1,0 +1,49 @@
+{
+  "status": "strict common/common singular global winners excluded",
+  "lower": "11/32",
+  "upper": "7/16",
+  "leaves": 27164,
+  "parent": "53acd31c2c149e04b4aeb5f0e972e9d97dc7ee2b38101fd20d51b826f57db81b",
+  "missing_leaf_rejected": true,
+  "counts": {
+    "bias": 5044,
+    "axis": 3064,
+    "det": 5311,
+    "penalty": 2740,
+    "centered-det": 1111,
+    "paired": 4269,
+    "cubic": 2180,
+    "negative-fold": 3426,
+    "signal": 15,
+    "negative": 2,
+    "diagonal-": 2
+  },
+  "source": "f7ea76f0931506df1d94fd2e5540450efc5acac9d0a0008e43c83b756d1e4e9c",
+  "input_hash": "fb14bc0c78dc54d1188917101155fc2238c39a0197db2d1393d77ddcf4dca2bd",
+  "review": {
+    "completed": 27164,
+    "available": 27164,
+    "counts": {
+      "bias": 5232,
+      "axis": 3265,
+      "det": 5892,
+      "penalty": 2759,
+      "centered-det": 1129,
+      "cubic": 6559,
+      "negative-fold": 3496,
+      "signal": 15,
+      "negative": 2,
+      "diagonal-": 2,
+      "joint": 6
+    },
+    "finished": true,
+    "chart": "common",
+    "digest": "9447c1b0afbbc8bd97dfa11803a3f208ee22b0737d59d384f158b5db58296d05",
+    "source": "075066661092f5e110762c73a8880f7a885a64c5cdf6c803466c68de300b6aa3",
+    "python": "3.13.4",
+    "sympy": "1.14.0",
+    "flint": "0.9.0",
+    "precision": 224
+  },
+  "previous": "dc439e6533bd7d6cc3e7b50081fcd8a3f96fda241d5cdd390c2eaaef7e1f546a"
+}
