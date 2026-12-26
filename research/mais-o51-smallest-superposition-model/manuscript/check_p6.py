@@ -16,9 +16,9 @@ def require(test, where):
 
 
 def tables(paper, supplement):
-    codes = re.findall(r"\$([+-]{4})\$", paper)
+    codes = re.findall(r"\\signcode\{([+-]{4})\}", paper)
     pairs = re.findall(r"& ([LMR]{2})\b", supplement)
-    other = re.findall(r"\$([+-]{4})\$", supplement)
+    other = re.findall(r"\\signcode\{([+-]{4})\}", supplement)
     # The appendix also mentions pairs of signs in prose, outside the table.
     require(codes == list(POSITIVE_CODES + NEGATIVE_CODES), "paper codes")
     require(other == codes, "supplement codes")
@@ -42,7 +42,7 @@ def reject(fn, *args):
 def main():
     paper = (ROOT / "sections/selection.tex").read_text(encoding="utf8")
     app = (ROOT / "appendices/scalar.tex").read_text(encoding="utf8")
-    reject(tables, paper.replace("$---+$", "$----$", 1), app)
+    reject(tables, paper.replace(r"\signcode{---+}", r"\signcode{----}", 1), app)
     reject(tables, paper, app.replace("& LM &", "& ML &", 1))
     reject(equal, 1, 0, "false identity")
     cases = tables(paper, app)

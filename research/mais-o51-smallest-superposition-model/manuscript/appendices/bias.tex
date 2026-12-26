@@ -211,9 +211,9 @@ order as $u,uv,uvw$ on the unit cube, with $v$ here a local coordinate.
 All actual distances are positive, so these coordinates are positive
 and equal distances are included. Remove common monomial powers from
 each transformed test and omit identically zero tests.
-\item For $++--$, a nonnegative translated bias means $q\ge xy$.
+\item For \signcode{++--}, a nonnegative translated bias means $q\ge xy$.
 If $q\ge2xy$ the midpoint already gives strict improvement. At
-$q=xy$ the code $-+--$ also applies, since the fourth corner is
+$q=xy$ the code \signcode{-+--} also applies, since the fourth corner is
 $x-1<0$. Thus use $q=xy(1+u)$ for $0<u<1$ and append
 $xy(1+u)-1/5$ to exclude points outside the upper band.
 Apply the same positive factor removal on the new open cube.
@@ -226,7 +226,7 @@ translated code. The upper weak row aggregates all required charts.}
 \label{tab:residual}
 \begin{tabular}{@{}llrrrrr@{}}
 \toprule
-Sparsity & $(A_0,Z)$ & $-+-+$ & $-+--$ & $++-+$ & $++--$ & Total\\
+Sparsity & $(A_0,Z)$ & \signcode{-+-+} & \signcode{-+--} & \signcode{++-+} & \signcode{++--} & Total\\
 \midrule
 $S\le4/5$ & $(1,x)$ & 7&7&10&10&34\\
  & $(x,1)$ & 8&8&13&22&51\\

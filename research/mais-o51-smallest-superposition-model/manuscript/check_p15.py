@@ -1,4 +1,4 @@
-"""Offline editorial regression checks on the compiled working drafts. Run after build.py."""
+"""Offline editorial regression checks on the compiled manuscript volumes. Run after build.py."""
 from collections import Counter
 from fractions import Fraction as Q
 from hashlib import sha256
@@ -60,6 +60,35 @@ def bounds():
     print("Both ray enclosures, half-case total and three adjacent-decimal controls passed")
 
 
+def printed_examples(doc):
+    """Check the typeset values, including digits at the ends of fractions."""
+    loss = Q(15697,750000) + Q(9,10)*Q(194913189,4201750000)
+    cost = loss + 2*Q(1,40)*Q(63,100)**2
+    gap = Q(21,250) - cost
+
+    def fraction(value):
+        # PDF extraction places numerator immediately before denominator.
+        return str(value.numerator) + str(value.denominator)
+
+    def page(n):
+        return "".join(doc[n-1].get_text().split()).replace("\N{MINUS SIGN}", "-")
+
+    expected = {
+        4: [fraction(gap)+">0.(2.3)"],
+        13: ["dc/da=-t2/a2=-1.", fraction(loss)+".", fraction(cost)+",", fraction(gap)+">0."],
+        21: ["5×5×4=100"],
+        25: ["SIλRowsStronger"],
+        26: ["10520508391/20971520000<Sx<21041016799/41943040000"],
+        29: ["I=99999/100000", "177certifiedBernsteinleaves"],
+    }
+    for n, tokens in expected.items():
+        for token in tokens:
+            require(token in page(n), f"Printed example p.{n}: {token}")
+    for n, codes in [(10, "---- ---+ --++ -+-+ -+++ ++++ ---- -+-- -+-+ ++-- ++-+ ++++"),
+                     (14, "++-+ ++-- ++-+ ++++")]:
+        require(re.findall(r"\[([+-]{4})\]",page(n)) == codes.split(), f"Sign codes p.{n}")
+
+
 def pdf_checks():
     bib = dict(re.findall(r"@misc\{(\w+),[^@]*?url = \{(.*?)\}",
                           (HERE / "references.bib").read_text(encoding="utf8")))
@@ -68,6 +97,8 @@ def pdf_checks():
                              ("supplement", {"A":2,"B":1})):
         with fitz.open(BUILD / (volume+".pdf")) as doc:
             require(doc.metadata["author"] == "Utsav Ojha", "PDF author")
+            if volume == "main":
+                printed_examples(doc)
             dest = doc.resolve_names()
             links, cites, internal = Counter(), set(), 0
             expected = {f"equation.{s}.{i}" for s,n in sections.items() for i in range(1,n+1)}
@@ -77,6 +108,7 @@ def pdf_checks():
                 require("("+eq.split(".",1)[1]+")" in page.get_text(), eq)
             for p in doc:
                 content = p.get_text()
+                require("MAIS-O51" in content[:65] and "MAIS-051" not in content, "Identifier")
                 require("??" not in content and "\ufffd" not in content, p.number)
                 require(str(p.number+1) in content[:65].split(), "Folio "+str(p.number+1))
                 for word in p.get_text("words"):

@@ -18,7 +18,9 @@
 \setlength\emergencystretch{2em}
 \raggedbottom
 \pagestyle{myheadings}
-\newcommand{\releaseVersion}{v1.0-rc1}
+\newcommand{\releaseVersion}{v1.0-rc2}
+\newcommand{\signcode}[1]{\ensuremath{[\signslots#1]}}
+\newcommand{\signslots}[4]{\mathord{#1}\,\mathord{#2}\,\mathord{#3}\,\mathord{#4}}
 \markright{\small\textcolor{ink}{MAIS-O51\quad / \quad\volumeName\hfill\releaseVersion\qquad}}
 \newcommand{\paperTitle}{Global minimizers and the disappearance of superposition in a regularized two-feature ReLU~model}
 \newcommand{\opening}[1]{%
