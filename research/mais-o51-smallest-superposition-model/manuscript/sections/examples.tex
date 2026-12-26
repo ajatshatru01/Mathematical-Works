@@ -1,0 +1,174 @@
+\section{Worked examples}\label{sec:examples}
+
+We count physical quadruples throughout. Each off-axis sign orbit
+contributes two. At equal importance, exchanging two unequal
+magnitudes gives a second orbit. For balanced weights the same
+exchange reverses both signs and preserves the equal biases.
+
+\subsection{An algebraic winner at half sparsity}
+Let $(S,I,\lambda)=(1/2,1,1/100)$. Put
+$w=\sqrt r(1,-1)$ and $b_1=b_2=rh$, where $r>0$ and $0<h<1$.
+Both rows are common. Substituting in the two row moments of
+Section~\ref{sec:selection} gives
+\begin{align*}
+ J&=\tfrac13+(U(h)r^2-V(h)r)/600,\\
+ U(h)&=-25h^4+200h^3+750h^2+400h+137,\\
+ V(h)&=25h^4-100h^3+150h^2+500h+275 .
+\end{align*}
+Both coefficients $U,V$ are positive by grouping each negative
+term with the preceding lower power. Minimizing in $r$ gives
+$r=V/(2U)$. Differentiating the resulting loss gives the equation
+$2UV'-U'V=-100P=0$, where
+\[
+ P(h)=25h^7-300h^6-525h^5+1750h^4+201h^3
+       +672h^2+1303h-270 .
+\]
+Take the unique zero $h_*$ in $(0.18,0.19)$. The endpoint signs
+are negative and positive, and $P'>0$ there since even
+$1303-1800(0.19)^5-2625(0.19)^4>0$. Evaluate $U,V,r$ at $h_*$.
+The independent global comparison in \suppref{cases} gives
+\[
+ W(p)=\{(\pm\sqrt r,\mp\sqrt r,rh_*,rh_*)\},\qquad
+ m(p)=\tfrac13-\frac{V^2}{2400U}<\frac5{48}.
+\]
+Numerically $r\simeq0.779939$, $rh_*\simeq0.145616$ and
+$m(p)\simeq0.090929$. The root interval specifies the exact answer.
+
+\paragraph{Five fixed comparisons.}
+The table gives one representative in physical order. The letters
+C, M and F mean common, mixed and fully active. The column $s$
+identifies the larger weight magnitude, with a dash for equality.
+Here $n$ counts off-axis sign orbits and $n_a$ counts axis families.
+\begin{center}
+\small
+\begin{tabular}{@{}cccccrrr@{}}
+\toprule
+$S$ & $I$ & $\lambda$ & Rows & $s$ & $n$ & $n_a$ & $\#W$\\
+\midrule
+$1/5$ & 1 & $1/200$ & C/F & 1 & 2 & 0 & 4\\
+$1/3$ & 1 & $3987/10^6$ & C/C & 1 & 2 & 0 & 4\\
+$4/5$ & 5 & $1/100$ & M/C & 2 & 1 & 0 & 2\\
+$1/2$ & 1 & $1/100$ & C/C & --- & 1 & 0 & 2\\
+$3/5$ & 1 & $C(3/5,1)$ & C/C & --- & 1 & 2 & 6\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\subsection{Six regimes at equal importance}\label{subsec:six}
+Set $I=1$ and $C=C(S,1)$. Denote the two balanced configurations
+by $\mathrm B$, the four unequal configurations related by exchange
+and reversal by $\mathrm U$, and the four axes by $\mathrm A$.
+A plus sign denotes union. In rows with arrows, read the three
+entries over $(0,\exchange)$, at $\exchange$, and over
+$(\exchange,C)$, respectively. Here $\exchange$ is the unique
+interior tie between the balanced and unequal families. The
+classification uses the computer-assisted comparisons detailed
+in \suppref{cases}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Sparsity & $0<\lambda<C$ & $\lambda=C$ & $\lambda>C$\\
+\midrule
+$0<S<S_0$ & $\mathrm U$ & $\mathrm U+\mathrm A$ & $\mathrm A$\\
+$S_0\le S\le S_2$ & $\mathrm U$ & $\mathrm A$ & $\mathrm A$\\
+$S_2<S<S_x$ & $\mathrm B\to\mathrm B+\mathrm U\to\mathrm U$ &
+ $\mathrm A$ & $\mathrm A$\\
+$S_x\le S<S_B$ & $\mathrm B$ & $\mathrm B+\mathrm A$ & $\mathrm A$\\
+$S=S_B$ & $\mathrm B$ & $\mathrm B+\mathrm U+\mathrm A$ & $\mathrm A$\\
+$S_B<S<1$ & $\mathrm B\to\mathrm B+\mathrm U\to\mathrm U$ &
+ $\mathrm U+\mathrm A$ & $\mathrm A$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first boundary $S_0$ is the unique root in $(0,1)$ of
+\[
+ 144S^6-360S^5+129S^4-12S^3-26S^2-4S+1=0 .
+\]
+It is approximately $0.133555$. The other boundaries are selected
+by the following crossing conditions, with rational brackets.
+\begin{itemize}
+\item $0.29359<S_2<0.29361$. The balanced and unequal branches
+exchange at zero penalty. At this sparsity only the unequal family
+wins below $C$ for positive penalties.
+\item $10520508391/20971520000<S_x<21041016799/41943040000$.
+The optimized local axis limit and balanced threshold cross.
+The balanced family attains the common threshold.
+\item $0.76338<S_B<0.76339$. Both off-axis families attain the
+axis cost at disappearance. There are $2+4+4=10$ winners.
+\end{itemize}
+
+Thus approach to the axes is continuous precisely for
+$S_0\le S<S_x$. An interior exchange gives six configurations,
+all off-axis. The six configurations at $C$ for $S_x\le S<S_B$
+instead include four axes. Reading the entries containing
+$\mathrm B$ gives the literal storage intervals in
+Section~\ref{subsec:which-cut}, including both kinds of tie.
+The table groups unequal winners across activation changes.
+
+\newpage
+\subsection{Two unequal-importance rays}
+At $S=3/5$, $I=9/10$, put $C=C(3/5,9/10)$. The rational trial of
+Section~\ref{subsec:separation} forces coexistence by
+\eqref{eq:limit-bound}. The whole-ray comparison further isolates
+the threshold and counts the orbits.
+\[
+ \frac{26911928841284326099348}{10^{24}}\le C\le
+ \frac{26911928841284326099349}{10^{24}} .
+\]
+For $0<\lambda<C$ there is one common/common orbit with feature 1
+stronger. At $C$ it shares the minimum with the first axis family.
+Above $C$ only this axis family survives. The physical counts are
+$2,4,2$. There is no internal exchange or activation change.
+
+At $S=3/10$, $I=99999/100000$, let $T$ be the exchange penalty,
+$\alpha$ the activation penalty and $C$ the cutoff on this ray.
+Their selected roots satisfy
+\[
+ 0<T<\alpha<C<3989867/240000000=(I-q)v/2 .
+\]
+For orientation they are approximately $0.000604923$,
+$0.002073250$ and $0.012602330$. The ratio in the table is
+$d=|w_2/w_1|$. Feature 1 is stronger on both off-axis branches.
+\begin{center}
+\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Penalty & Winners & $\#W$\\
+\midrule
+$(0,T)$ & Higher-ratio common/common branch & 2\\
+$T$ & Both common/common branches & 4\\
+$(T,\alpha)$ & Lower-ratio common/common branch & 2\\
+$\alpha$ & Same branch at the affine interface & 2\\
+$(\alpha,C)$ & Common/affine branch & 2\\
+$C$ & First axis family, continuous approach & 2\\
+$(C,\infty)$ & First axis family & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+At $T$ the two labels agree while the orbits differ. At $\alpha$
+two formulas represent a single orbit. The weak corner is zero,
+assigned plus for activation. Both cases require the graph tests
+of Section~\ref{sec:diagram}.
+
+By~\eqref{eq:swap} the reciprocal rays have importances $10/9$
+and $100000/99999$. Swap both features and multiply every penalty
+and loss by the corresponding reciprocal importance. Counts stay
+fixed.
+
+\paragraph{Extreme importance ratios.}
+At $S=3/5,I=1/50$ the first axis alone wins for all positive
+penalties. At $q=I=2^{-60}$ and $\lambda=q^2/10$ a common/mixed
+orbit wins. To check participation directly try $w=(1,-1/2)$
+with zero biases. The first squared error is $\min(X,Y/2)^2$.
+The second prediction is $(Y/4-X/2)_+$. Splitting at $X=Y/2$
+and including the atom at $X=0$ gives
+\[
+ F_1=q^2/16,\quad F_2=q/3-7q(1-q)/48-11q^2/384,\quad
+ J-A=q^2(47q/128-1/30)<0 .
+\]
+The uniqueness proof, the singular interface at $S=4/5$ and a
+strict test of restricted thresholds are given in \suppref{cases}.

@@ -1,0 +1,32 @@
+\section{Discussion}\label{sec:discussion}
+The critical penalty answers a question about necessity. Once a
+single-feature solution wins, raising the penalty makes every shared
+competitor strictly worse. At the threshold itself a shared competitor
+can still tie. At $S=3/5$, $I=9/10$ the tie gives four physical
+configurations. Reporting only the minimum penalized loss would hide
+the choice between two different reconstruction costs.
+
+\paragraph{What a phase label misses.}
+On the ray with $S=3/10$ and $I=99999/100000$ the ratio of weight
+magnitudes distinguishes the two competing branches at the exchange.
+Their activation labels agree. Later, a corner preactivation
+passes through zero and the formula for one output changes, yet the
+number of minimizing sign orbits stays at one. Counting changes of
+formula as changes of optimum would miss the first event and
+overcount the second.
+
+\paragraph{Scope and open questions.}
+Tying the weights makes the two cross terms identical and fixes
+their squared magnitude once the two diagonal coefficients are
+known. The uniform input component makes polynomial integration
+possible on each activation region. Changing the architecture or
+the input law would require revisiting these reductions. The
+results give no probability that training will reach a particular
+branch.
+
+The bound of 640 shared sign orbits comes from counting isolated
+complex roots. How many orbits can actually coexist after imposing
+real feasibility and global optimality? A sharper bound would
+shorten the lists needed for phase classification. A separate
+computational question is when one can avoid a full projection
+by proving that competing branches stay ordered.

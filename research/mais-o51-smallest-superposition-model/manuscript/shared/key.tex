@@ -1,0 +1,20 @@
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Symbol & Convention \\
+\midrule
+$\params=(S,I,\lambda)$ & Zero probability, relative importance, penalty \\
+$\activeprob=1-S,\ \mu=\activeprob/2,\ v=\activeprob/3-\mu^2$ & Activation probability, mean, variance \\
+$\crossweight=w_1w_2,\ \magnitude=|\crossweight|$ & Signed interference and its magnitude \\
+$\sqfirst=w_1^2,\ \sqsecond=w_2^2$ & Squared weights in physical order \\
+$\ratiofirst=|w_1|/|w_2|,\ \invscale=1/\magnitude$ & Magnitude ratio and inverse scale off the axes \\
+$\taskloss=\objective-2\lambda\crossweight^2$ & Reconstruction loss before regularization \\
+$\axisvalue=\min(1,I)v$ & Best axis cost \\
+$\optvalue,\ \winners$ & Minimum of $\objective$ and its minimizing set \\
+$\cutoff,\ \exchange$ & Strict-sharing cutoff and an interior exchange \\
+$\chartimportance,\ \chartpenalty,\ \chartvalue$ & Relative importance, penalty and minimum in a chart \\
+$\levelcoeff$ & Quadratic coefficient of $\invscale$ in scaled excess \\
+\bottomrule
+\end{tabular}
+\end{center}

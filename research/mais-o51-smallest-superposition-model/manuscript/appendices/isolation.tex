@@ -1,0 +1,264 @@
+\section{Isolation and counting}\label{app:isolation}
+We prove the isolation lemma and degree bounds of \mainref{finite}.
+Fix $0<S<1$, $\omega,\ell>0$ and $V_{\rm ch}\le\min(1,\omega)v$.
+All complexifications below keep these coefficients fixed.
+
+\subsection{Moment polynomials and interfaces}
+For one row set $R=xX-Y+1-h$, $A=\mathbb E R_+^2$ and
+$B=A_x=2\mathbb E[X R_+]$. Differentiation follows by bounded
+domination locally in $x,h$. In the fully active continuation,
+\[
+ A_f=v(x^2+1)+[1-h+\mu(x-1)]^2 .
+\]
+For $0<h<1$, the atom $Y=0$ stays active. At fixed $X$ the
+unclipped square overcounts the loss moment by
+$q(h-xX)_+^3/3$, obtained by integrating from $1-h+xX$ to $1$
+when the lower limit lies below $1$. The atom $X=0$ contributes
+$Sqh^3/3$. The continuous part integrates to $X=h/x$ in common
+and to $X=1$ in mixed. Thus for $x>0$
+\begin{align*}
+ A_c&=A_f-Sqh^3/3-q^2h^4/(12x) &&(0<h\le x),\\
+ A_m&=A_c+q^2(h-x)^4/(12x) &&(x<h<1).
+\end{align*}
+The order-three term at $h=0$ is independent of $x$. Hence both
+$A$ and $B$ match through order two there and at $h=x$. Use affine
+at zero and common at the other knot. For an affine row
+\[
+ q\tau^2/3-\tau B_f+A_f
+ =v[(\tau-x)^2+1]+[h-1+\mu(\tau+1-x)]^2.
+\]
+Bias stationarity kills the bracket, also at the knot. Substituting
+its zero preserves the value and all first derivatives.
+
+Take $(x_1,x_2)=(r,1/r)$ for common or mixed second row and
+$(1/r,r)$ for affine second row. Use common first, bias variables
+$h,k$ respectively and $\tau=1/t$. In affine replace the second
+moments by $v(1+r^2),2vr$ and omit $k$. With $D_0$ as in
+\mainref{finite}, the equations in order are
+\begin{align*}
+ E&=-A_{1,h}+\tau B_{1,h}, & F&=-A_{2,k}+\tau B_{2,k},\\
+ P&=A_1+\omega A_2+2\ell-D_0\tau^2,&
+ Q&=B_1+\omega B_2-2D_0\tau .
+\end{align*}
+Set each expression to zero, omitting $F$ in affine. The change
+from physical variables is smooth with smooth inverse on each fixed
+sign choice off the axes. Multiplication of the excess by $\tau^2$
+preserves stationarity at a zero. These observations justify the
+system even when a chamber inequality is tight.
+
+\newpage
+\subsection{Complex projection and the fixed-ratio fiber}
+Clear powers of $r$ and retain $r\ne0$. To project a conjunction
+of polynomial conditions over $\mathbb C$, combine its inequations
+into $G\ne0$. Branch on coefficients to fix the degrees in the
+variable being eliminated, allowing identically zero polynomials.
+If all equations vanish identically there is a choice exactly when
+$G$ is a nonzero polynomial. Otherwise compute the monic gcd $D$
+of the nonzero equations, branching on remainder degrees. The
+algorithm terminates by degree descent and divides only by
+coefficients known to be nonzero on that branch.
+
+For $d=\deg D>0$, an admissible root exists exactly when
+$D\nmid G^d$. Indeed if every root is forbidden, the exponent $d$
+covers its full multiplicity. A constant gcd admits no root.
+Remainder tests give polynomial conditions after clearing the known
+denominators. Distribute the finite alternatives and iterate.
+In one complex coordinate every resulting set is finite or cofinite,
+since this holds for polynomial zero sets and their Boolean combinations.
+
+Fix $r>0$. An infinite projection onto $\tau$ would therefore give
+solutions with $|\tau|\to\infty$. For either common row, writing
+$h$ for its bias variable, the equation is
+\[
+ q(x-\tau)+1+S-2h+Sqh^2+
+ \frac{q^2(x+\tau)}{3x^2}h^3=0 .
+\]
+After division by $\tau$ the leading coefficient tends to
+$q^2/(3x^2)\ne0$ and the remaining coefficients are bounded.
+Thus its roots stay bounded. For a mixed row expanding the moment
+difference gives
+\[
+ qk^2+(q^2\tau+O(1))k+O(1+|\tau|)=0,\qquad
+ B_m(x,k)=q^2k^2/2+O(1+|k|).
+\]
+If $|k|\to\infty$ along a subsequence, division by $\tau k$ gives
+$k/\tau\to-q$. Hence $B_m/\tau^2\to q^4/2$, contrary to
+$Q/\tau^2=0$ since $\omega>0$. Otherwise the moments in $Q$ stay
+bounded, including the centered affine term, contradicting
+$D_0>0$ after division by $\tau$.
+
+For each remaining $\tau$ the common equation retains its quadratic
+coefficient $Sq>0$ even if $\tau=-x$. The mixed equation retains
+$q>0$. This proves finiteness at every positive ratio.
+
+\subsection{Reduction of escape to leading sums}
+An infinite projection onto $r$ contains all sufficiently large
+positive integers. Take solutions with $r\to+\infty$, allowing
+complex biases and scale. Each equation is a Laurent sum in
+$(r,h,k,\tau)$, with negative powers confined to $r$. In affine
+delete the $k$ coordinate throughout.
+
+\newpage
+Pass to a subsequence with each coordinate either always zero or
+always nonzero. At step $n$ replace zero coordinates by
+$\exp[-n(1+\sum_j|\log|z_j||)]$, summing over nonzero coordinates
+$z_j$. Every introduced monomial tends to zero, since its other
+exponents are fixed. Each equation has a nonzero constant term,
+so the changes vanish also relative to the largest surviving term.
+
+Let $l_n$ be the vector of log moduli. Take a subsequence on which
+all phases converge and every difference $(e-f)\cdot l_n$ for
+monomial exponents has an extended real limit. In each equation
+retain the exponents within bounded log distance of the maximum.
+Every discarded term falls behind by a distance tending to infinity.
+Cancellation requires at least two retained exponents per equation.
+
+Let $W$ span the differences within each retained group, taking
+all groups together. Write $l_n=p_n+b_n$ with $p_n\perp W$ and
+$b_n\in W$. Dot products with a basis of differences are bounded,
+so $b_n$ is bounded and we can assume it converges. Then
+$(p_n)_r\to+\infty$. For large $n$ the weights $p_n/(p_n)_r$
+select precisely the retained groups as maxima. Divide each sum
+by $\exp(e\cdot p_n)$ for one retained exponent $e$. The limit
+gives simultaneous zeros of the retained sums at nonzero amplitudes
+with moduli $\exp(\lim b_n)$ and the limiting phases. The ratio
+amplitude $R_0$ is positive. Fix one such weight vector $w$ and
+multiply amplitude $j$ by $R_0^{-w_j}$. This normalizes the ratio
+to one because each leading sum scales by a common factor.
+
+\paragraph{Exhausting the supports.}
+Collect equal exponents in the four expressions of Appendix C.1.
+With $S=m/(1+m)$, $m>0$, the nonzero coefficient numerators and
+denominators each have a single sign among their nonzero terms in
+$m,\omega,\ell,D_0$. Thus specialization preserves the supports.
+The following exact enumeration uses weights $(1,X,Y,Z)$.
+\begin{enumerate}
+\item Start each equation with its first exponent. Compare the next
+weight with the current maximum on three branches. Keep the old
+leaders for a smaller weight, append for equality and replace for a
+larger weight. Carry the resulting constraints across equations.
+\item Test feasibility by eliminating one weight at a time. Compare
+every lower bound with every upper bound, strictly if either bound
+is strict. Retain constraints independent of the variable. A
+one-sided family admits a choice. Encode equality by two weak bounds.
+\item Discard singleton maxima after each completed equation.
+Merge identical final lists of leaders. An independent check blocks
+each exact list in linear real arithmetic until exhaustion.
+\end{enumerate}
+The coefficient and enumeration records are
+\emph{milestone-8-7-equations-v1.json} and
+\emph{milestone-8-7-escape-v2.json} in the certificate directory.
+\newpage
+\subsection{The nine possible leading systems}
+Each entry represents a set of maximizing exponents. The weights
+describe that set and need not describe the growth of the sequence.
+Write $H,K,U$ for the nonzero amplitudes of $h,k,\tau$ and reuse
+$E,F,P,Q$ here for their leading sums at ratio amplitude one.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Second row & Representative $(X,Y,Z)$ & Case\\
+\midrule
+Common & $(0,-2/3,1),\ (1/2,-2/3,1)$ & A\\
+Mixed & $(0,0,1),\ (1/2,0,1)$ & A\\
+Affine & $(-2/3,\mbox{omitted},1)$ & A\\
+Common & $(1,0,-1)$ & B\\
+Common & $(4/5,-2/3,6/5)$ & C\\
+Mixed & $(4/5,0,6/5)$ & C\\
+Mixed & $(1,1,1)$ & D\\
+\bottomrule
+\end{tabular}
+\end{center}
+Substituting the maximizing monomials from the moment polynomials
+gives the following identities.
+
+\paragraph{A.} Put $d=q/3$ for common or mixed and $d=\omega v$
+for affine. Then $P=d-D_0U^2$, $Q=2d-2D_0U$. The difference
+$P-UQ/2=d(1-U)$ forces $U=1$, contradicting $D_0>d$.
+
+\paragraph{B.} Here $E=SqH^2+q^2H^3/3$ and
+$P=-SqH^3/3-q^2H^4/12$. Thus $P+HE/4=-SqH^3/12\ne0$.
+
+\paragraph{C.} In both rows of the table for this case,
+\[
+ E=SqH^2+q^2H^3U/3,\quad P=-SqH^3/3-D_0U^2,\quad
+ Q=q^2H^4/12-2D_0U .
+\]
+Consequently $P+HE/3-4UQ/3=5D_0U^2/3\ne0$.
+
+\paragraph{D.} Write $B_s=q^2H^4/12$, $B_w=q^2K^2/2$. Then
+\begin{align*}
+ E&=SqH^2+q^2H^3(1+U)/3,& F&=qK(K+qU),\\
+ Q&=B_s+\omega B_w,&
+ 3P+HE+\omega KF&=(1+4U)B_s+2U\omega B_w .
+\end{align*}
+Subtracting $2UQ$ gives $(1+2U)B_s=0$. Hence $U=-1/2$ and
+$E=F=0$ force $H=-6S/q$, $K=q/2$. Now
+$Q=108S^4/q^2+\omega q^4/8>0$. Positivity enters only after
+solving for the complex amplitudes.
+
+This exhausts the leading systems. The ratio projection is finite,
+and every point over a positive ratio is isolated by the fixed-ratio
+argument. Possible components over $r=0$ after clearing powers
+cannot meet a sufficiently small neighborhood of such a point.
+
+\newpage
+\subsection{Lifts and isolated roots}
+After differentiation put $r=z'$, $\tau=u^2/z'$. Write $z'$ as
+$Z_0$ in the table. Multiply each equation by the indicated power
+of $Z_0$ in order $E,F,P,Q$, omitting $F$ in affine.
+\begin{center}
+\small
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Second row & $(h,k)$ & Clearing powers & Total degrees & Lifts\\
+\midrule
+Common & $(y,b/Z_0)$ & $3,2,3,2$ & $5,5,6,4$ & 2\\
+Mixed & $(y,b^2/Z_0)$ & $3,2,3,2$ & $5,4,6,4$ & 4\\
+Affine & $(y/Z_0,\mbox{omitted})$ & $2,3,2$ & $5,5,4$ & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed $r^ih^jk^l\tau^m$ becomes
+$Z_0^{i-l-m}y^jb^{\nu l}u^{2m}$ with $\nu=1,2$ in common and
+mixed. In affine it becomes $Z_0^{i-j-m}y^ju^{2m}$.
+Add the clearing power to the first exponent and maximize the sum
+of exponents in each equation. The record
+\emph{milestone-8-7-count-v1.json} also checks these degrees
+by direct substitution.
+
+Since $r\tau>0$, the two values $u=\pm\sqrt{r\tau}$ are distinct.
+In mixed, $0<b_2<t$ gives $k>0$, yielding two independent values
+$b=\pm\sqrt{rk}$. All other lifted coordinates are unique. Each
+inverse image is finite, and distinct roots have disjoint inverse
+images. Continuity on $Z_0\ne0$ confines nearby lifted solutions to
+the same inverse image, proving isolation. The isolated-root bound
+\cite[Theorem~4.2]{verschelde14} therefore gives $600/2$, $480/4$
+and $100/2$ orbits per assignment, respectively.
+
+\subsection{Stress test at a singular interface}
+At $S=4/5$ take $(d,f,I,\lambda,V)$ from the unique root box in
+\emph{singular-interface-winner-v1.json}. Write the weights as
+$\pm\sqrt{\eta}(1,-d)$ and biases as $\eta df,\eta d(1-d+dg)$
+on the common side. The interface is $g=0$. Expand
+$J=K-2\eta B+\eta^2 T$ and put $N=(K-V)T-B^2$. The root equations
+are $N=N_d=N_f=N_g=\det\nabla^2_{d,f,g}N=0$, differentiating
+before restriction. The rational contraction gives $B,T>0$ and
+$V<Iv<v$. At $\eta=B/T$ the positive scale square leaves $N/T$.
+The positive $(d,f)$ Hessian block and zero determinant therefore
+give exactly one null direction by the Schur complement.
+
+Use $s=g$ in common and $s=1-g_m$ in mixed, where the mixed weak
+bias is $\eta d(1-d)g_m$. The relation $dg=(1-d)(g_m-1)$
+is regular for $0<d<1$. Put $x=(d,f)$. Along $x_0+as+bs^2$
+solve successively for the
+linear and quadratic terms of $N_x$ to vanish using that same
+invertible block. The initial tangent lies in the kernel, so $N$
+vanishes through order two. The replay bounds $N\ge cs^3$ and
+$\|N_x\|\le Cs^3$ on the path. Transverse convexity with modulus
+$m>0$ gives $N(x,s)\ge s^3[c-C^2s_{\max}^3/(2m)]$ by completing
+the square. The bracket is positive on both sides. At zero only
+$x_0$ attains equality. The six-chart cover of 2,829 leaves verifies
+local containment or a strict Bernstein gap elsewhere
+(\emph{milestone-8-7-seam-v1.json}). This yields two sign
+representatives of one isolated orbit.

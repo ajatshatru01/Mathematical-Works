@@ -1,0 +1,278 @@
+\section{Disappearance of superposition}\label{sec:cutoff}
+
+Fix $S\in(0,1)$ and $I>0$. Write $J_\lambda$, $m_\lambda$ and
+$W_\lambda$ for the objective, minimum and set of minimizers on this
+penalty ray. Each tuple gives an affine function of $\lambda$, with
+intercept $\taskloss$ and slope $2t^2$. The best axis has constant
+cost $A$. This separates two questions. At which penalty does that
+constant first become optimal? Does a line of positive slope still
+attain the minimum there?
+
+\subsection{An axis-only tail}
+The strong-regularization comparison for the unweighted model
+appears in ChengXinbu~\cite{cheng47}. Here the strict scalar bound
+also handles equality at the weighted benchmark.
+
+Normalize the feature order as in~\eqref{eq:swap}, so the importances
+are $(1,j)$ with $0<j\le1$ and the penalty is $\ell=\lambda/M$,
+where $M=\max(1,I)$. The axis benchmark in these units is $jv=A/M$.
+Write $a_0=\min(a,1)$ and $c_0=\min(c,1)$ in this order.
+For $t>0$ and $\ell\ge jv$, Lemma~\ref{lem:row} gives
+\begin{align}
+ J_{S,j,\ell}
+ &>v\big[(1-a_0)^2+j(1-c_0)^2+2ja_0c_0\big]\notag\\
+ &=jv+v\big[(1-a_0-jc_0)^2+j(1-j)c_0^2\big]\ge jv .
+ \label{eq:axis-tail}
+\end{align}
+Indeed the shift in each conditional row is nonconstant, while
+$ac=t^2\ge a_0c_0$. Strictness holds even at $j=1$ and $\ell=jv$.
+Returning to the original order, only optimal axes win for $\lambda\ge A$.
+
+\subsection{Selecting the threshold}\label{subsec:cut-rule}
+For $t>0$, the gain ratio in~\eqref{eq:gain} satisfies
+\begin{equation}\label{eq:gain-line}
+ J_\lambda(\theta)-A=2t^2\big(\lambda-G(\theta)\big).
+\end{equation}
+Thus a fixed tuple beats the axes exactly for positive penalties
+below its gain ratio. By~\eqref{eq:axis-tail} every such ratio is
+strictly less than $A$. Taking the union over tuples gives
+\[
+ \{\lambda>0:m_\lambda<A\}=(0,C),\qquad
+ C=\max\{0,\sup_{t>0}G(\theta)\}\le A ,
+\]
+where the supremum runs over all off-axis tuples. This uniquely fixes
+$C$, including $C=0$ for an empty set. Since the axis minimum is
+attained, $m_\lambda<A$ is equivalent to the absence of a winning
+axis. A strict pointwise upper bound on $G$ still allows its supremum
+to equal $A$. We exclude that possibility below.
+
+The objective and the axis cost both scale by $I$ under feature
+exchange, and $t$ is unchanged. The gain ratio therefore scales
+by the same factor, giving
+\[
+ C(S,I)=I C(S,1/I)=M C(S,j).
+\]
+The swap carries the whole winning set to its counterpart, so it
+preserves coexistence as well.
+
+\newpage
+\paragraph{A polynomial rule for the same number.}
+Using the relation of Section~\ref{sec:selection}, define
+\[
+ B(s)\ \Longleftrightarrow\ s>0\ \land\
+ \exists x,u\ \big(\mathcal C_{(S,I,s)}(x,u)\land u<A\big).
+\]
+By Proposition~\ref{prop:select}, $B(s)$ holds exactly when some
+physical tuple beats $A$. A witness at one penalty need not remain
+stationary at another. The unique $d\in[0,A]$ satisfying
+\begin{equation}\label{eq:cut-formula}
+\begin{aligned}
+ &\forall s>d\quad \neg B(s),\\
+ &d=0\quad\lor\quad
+ \forall\varepsilon>0\ \exists s\quad
+      (d-\varepsilon<s<d\ \land\ B(s))
+\end{aligned}
+\end{equation}
+is $C$. Indeed $C$ passes both tests. If $d<C$, an improvement
+strictly above $d$ violates the first. If $d>C$, choose
+$\varepsilon=d-C$ in the second. This rule involves only real
+polynomial tests and quantifiers, splitting $A$ at $I=1$.
+On an ordered ray it selects the first positive penalty at which
+an axis wins, or zero if axes win throughout.
+
+\subsection{Coexistence or continuous approach}\label{subsec:axis-limit}
+For $\lambda>C$ every off-axis cost exceeds $A$ by~\eqref{eq:gain-line}.
+For $C>0$ the axes win at $C$, and the off-axis co-winners are
+exactly the tuples attaining $G=C$. In particular a supremum reached
+only in the limit need not give a tie.
+
+For $0<\lambda_1<\lambda_2$, choose any $\theta_i\in W_{\lambda_i}$
+and write $t_i=|w_1w_2|$ at $\theta_i$. Adding the two inequalities
+$J_{\lambda_i}(\theta_i)\le J_{\lambda_i}(\theta_{3-i})$ gives
+\begin{equation}\label{eq:slope-order}
+ 2(\lambda_2-\lambda_1)(t_2^2-t_1^2)\le0 .
+\end{equation}
+If an off-axis tuple with magnitude $t_*>0$ wins at $C$, every
+winner at every smaller positive penalty has $t\ge t_*$. Above $C$
+all have $t=0$.
+
+Suppose instead that $C>0$ and $W_C=\mathcal A$. Then
+\begin{equation}\label{eq:set-limit}
+ \lim_{\lambda\uparrow C}\ \sup_{\theta\in W_\lambda}
+       \operatorname{dist}(\theta,\mathcal A)=0 .
+\end{equation}
+Otherwise take winners along $\lambda_n\uparrow C$ whose Euclidean
+distances from $\mathcal A$ stay bounded below by a positive constant.
+The uniform box of Section~\ref{sec:existence} gives a convergent
+subsequence. Against any fixed competitor, the optimality inequality
+passes to the limit by joint continuity in the tuple and penalty.
+The limit must lie in $W_C=\mathcal A$, a contradiction. This is
+convergence to a set. Neither the active feature nor a sign
+representative needs to stabilize.
+
+\newpage
+\subsection{A strict upper bound from the limiting axis}
+Return to normalized order and put $C_j=C(S,j)$. We claim that
+\begin{equation}\label{eq:limit-bound}
+ C_j>0,\quad W_{C_j}=\mathcal A
+ \quad\Longrightarrow\quad C_j\le (j-q)v/2 ,
+\end{equation}
+where $W$ and $\mathcal A$ in this formula refer to the normalized ray.
+Take winners along $\ell\uparrow C_j$. By~\eqref{eq:set-limit} and
+compactness, a subsequence approaches an optimal axis. For $j<1$ it
+stores feature 1. For $j=1$ swap if needed. Along the subsequence,
+\[
+ a\to1,\quad b_1\to0,\quad t\to0,\quad c=t^2/a,\quad b_2\to\mu>0 .
+\]
+The second preactivation is at least $b_2-t>0$ eventually, so
+discarding the squared mean of its error gives
+$F_2\ge v[(1-c)^2+t^2]$. Fix $0<\delta<1$. On $X\ge\delta$ the
+first preactivation is at least $a\delta+b_1-t>0$ eventually,
+uniformly in $Y$. Conditional on such an $X$, the first error has
+variance $t^2v$ from $Y$. Thus $F_1\ge q(1-\delta)t^2v$.
+Since $F_1+jF_2+2\ell t^2<jv$, division by $t^2>0$ gives
+\[
+ 2\ell<jv(2/a-t^2/a^2-1)-q(1-\delta)v .
+\]
+First pass to the subsequence limit and only then let $\delta$
+decrease to zero. This proves~\eqref{eq:limit-bound} without any rate
+assumption on the biases.
+
+If the supremum is attained at positive $C_j$, the strict tail
+comparison already gives $C_j<jv$. Otherwise a positive $C_j$ is
+strictly below $jv$ by~\eqref{eq:limit-bound}. Zero is also strictly
+below $jv$. Multiplying by $M$ proves $0\le C<A$ in every case.
+This completes the proof of Theorem~\ref{thm:cut}.
+
+\paragraph{A forced tie at unequal importance.}
+At $S=3/5$, $j=9/10$, the strict trial in
+Section~\ref{subsec:separation} gives
+\[
+ C_j>1/40>7/300=(j-q)v/2 .
+\]
+Hence an off-axis orbit must coexist with the first axis at the
+cutoff. By exchange the same holds with the second axis at $I=10/9$
+and cutoff $(10/9)C_j$. This proves coexistence without counting the
+off-axis orbits or locating the exact algebraic endpoint.
+
+\subsection{When can sharing occur at all?}\label{subsec:participation}
+In normalized units the existence of a positive penalty with strict
+improvement is equivalent to the existence of a tuple with
+\[
+ t>0,\qquad F_2<v,\qquad F_1<j(v-F_2).
+\]
+Necessity follows by removing the positive penalty. Conversely take
+$0<\ell<[j(v-F_2)-F_1]/(2t^2)$. Consequently $C(S,I)>0$ exactly
+when $j>I_*(S)$, using the infimum in Section~\ref{subsec:read}.
+At equality no smaller ratio exists, even if the infimum is unattained.
+
+\newpage
+\paragraph{An explicit sharing trial.}
+Take $w=(1,-1)/\sqrt2$ and both biases equal to $\mu$.
+Before clipping, both errors are $(X+Y)/2-\mu$, with expected
+sum of squares $v$. When $Y>X+q$, write $d=Y-X-q$. Clipping the
+first prediction from $-d/2$ to zero saves $Xd+d^2/4$.
+The second output gives the same saving after exchange. The origin
+contributes no saving. Adding the two edges and the two triangles
+gives
+\begin{align*}
+ v-F_1-F_2
+ &=2Sq\int_q^1\frac{(y-q)^2}{4}\,dy
+   +2q^2\int_0^S\!\int_0^{S-x}(xd+d^2/4)\,dd\,dx\\
+ &=qS^4/6+q^2S^4/8>0 .
+\end{align*}
+This tuple lies in the ratio domain and has ratio below one.
+Hence $I_*<1$. At $I=1$ its penalty is $\lambda/2$, proving
+$C(S,1)\ge qS^4(1/3+q/4)$. Matching the axes at this lower bound
+does not establish that the trial wins there.
+
+\paragraph{An explicit axis-only region.}
+Suppose a strict gain exists at $j\le1/4$. Then $F_1<v/4$
+forces $a>1/2$ by Lemma~\ref{lem:row}. The same bound for $c\le1$,
+and nonnegativity otherwise, give
+\[
+ v-F_2\le v\min(1,2c)\le vh,\qquad h=\min(1,4t^2)>0,
+\]
+since $c=t^2/a$. On the continuous square fix $X=x$ and pair
+$Y=y$ with $Y=y+2/3$ for $0\le y\le1/3$. If either first prediction
+vanishes, the two squared errors sum to at least $x^2$. Otherwise
+the absolute difference between predictions is $2t/3$,
+so the sum is at least $2t^2/9$ by completing the square.
+Both bounds imply at least $h\min(x^2,1/18)$. The paired intervals
+are disjoint, and the remaining error is nonnegative. Thus
+\[
+ F_1\ge\frac{q^2h}{3}\int_0^1\min(x^2,1/18)\,dx
+      =\frac{q^2h}{54}(1-\sqrt2/9).
+\]
+Combining with $F_1<j(v-F_2)$ excludes strict gain through the
+following lower bound, including equality.
+\begin{equation}\label{eq:participation-bound}
+ 0<\min\left\{\frac14,\frac{q^2}{54v}(1-\sqrt2/9)\right\}
+ \le I_*(S)<1 .
+\end{equation}
+In particular, in either feature order all positive penalties select
+only the best axes whenever $j$ is at most this explicit bound.
+The bound need not be the exact participation threshold.
+
+\subsection{Which critical surface?}\label{subsec:which-cut}
+For any storage test define its upper endpoint as the supremum of
+the positive penalties passing that test, with value zero for an empty
+set. Strict sharing and the existence of an opposite-sign winner both
+have upper endpoint $C$. Only the latter can include $C>0$, precisely
+when $\mathcal H$ is nonempty.
+
+\newpage
+For literal antipodality as written in MAIS-O51~\cite{mais51}, the
+winning relation must additionally impose equal nonzero magnitudes.
+For each fixed $S,I$ let
+\begin{equation}\label{eq:balanced-test}
+ \mathcal B=\{s>0:\exists t>0,\ b_1,b_2\in\mathbb R,\quad
+                    (-1,t,t,b_1,b_2)\in R_{(S,I,s)}\}.
+\end{equation}
+Here $R_p$ is the set of winning chart coordinates in
+Section~\ref{sec:selection}. Its construction compares against all
+competing geometries before applying the test. Optimizing over balanced
+pairs alone would leave out precisely those competitors.
+
+The upper endpoint $C_{=}$ of $\mathcal B$ is determined by
+\eqref{eq:cut-formula} with $B(s)$ replaced by membership in
+$\mathcal B$ and the approach interval replaced by
+$d-\varepsilon<s\le d$. The weak upper inequality allows an isolated
+last point. Indeed, the first condition makes $d$ an upper bound and
+the second rules out every smaller upper bound for $d>0$. The zero
+branch passes exactly for an empty set. This argument requires no
+interval assumption on $\mathcal B$. Membership at a positive
+endpoint is decided separately by~\eqref{eq:balanced-test}.
+
+By Section~\ref{sec:geometry}, $\mathcal B$ is empty for $I\ne1$.
+In particular the forced tie at $S=3/5$, $I=9/10$ has
+$C_{=}=0<C$ despite the presence of an opposite-sign winner at $C$.
+
+\paragraph{Conditional specialization to equal importance.}
+The following interpretation uses the six regimes of the separate
+equal-importance classification in Section~\ref{sec:examples}.
+It is conditional on that classification. Neither the threshold proof
+nor the graph test above uses it. Write $S_2$ for the onset boundary
+of low-penalty balance, $S_x$ for the lower boundary of balanced
+coexistence with axes, and $S_B$ for the three-geometry tie.
+On rays with an interior exchange, $\exchange$ denotes the penalty
+where balanced and unequal off-axis winners tie below $C$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Sparsity at $I=1$ & Balanced winning penalties $\mathcal B$ & $C_{=}$\\
+\midrule
+$0<S\le S_2$ & $\varnothing$ & $0$\\
+$S_2<S<S_x$ & $(0,\exchange]$ & $\exchange$\\
+$S_x\le S\le S_B$ & $(0,C]$ & $C$\\
+$S_B<S<1$ & $(0,\exchange]$ & $\exchange$\\
+\bottomrule
+\end{tabular}
+\end{center}
+To read off these intervals, retain a penalty whenever at least one
+balanced orbit wins. An exchange therefore includes its tie point.
+The three-geometry tie also includes its endpoint, even though
+both axes and unequal pairs win there. At $S=S_2$
+no positive penalty selects a balanced pair.

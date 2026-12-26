@@ -1,0 +1,61 @@
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\definecolor{ink}{HTML}{153455}
+\definecolor{sea}{HTML}{00675F}
+\definecolor{rust}{HTML}{943A16}
+\usepackage[colorlinks,linkcolor=ink,citecolor=sea,urlcolor=ink,
+  pdfauthor={Utsav Ojha},bookmarksnumbered]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\setlength\emergencystretch{2em}
+\raggedbottom
+\pagestyle{myheadings}
+\newcommand{\releaseVersion}{v1.0-rc1}
+\markright{\small\textcolor{ink}{MAIS-O51\quad / \quad\volumeName\hfill\releaseVersion\qquad}}
+\newcommand{\paperTitle}{Global minimizers and the disappearance of superposition in a regularized two-feature ReLU~model}
+\newcommand{\opening}[1]{%
+  {\color{sea}\small\bfseries MAIS-O51\quad / \quad #1\par}
+  \vspace{4pt}{\color{ink}\LARGE\bfseries\raggedright\paperTitle\par}
+  \medskip Utsav Ojha \quad\href{https://github.com/ajatshatru01}{@ajatshatru01}\hfill
+  \textit{Release candidate \releaseVersion, 26 December 2026}\par
+  {\color{sea}\hrule}\medskip}
+\newcommand{\provenance}{\section*{Contributions and reproducibility}
+\textbf{Author and research lead.} Utsav Ojha
+(\href{https://github.com/ajatshatru01}{@ajatshatru01}) selected the
+problem, directed the investigation, set verification goals and
+oversaw the work.
+
+\textbf{AI assistance.} OpenAI Codex contributed substantially to
+mathematical reasoning and proof construction, symbolic calculations,
+programming, certificate generation and checking, partial Lean
+formalization, adversarial review and drafting the manuscript.
+The internal review used the same AI system and some of the same
+software as the development. This candidate solution awaits
+independent review. The full theorem has yet to be verified in Lean.
+
+\textbf{Code and data.} The accompanying computational archive
+contains the source programs, certificates and recorded outputs.
+Start with \emph{manuscript/P13.md} and the SHA-256 catalog
+\emph{manuscript/p13-release.json}. Appendix~F of the supplement
+distinguishes fresh replays from inherited computations.
+The inputs come from the stated probability law. No external
+training data are required.
+
+\textbf{Software.} The computations use Python with SymPy,
+python-flint (FLINT and Arb), mpmath, NumPy, SciPy, Z3 and psutil.
+The sparse tail calculation uses C++17. The formal work uses
+Lean and Mathlib. The replay guide specifies versions and arithmetic
+assumptions.}
+\newcommand{\sources}{\begingroup\small\raggedright
+\bibliographystyle{plain}\bibliography{references}\endgroup}
+\input{shared/notation}
+\input{shared/figures}
+\input{crossrefs}

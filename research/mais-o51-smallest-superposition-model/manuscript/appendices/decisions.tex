@@ -1,0 +1,207 @@
+\section{Exact decisions}\label{app:decisions}
+
+We give the decomposition used in \mainref{diagram}. The proof
+uses a Collins projection with degree truncations and gcd tests
+as in Jovanovi\'c and de Moura~\cite[Section~4.1]{jm12}.
+We detail the specialization argument because winning ties and
+interfaces often occur over lower-dimensional parameter cells.
+
+\subsection{Formula and variable order}
+Use atoms $f=0,f>0,f\ge0$ with rational polynomial $f$, Boolean
+operations and real quantifiers. Expand restricted existential
+quantifiers by conjunction and universal ones by implication.
+Every occurrence of a graph gets fresh bound names disjoint from
+free names. In particular a witness to an exchange remains bound
+even when the formula is evaluated alongside a free output tuple.
+Push negations through quantifiers by duality. A quantifier may
+then move across a Boolean operand in which its variable is absent,
+since the real line is nonempty. Preserve the nesting order within
+each operand. An existential conjunct $cx+r=0$ with $r$ independent
+of $x$ permits substitution for $x$ when $c$ is a nonzero constant.
+A varying coefficient requires a separate zero case.
+
+Use the following order from base to top.
+\begin{enumerate}
+\item fixed algebraic inputs, each restricted to its chosen root,
+\item varying parameters in the requested order,
+\item free outputs of this graph,
+\item quantified coordinates in prefix order, outermost first.
+\end{enumerate}
+An integer polynomial and a one-based distinct-real-root index
+specify a root. Isolate it by a rational interval containing just
+that root and impose both conditions, or specialize exactly over
+the resulting algebraic field. A joint box encoding requires one
+solution tuple in the entire box. In the common refinement each
+family has its own output and bound suffix. Use only parameter
+polynomials when pooling cuts at the parameter level.
+
+\subsection{Projection through degree drops}
+Project from the last variable $t$ downwards. Retain lower-level
+polynomials and every coefficient of each polynomial in $t$.
+For $f=\sum_{i=0}^M f_i t^i$ include as possible specializations
+all truncations $\sum_{i=0}^m f_i t^i$ of positive degree with
+$f_m$ not identically zero. Stop lowering the degree once a
+nonzero numerical leading coefficient is reached. For each such
+truncation use the pivots below with its own derivative, and for
+each pair of different input polynomials use all pairs of their
+truncations. Constant partners require no pivots. Project these
+determinants to the parent along with the coefficients.
+
+On any connected parent where these data have constant signs,
+the highest surviving coefficient determines a fixed degree.
+If all vanish, the polynomial is zero throughout the cylinder.
+A nonzero constant in $t$ keeps its sign. In every other case
+the actual specialized polynomial occurs among the truncations.
+
+\newpage
+\subsection{Why the pivots suffice}
+Let the surviving pair $f,g$ have degrees $m\ge n>0$. For
+$0\le j<n$ use the determinant in monomial bases of the map
+\[
+ (u,v)\longmapsto
+ \big([t^i](uf+vg)\big)_{i=m+n-j-1,\ldots,j},
+ \qquad \deg u<n-j,\quad\deg v<m-j .
+\]
+Both dimensions equal $m+n-2j$. Put $h=\gcd(f,g)$ and $d=\deg h$.
+For $j<d$ the nonzero pair $(g/h,-f/h)$ belongs to the kernel.
+At $j=d<n$ the kernel condition gives $\deg(uf+vg)<d$ or the
+zero polynomial. Since $h$ divides the combination, it vanishes.
+Coprimality after cancellation gives $g/h\mid u$ and $f/h\mid v$.
+The strict degree bounds force both multipliers to vanish.
+Hence the first nonzero pivot gives $d$, with $d=n$ if all vanish.
+
+The first pivot alone can miss a change. For example
+$(t-1)(t-2)$ and $(t-1)(t-v)$ share a root for all $v$, but the
+gcd degree rises to two at $v=2$. The derivative pair fixes the
+number $\deg f-\deg\gcd(f,f')$ of distinct complex roots in
+characteristic zero. For two different polynomials the gcd degree
+fixes the sum of the smaller multiplicities at shared roots.
+
+\subsection{Lifting over a connected parent}
+At a parent point put disjoint small complex disks about the
+distinct roots of the union of surviving positive-degree
+polynomials. Locally each disk keeps its multiplicity for each
+polynomial. Indeed divide by the locally nonvanishing leading
+coefficient. Along any sequence approaching the point the monic
+coefficients stay bounded, hence so do all roots by the elementary
+root bound. A subsequence of numbered root tuples converges, and
+multiplying the limiting linear factors recovers exactly the old
+polynomial. A sequence violating the disk counts is impossible.
+
+Each occupied disk therefore keeps at least one root of its
+polynomial. The fixed distinct-root count prevents splitting.
+Conjugation keeps real roots real, and disks about nonreal roots
+can avoid the real axis. A lost coincidence would lower the pair
+gcd degree, since roots in separate disks cannot newly coincide.
+Thus ordering and incidences are locally constant and propagate
+by connectedness. Sorting the distinct real roots gives global
+continuous functions over the parent.
+
+Their graphs are the sections. The open regions between consecutive
+graphs and the two exterior regions are the sectors. Each section
+is homeomorphic to the parent. Interpolation or translation
+identifies each sector with a product of the parent and an interval.
+With no roots use the whole line. Hence all children are connected.
+On each, every polynomial is identically zero or continuous and
+nowhere zero, giving constant sign. Induction from a point proves
+the construction also over parents of lower dimension.
+
+\newpage
+\subsection{Truth, recovery and termination}
+At an algebraic sample specialize first, remove vanished leading
+terms and isolate all distinct real roots. Use exact comparison to
+merge coincidences. Sample a section at its root. Between different
+roots refine rational isolating intervals until separated and take
+a rational point in the gap. Offset the extreme roots by one for
+the two outer sectors, or use zero for an unsplit line. Store each
+child's parent, defining polynomials and position in the ordered
+stack, with the section or sector designation.
+
+At the leaves evaluate the original matrix by polynomial signs.
+Working from the last coordinate upwards, take disjunction across
+all children for an existential variable and conjunction for a
+universal one. Each child projects onto its whole parent, so these
+operations give truth at every parent point. Stop at the free
+coordinates. This proves the truth rule by induction and preserves
+all accepted free cells, including isolated sections.
+
+Fix a parameter in an accepted parameter cell. If an accepted
+output path contained a sector, every point of its interval would
+admit a completion in all later sections or sectors of that path.
+This gives infinitely many distinct outputs, contradicting value
+uniqueness or the bound in \mainref{finite}. Thus accepted value
+and winner paths contain only sections above the parameters.
+Each such path gives one output and different paths are disjoint.
+Repeated roots contribute once. The argument concerns free outputs
+only. Quantified comparison witnesses may vary continuously.
+
+For the ray, each interval of the merged partition lies inside one
+parent interval of every input decomposition. At a cut use the
+unique containing point or interval of each decomposition. This
+preserves every flag and every branch, including persistent ties.
+The cutoff rule follows from the open strict-improvement interval
+and the axis-only tail. For the full parameter prefix, pooling
+projected data ensures all suffix lifts still have the required
+signs. Ordered-root membership itself is first-order, by requiring
+a root and exactly the prescribed number of smaller distinct
+roots in the union. Omit polynomials whose coefficients all
+vanish on the parent from this union, retaining their zero signs
+in the formula. Thus closures of particular branches can be
+queried in a further finite refinement.
+
+Projection decreases the variable count and uses finitely many
+coefficients, truncations and determinants per step. Every lift
+has finite branching and finite depth. The label alphabet and
+the orbit bound give finitely many pattern tests. Under exact
+root isolation, comparison, sign and polynomial arithmetic, each
+operation terminates. This proves the three procedures of
+\mainref{diagram} without a bound on practical resource use.
+
+\newpage
+\subsection{Optional point selection by strict descent}
+The direct graph suffices for the theorem. A second implementation
+uses the three ordered chambers in each feature order. To see how
+the scale can be removed, write the ordered weights as
+$\sqrt{\eta}(1,-d)$ up to reversal, with $0<d\le1$, and the
+strong bias as $\eta df$. In units of the first importance the
+objective for fixed shape has the form
+\[
+ K-2\eta B+\eta^2 T,\qquad T\ge2\ell d^2>0 .
+\]
+Use biases proportional to $\eta$ on the non-affine rows and
+center an affine weak row as in Appendix~\ref{app:isolation}. For the
+strong row set $Z=X-dY+df$. Its bias derivative is $\eta D-N$,
+where $D=2\mathbb E Z_+$ and
+$N=2\mathbb E[X\mathbf1_{\{Z>0\}}]$. Both are positive on account
+of $Y=0,X>0$ and $f>0$. Hence $\eta=N/D$ and scale stationarity
+gives $NT=DB$. Impose weak bias stationarity and the remaining
+signal derivative at fixed interference magnitude and biases.
+For squared signals $\alpha_s,\alpha_w$ their product is $t^2$,
+so this last equation is
+$F_{s,\alpha_s}-\omega d^2 F_{w,\alpha_w}=0$.
+The scale direction changes $t$ and the other direction preserves it.
+Together with the bias equations they test full stationarity,
+including at $d=1$. Enforce the chamber guards after substitution.
+
+Restore the first importance to compare costs across feature orders.
+Start at the axis cost and repeatedly ask for a strictly cheaper
+stationary tuple. Each improvement lowers the incumbent to an
+attained value. A chart exhausted at a larger value stays exhausted.
+On each smooth extension the stationary locus admits a finite Nash
+cell decomposition~\cite[Theorem~1.3]{coste05}. Join two points
+in a cell by transporting a smooth path from its cell coordinates.
+The derivative along the path vanishes by stationarity, including
+at matched interfaces. Thus only finitely many critical values occur.
+Strict descent terminates, and winner coverage proves the final
+value is the minimum. Query equality again in every chart even
+when the initial axis cost survived. Restore physical order and
+remove duplicate orbits before counting.
+
+\paragraph{Execution limits.}
+Check proposed witnesses by exact substitution. An inconclusive
+solver answer requires a complete decision procedure. Enumeration
+may exclude each tuple by requiring at least one coordinate to
+change. If a cap is exceeded, decompose the original unblocked
+fiber to recover the entire set. The restricted ray checks exercise
+these mathematical constructions on a trial family. Execution of
+the unrestricted non-axis benchmark remains open.

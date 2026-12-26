@@ -1,0 +1,276 @@
+\section{Worked-case proofs}\label{app:cases}
+
+The examples in \mainref{examples} combine algebraic witnesses with
+computer-assisted global comparisons. We specify which comparisons
+come from earlier certificates. File names below are relative to
+the project's certificate directory unless otherwise indicated.
+The reports indexed by \emph{global-suite-replay.json} are in
+\emph{experiments/output}. The half-sparsity replay below is in
+the certificate directory.
+
+\subsection{Half sparsity without a symmetry restriction}
+For the balanced trial define $Z=(X-Y+h)_+$. Its first prediction
+is $rZ$ and the second exchanges the inputs. Thus
+\[
+ J=\tfrac13-4r\mathbb E[XZ]+r^2(2\mathbb E Z^2+1/50).
+\]
+For $j=1,2$, integration over the interfering input gives
+\[
+ \mathbb E[Z^j\mid X=x]
+ =\frac{(x+h)^j}{2}
+ +\frac{(x+h)^{j+1}-(x+h-1)_+^{j+1}}{2(j+1)} .
+\]
+Average the second moment at the atom and on the unit interval,
+and multiply the first moment by $x$ before averaging. Splitting
+at $1-h$ gives $U=1200\mathbb E Z^2+12$ and
+$V=2400\mathbb E[XZ]$ in the notation of \mainref{examples}.
+The root and scale there lie strictly inside the common chambers.
+The exact point check reduces the independent scale polynomial
+and bias relation of \emph{symmetric-half-1-001.json} modulo $P$
+after substitution and denominator clearing. Rational isolators
+select the same real root. Substitution in the four unrestricted
+gradient equations gives zero.
+
+\paragraph{Global exclusion.}
+The trial $r=39/50$, $h=3/16$ gives $J<91/1000<5/48$.
+The general sign and bias results permit restriction to negative
+interference. The independent cover checks both signs. In ordered
+coordinates $a\ge t$, $c=t^2/a$, the penalty gives $t<107/50$.
+Each row costs less than $91/1000$. For $a\ge9$ the scalar lower
+bound $(a-1)^2/[6(a+1)^2]$ exceeds this budget. For $t\le13/200$,
+$c\le t$ gives $F_2\ge(5/48)(1-13/200)^2>91/1000$.
+Hence a closed rectangle with these bounds contains every ordered
+winner.
+
+The scalar cover leaves 1,933 boxes to refine. On the negative
+branch the unique live bias minimum is enclosed by opposite
+strict signs of the bias derivative, uniformly over each weight
+box. The positive branch also permits a cover by bias subintervals
+using the lower-region barrier, a derivative of fixed strict sign,
+or a row loss exceeding the trial budget. Every binary split
+retains both closed children. In the remaining boxes, centered
+Taylor bounds use the interval hull of all compatible Hessians.
+The gradient is continuous across the interfaces, so integrating
+the piecewise second derivative along each segment gives valid
+bounds there as well.
+
+\newpage
+The final leaf counts in \emph{target-milestone1-replay.json} are
+\begin{center}
+\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Reason & Leaves & Reason & Leaves\\
+\midrule
+Scalar bound & 306 & Full loss & 18,172\\
+Outside orientation & 628 & Nonzero gradient & 15,130\\
+Positive bias cover & 589 & Local inclusion & 265\\
+\bottomrule
+\end{tabular}
+\end{center}
+The orientation equality $a=t$ still requires full stationarity
+because the physical coordinates extend across it. All surviving
+boxes lie in the negative common/common rectangle
+\[
+ (t,a)\in[0.7799,0.78]^2,\qquad
+ (b_1,b_2)\in[0.14558,0.14565]^2 .
+\]
+On this entire rectangle a fixed invertible rational congruence
+makes the Hessian strictly diagonally dominant with positive
+diagonal. The interval test in the target replay kernel therefore
+gives strict convexity. The algebraic point is interior and
+stationary, hence unique there. Attainment forces it to win.
+Exchanging the equal magnitudes produces the other sign choice.
+
+\subsection{The other fixed comparisons}
+For the first three rows in \mainref{examples} use the reports
+\emph{asymmetric-fifth-replay.json}, \emph{third-3987-replay.json}
+and \emph{unequal-four-fifths-replay.json} indexed by
+\emph{global-suite-replay.json}. These supply the global exclusions.
+Independently reconstruct the stationary root in ordered shape
+coordinates, contract a rational box and require its image in
+$(a,t,b_1,b_2)$ to lie strictly inside the original uniqueness
+box. Bound $c=t^2/a$ there. The strict signs of $a-c$ and all
+eight corner expressions select the indicated order and chambers.
+The first two inputs permit a second orbit by exchange. In the
+third the larger weight belongs to feature 2 and exchange changes
+the input.
+
+At $S=3/5,I=1$ use the selected real root in
+\emph{exact-tie-three-fifths.json}. Its polynomial expressions
+give the common bias and penalty. The equality $J=7/75=v$ is
+checked in the root field. The independent comparison
+\emph{coexistence-three-fifths-replay.json} excludes cheaper
+tuples and every other off-axis orbit. An off-axis winner
+at the axis cost for a positive penalty forces that penalty to equal $C$ by
+\mainref{cutoff}. The axes supply four more configurations.
+
+\paragraph{A restricted cutoff can be strictly smaller.}
+At half sparsity fixing $h=1/2$ in the first calculation gives
+the single-row loss $1/6-353r/768+343r^2/768$.
+Write $D=(1+I)/6-A$, $B=353(1+I)/768$, $G=343(1+I)/768$.
+Completing the square in $D-Br+(G+2\lambda)r^2$ gives the
+restricted endpoint $c_0=\max\{0,(B^2/(4D)-G)/2\}$.
+
+\newpage
+Instead fix $r=1/2$. The conditional integral above gives
+\[
+ F(h)=5/64-h/8+3h^2/32+h^3/12-h^4/64 .
+\]
+At $h=7/16$ the value is $601309/12582912$ and the derivative
+is $-23/65536$. The penalty is $\lambda/2$. Thus at
+$L=2[A-(1+I)F(7/16)]>0$ increasing $h$ slightly beats the axes.
+Exact comparison yields $0<c_0<L<C$ for
+$I=9/10,10/9,1,\sqrt{9/10},\sqrt{10/9}$.
+For instance $C(1/2,1)>18017/1048576>1291/90112$.
+At $I=1/2$ this test gives $c_0=0$ and $L<0$, leaving the global
+cutoff undecided by these trials.
+
+\subsection{How the equal-importance ranges join}
+We use the earlier computer-assisted comparisons in the Milestone 4
+proofs, identified below by their file stems following
+\emph{milestone-4-} in the results directory. In these proofs
+one ordered unequal family represents two sign orbits. Restoring
+feature order is essential at the two different kinds of six-way tie.
+
+\paragraph{Dense and intermediate ranges.}
+The \emph{dense-rays} comparison leaves one unequal family below
+disappearance through $S=1/4$. Its threshold tie survives precisely
+for $S<S_0$ there. The \emph{intermediate-disappearance} proof
+includes the cubic degeneracy at $S_0$ and gives axes alone at
+the cutoff throughout $[S_0,S_x)$. On $[1/4,2/5]$ the
+\emph{low-ray-exchange} exclusions and oriented stationary curves
+give one unequal family throughout the positive subthreshold
+interval up to $S_2$. Above $S_2$ the balanced branch wins first,
+then the unequal branch after a unique tie. At $S_2$ the tie
+has moved to the excluded face $\lambda=0$.
+
+The \emph{intermediate-rays} argument continues the latter sequence
+from $2/5$ to $S_x$ exclusively. Here the weaker output of the
+unequal family is affine. Its feasible stationary equation selects
+one strong bias fraction at each ratio $0<d\le11/20$. The stationary
+penalty decreases strictly with $d$, giving at most one candidate
+of this type at each penalty. The branch comparison supplies the
+unique tie.
+
+\paragraph{Central range.}
+The \emph{global-crossing} comparison takes the larger of the
+optimized local axis limit and the balanced threshold near $S_x$.
+At equality the balanced optimum is attained. The
+\emph{central-rays} proof bounds the interference of that threshold
+orbit below by $0.577$. Monotonicity transfers this lower bound to
+all earlier winners. The resulting exclusions leave only balance
+below $C$ throughout $[S_x,S_B]$.
+
+\newpage
+\paragraph{Upper range.}
+The \emph{sparse-exchange} comparison isolates the tie of the two
+threshold branches at $S_B$. The \emph{upper-rays} argument covers
+$(S_B,4/5]$ and $[4/5,9/10]$, and \emph{sparse-tail-curve}
+covers $[9/10,1)$. These proofs constrain the unequal winning
+branch by its stationary penalty and interference. At a tie the
+balanced branch has larger interference, hence larger loss slope
+$2t^2$. The crossing therefore selects the unequal family as the
+penalty increases. The endpoint comparisons and uniqueness give
+one interior exchange. At $S_B$ itself both off-axis families
+reach the axis cost together.
+
+Intersecting these conclusions with the positive penalty domain
+gives no balanced winner through $S_2$, the interval
+$(0,\exchange]$ on $(S_2,S_x)$ and $(S_B,1)$, and $(0,C]$
+on $[S_x,S_B]$. This uses membership of at least one balanced
+orbit, so all indicated right endpoints are included. The earlier
+global covers supply the branch exclusions. The reconciliation
+record checks their assembly and the sign counts.
+
+\subsection{Whole-ray comparisons at unequal importance}
+At $(3/5,9/10)$ order by weight magnitude and write
+$\eta$ for the larger squared weight and $d$ for the smaller
+magnitude divided by the larger. In each of six oriented chambers
+write $J=K-2\eta B+\eta^2 T$ in physical cost units, with $T>0$.
+The threshold witness in \emph{unequal-three-fifths-threshold.json}
+has $\eta d>1/2$. Thus every earlier winner also satisfies this
+bound. The scalar estimate gives $\eta<12$, hence $d>1/24$.
+
+For $k=0,\ldots,26$ take the closed panel
+$[k/1000,(k+1)/1000]$. On each, compare against a feasible common
+trial with optimized cost $K_w-B_w^2/T_w$. The strict test
+\[
+ (K-K_w)TT_w+B_w^2T-B^2T_w>0
+\]
+excludes the shape. At a live optimum $\eta=B/T$, so $T/2-dB>0$
+also excludes it. A nonzero component of $2T\nabla B-B\nabla T$
+excludes stationarity. The Bernstein cover in
+\emph{unequal-three-fifths-ray-replay.json} uses 2,065 leaves to
+confine winners to one common/common box per panel. A rational
+congruence of the three-variable reduced Hessian gives positive
+diagonal entries with $4H_{ij}^2<H_{ii}H_{jj}$ for $i\ne j$.
+Scaling to unit diagonal gives strict diagonal dominance. Thus at
+most one stationary point survives. The threshold trial beats the
+axes at every earlier positive penalty, ensuring existence there.
+At the threshold the witness itself supplies existence. Uniqueness
+identifies the orbit across panel joins.
+\newpage
+\paragraph{The near-equal ray.}
+For $S=3/10$ and $I=99999/100000$ the record
+\emph{certified-low-ray-output-v2.json} specifies $T,\alpha,C$
+as selected coordinates of three isolated polynomial systems.
+The exchange equates the two stationary losses. The activation
+root imposes zero weak preactivation at the interfering corner.
+The cutoff uses the limiting axis equation. Their disjoint rational
+isolators certify the order in \mainref{examples}.
+
+The earlier proof in \emph{unequal-low-complete-ray-v6.json}
+covers the range up to the activation band with 56 contiguous
+panels and 24,967 exclusion leaves. Each panel controls feasibility,
+the reduced Hessian and comparison against the axes and competitors
+in both orientations. Endpoint contractions identify neighboring
+branches. In the two-branch neighborhood strict separation of
+interferences orders the slopes and the isolated tie reverses
+the winner. The activation band joins the common continuation
+to the centered affine one. The affine selector uses
+$0<d\le11/20$ and the weak bias feasibility test. At $C$ the
+limit lies on the first axis and supplies no additional orbit.
+Applying the feature swap twice restores all root selections,
+losses and ordered labels.
+
+\subsection{Boundary checks}
+\paragraph{Axes.}
+At $S=3/5$ the variance is $7/75$. Since $\sqrt2<3/2$,
+$q^2(1-\sqrt2/9)/(54v)>1/50$. The participation bound in
+\mainref{cutoff} therefore gives $C=0$ at $I=1/50$. The only
+winners are $(\pm1,0,0,1/5)$ with value $7/3750$.
+At $S=1/2,I=1,\lambda=5/48=A$ the strict tail comparison gives
+both axis families, hence four configurations.
+
+\paragraph{Sparse participation.}
+For $q=I=2^{-60}$ put $\Lambda=\lambda/q^2=1/10$.
+The direct trial in \mainref{examples} forces an off-axis winner.
+The record \emph{participating-sparse-output-v1.json} selects
+a common/mixed root with feature 1 stronger.
+The global bounds in \emph{milestone-6-sparse-complete-region.md}
+(results) and \emph{unequal-sparse-all-rays-v1.json} place every
+winner in this chamber. Write
+$a=1+t\sqrt q\,x$, $b_1=tqy$, $b_2=t\sqrt q\,h$.
+Then $|x|<5$, $|y|<3$, $|h|<1$ and $1/5<t<99/100$.
+The Hessian remainder bound makes the common/mixed formula
+$P=G/q^2$ strictly concave throughout this box, using its rational
+extension even where the signs change.
+
+At a winner the scaled excess over the axis is
+$2t^2(\Lambda-P)\le0$. Stationarity in $(x,y,h,t)$ gives
+$P_x=P_y=P_h=0$ and $\Lambda=P+tP_t/2$, hence $P_t\le0$.
+Two distinct winners with $t_1\le t_2$ would satisfy
+$P_2<P_1+(P_t)_1(t_2-t_1)\le P_1$ by strict concavity.
+This excludes equal $t$ by applying the same argument in reverse.
+For $t_2>t_1$ the reverse tangent inequality also gives
+$(P_t)_2<(P_t)_1$. Thus $P_2+t_2(P_t)_2/2<\Lambda$, a contradiction.
+There is one orbit. Exchange gives $I=2^{60}$, $\lambda=q/10$,
+reversed chambers and loss multiplied by $2^{60}$.
+
+\paragraph{Singular winner.}
+The algebraic $S=4/5$ example in Appendix~\ref{app:isolation}
+has two representatives at a mixed/common knot. There the local
+cubic bounds and the global cover establish uniqueness despite
+Hessian nullity one. The rational $I=5$ example instead has strict
+mixed/common signs.

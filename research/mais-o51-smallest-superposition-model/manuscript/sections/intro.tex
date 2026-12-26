@@ -1,0 +1,92 @@
+\begin{abstract}
+A tied ReLU model can store two sparse features in one hidden
+coordinate by assigning them opposite signs. When does a penalty
+on interference force the model to drop a feature? For independent
+inputs with a common atom at zero and a uniform continuous component,
+we give a computer-assisted classification of all global minimizers
+at positive relative importance and positive penalty. At fixed
+sparsity and importance, every minimizer uses both features precisely
+below a critical penalty, which may be zero. At a positive threshold
+the two strategies coexist exactly when a shared configuration
+attains the supremum of reconstruction gain per unit of interference.
+Every shared optimum has opposite signs, and equal magnitudes require
+equal importance. We bound the number of shared optima by 640 up to
+simultaneous sign reversal, including at singular minima. For algebraic
+parameters a finite procedure recovers every minimizing weight and
+bias, retaining ties and changes of activation.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Suppose a model has room for one number and must reconstruct two
+nonnegative features. If only one feature is present, the sign of
+the stored number can identify it and the magnitude can encode its
+value. If both are present, their contributions can cancel. The
+model can avoid this interference by devoting the coordinate to one
+feature and predicting the mean of the other. Sparsity changes how
+often cancellation matters. Relative importance changes the cost of
+giving up a feature.
+
+MAIS-O51 asks how a penalty on interference changes this choice
+in the smallest tied ReLU model~\cite{mais51,maisA4}. Even here the
+answer depends on what counts as sharing. The relation $w_2=-w_1$
+requires equal magnitudes. Opposite signs allow the model to give
+the more important feature a larger weight. At sparsity $3/5$,
+relative importance $9/10$ and penalty $1/40$, a rational trial
+beats every single-feature solution (Section~\ref{subsec:key}).
+Our geometry result then forces \emph{every} optimum to share
+the coordinate with unequal magnitudes.
+
+The distinction between some and all optima also matters at the
+transition. Two configurations can have equal penalized loss even
+though one reconstructs the inputs better and incurs more
+interference. We therefore ask both when sharing is necessary and
+whether it remains possible at the threshold.
+
+\clearpage
+\subsection{Related work}
+Elhage et al.~\cite{elhage22} study how sparsity favors superposition.
+Their two-feature example and Wattenberg's calculation~\cite{wat22}
+compare reconstruction losses for particular configurations. A
+crossing of those losses locates a change in the preferred member
+of that family. Identifying a global transition requires a comparison
+with all other weights and biases. Chen et al.~\cite{chen23} study
+training and Bayesian transitions when only one input coordinate
+carries a random value. Here simultaneous activation has probability
+$(1-S)^2$, and its contribution enters the loss integral explicitly.
+
+Two public candidate solutions address MAIS-O51.
+Xu~\cite[Sections 1--6]{xu51} describes algebraic recovery of
+minimizers and ties, including a test for a jump at the critical
+penalty. Seinari's group~\cite[Sections 1--7]{seinari51} distinguishes
+balanced from unequal sharing and also treats zero penalty.
+Both report unequal lengths at equal importance. We cite these
+accounts to identify overlap. The proofs below use no result from
+either candidate.
+
+\subsection{Proof strategy}
+We ask how many configurations can tie and how to recognize a
+change in the winning set. Selecting the smallest stationary value
+alone cannot settle the count. Even a single such value could in
+principle be attained along a curve.
+
+\paragraph{Values and disappearance.}
+After stating the results in Section~\ref{sec:model}, we prove
+attainment by bounding the sublevel set at the best single-feature
+cost. Integrating over the input square, its edges and its atom
+reduces selection to polynomial comparisons
+(Sections~\ref{sec:existence}--\ref{sec:selection}).
+Section~\ref{sec:geometry} rules out like signs and tests equal
+lengths. Section~\ref{sec:cutoff} compares the gain in reconstruction
+per unit of interference with the penalty. Whether the best ratio
+is attained determines coexistence at a positive cutoff.
+
+\paragraph{Configurations and events.}
+Section~\ref{sec:finite} isolates the relevant complex roots at the
+winning value before applying a degree bound. This gives a uniform
+limit on the length of the list in Section~\ref{sec:diagram}.
+Section~\ref{sec:examples} illustrates why we keep both the list and
+its activation labels. Two distinct optima can carry the same label,
+and two adjacent activation formulas can describe one optimum.
+Section~\ref{sec:checks} and \suppref{replay} identify the
+computer-assisted steps.
+\clearpage

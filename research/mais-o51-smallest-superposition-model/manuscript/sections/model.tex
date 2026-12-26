@@ -1,0 +1,212 @@
+\section{Model and main theorems}\label{sec:model}
+
+The two features share one hidden coordinate $w_1X_1+w_2X_2$. The same
+weights decode it, with a separate bias for each output. Fix
+$\params=(S,I,\lambda)\in\Omega=\domain$. Independently for $i=1,2$,
+$X_i$ is zero with probability $S$ and otherwise uniform on $[0,1]$.
+Write $q=1-S$ and $u_+=\max(u,0)$. For every
+$\theta=(w_1,w_2,b_1,b_2)\in\mathbb R^4$ put
+\begin{align}
+ F_i(\theta)&=\mathbb E\!\left[
+  \bigl(X_i-(w_i(w_1X_1+w_2X_2)+b_i)_+\bigr)^2\right],\label{eq:row}\\
+ \objective(\theta)&=\underbrace{F_1(\theta)+I F_2(\theta)}_{\taskloss(\theta)}
+                  +2\lambda\crossweight^2,\qquad \crossweight=w_1w_2 .
+ \label{eq:objective}
+\end{align}
+The expectation includes the atom at the origin and both coordinate edges.
+The penalty counts both ordered pairs of distinct features. All four
+parameters are free. In particular, a feature with zero weight can still
+be predicted by a constant.
+
+Write $\optvalue=\inf_\theta\objective(\theta)$ and
+$\winners=\{\theta:\objective(\theta)=\optvalue\}$.
+The mean and variance of each input are $\mu=q/2$ and $v=q/3-\mu^2$.
+
+A \emph{winner} is a physical tuple attaining the global minimum. We
+identify $(w_1,w_2,b_1,b_2)$ with $(-w_1,-w_2,b_1,b_2)$ only when
+counting \emph{sign orbits}. A tie means that at least two distinct
+orbits win. Interchanging the features can give a second orbit even
+when $I=1$.
+
+\subsection{Three questions about storage}\label{subsec:storage}
+MAIS-O51 writes the antipodal relation as $w_2=-w_1$~\cite{mais51}.
+Opposite signs alone allow different lengths. To retain this distinction
+even at ties, we use three tests.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Question & Test on the entire winning set $\winners$\\
+\midrule
+Is sharing necessary? & Every winner has $\crossweight\ne0$ (strict sharing).\\
+Can opposite signs win? & Some winner has $\crossweight<0$.\\
+Can balanced sharing win? & Some winner has $w_2=-w_1\ne0$.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\clearpage
+\subsection{Notation and a separating example}\label{subsec:key}
+\input{shared/key}
+
+The distinction in Section~\ref{subsec:storage} matters even away
+from a tie. Take
+\[
+  (S,I,\lambda)=\left(\frac35,\frac9{10},\frac1{40}\right),
+  \qquad
+  \theta_0=\left(\frac9{10},-\frac7{10},\frac9{100},\frac3{20}\right).
+\]
+Here the better axis stores feature 1 and predicts $\mu=1/5$ for
+feature 2. Its cost is $A=21/250$. Evaluating~\eqref{eq:objective}
+at the displayed trial gives
+\begin{equation}\label{eq:trial}
+ A-\objective(\theta_0)=\frac{372094489}{252105000000}>0 .
+\end{equation}
+Section~\ref{sec:geometry} is devoted in part to the exact calculation.
+The gap rules out both axes, but it does not identify the minimizing
+tuple. By Theorems~\ref{thm:axes} and~\ref{thm:winners}, a minimum exists
+and every winner has opposite signs and unequal lengths. Thus sharing
+is necessary here even though a balanced pair cannot win.
+
+\paragraph{Reading the counts.}
+An axis that stores feature 1 has two physical realizations, one for
+each sign of its nonzero weight. If this axis and exactly one off-axis
+orbit win, with no second axis, there are four physical tuples. If
+both axes win and no off-axis tuple wins, there are also four.
+Thus a count alone cannot tell us whether both features can be stored.
+The phase description retains the axis identities and the geometry
+of each off-axis orbit.
+
+For each off-axis orbit, record the sign of $a-c$ and, for each
+output, the signs of its preactivation at the four corners of the input
+square. Keep zeros distinct and retain repeated labels when different
+orbits have the same signs. This convention preserves activation
+interfaces and the ordering of the original features.
+
+\clearpage
+\subsection{Minimizers and the critical penalty}\label{subsec:main}
+The following four conclusions form our proposed solution. The argument
+uses computer-assisted inequalities and polynomial calculations.
+Sections~\ref{sec:existence}--\ref{sec:diagram} give the proof plan.
+
+\begin{theorem}[I. Attainment and the axes]\label{thm:axes}
+For every $p\in\Omega$, $\{\theta:\objective(\theta)\le\axisvalue\}$ is compact
+and $\optvalue$ is attained. On the axes $\crossweight=0$ the minimum is
+$\axisvalue=\min(1,I)v$. Define
+\[
+ \mathcal A_1=\{(\pm1,0,0,\mu)\},\qquad
+ \mathcal A_2=\{(0,\pm1,\mu,0)\}.
+\]
+The full set $\mathcal A$ of axis minimizers is $\mathcal A_1$ if $I<1$,
+$\mathcal A_2$ if $I>1$, and their union if $I=1$.
+\end{theorem}
+
+\begin{theorem}[II. All minimizers]\label{thm:winners}
+For every $p\in\Omega$ the finite polynomial selection rule of
+Section~\ref{sec:selection} recovers $\optvalue$ and exactly $\winners$.
+Each off-axis winner has $\crossweight<0$ and $b_1,b_2>0$.
+Equal nonzero magnitudes require $I=1$. If $n(p)$ counts winning
+off-axis sign orbits, then $n(p)\le 640$ and
+\begin{equation}\label{eq:count}
+ \#\winners=2\left[n(p)+\mathbf{1}_{\{\optvalue=\axisvalue\}}
+ (1+\mathbf{1}_{\{I=1\}})\right]\le 1284.
+\end{equation}
+The bounds include ties, activation interfaces and singular minima.
+\end{theorem}
+
+Count each tuple once even if several charts represent it. At a tie
+the reconstruction cost of each winner is $\optvalue-2\lambda\crossweight^2$.
+Two winners can therefore have different reconstruction costs.
+Sharpness of the count bounds remains open.
+
+\begin{theorem}[III. Disappearance]\label{thm:cut}
+For every $0<S<1$ and $I>0$ there is a unique $C=\cutoff\in[0,\axisvalue)$
+such that strict sharing holds exactly for $0<\lambda<C$, equivalently
+$\optvalue<A$. The cutoff is determined by the off-axis gain per unit of interference,
+\begin{equation}\label{eq:gain}
+ G(\theta)=\frac{\axisvalue-\taskloss(\theta)}{2\crossweight^2},
+ \qquad C=\max\left\{0,\sup_{\theta:\,\crossweight\ne0}G(\theta)\right\}.
+\end{equation}
+At $C>0$ the off-axis winners at equality are precisely
+$\mathcal H=\{\theta:\crossweight\ne0,\ G(\theta)=C\}$.
+Above $C$ only $\mathcal A$ wins.
+\end{theorem}
+
+\begin{table}[ht]
+\centering\small
+\caption{All positive penalties at fixed $S,I$. The axis families in
+Theorem~\ref{thm:axes} keep the original feature order.}\label{tab:phases}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Condition & Minimum & Winners & Strict sharing\\
+\midrule
+$C=0,\ \lambda>0$ & $A$ & $\mathcal A$ & No\\
+$0<\lambda<C$ & $<A$ & Off-axis only & Yes\\
+$\lambda=C>0,\ \mathcal H=\varnothing$ & $A$ & $\mathcal A$ & No\\
+$\lambda=C>0,\ \mathcal H\ne\varnothing$ & $A$ & $\mathcal A\cup\mathcal H$ & No\\
+$\lambda>C>0$ & $A$ & $\mathcal A$ & No\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\subsection{How to read a penalty ray}\label{subsec:read}
+In Table~\ref{tab:phases}, below a positive cutoff every winner uses
+opposite signs. At the cutoff
+an opposite-sign winner exists exactly when an off-axis tuple attains
+the supremum in~\eqref{eq:gain}. In this case an axis wins as well.
+Thus the last penalty at which sharing is possible can itself admit
+solutions that drop a feature. When the supremum is unattained, the
+opposite-sign region has an open right endpoint. A zero cutoff means
+the entire positive ray is axis-only. The face $\lambda=0$ is outside
+our domain.
+
+\paragraph{Feature order.}
+Let $\pi\theta=(w_2,w_1,b_2,b_1)$, $j=\min(I,1/I)$ and $M=\max(1,I)$.
+Exchangeability gives
+\begin{equation}\label{eq:swap}
+ J_{S,I,\lambda}(\theta)=I J_{S,1/I,\lambda/I}(\pi\theta),
+ \qquad C(S,I)=M C(S,j).
+\end{equation}
+For $I>1$, solve at $(S,j,\lambda/M)$, multiply the minimum by $M$
+and exchange the feature labels and biases back. For $I=1$ keep both
+axis families whenever $\optvalue=A$.
+
+\paragraph{When is the sharing region empty?}
+In normalized order, with the more important feature first, put
+\[
+ I_*(S)=\inf_{\theta:\,\crossweight\ne0,\ F_2(\theta)<v}
+       \frac{F_1(\theta)}{v-F_2(\theta)} .
+\]
+Section~\ref{sec:cutoff} gives $0<I_*(S)<1$ and $C(S,I)>0$ exactly
+when $j>I_*(S)$. Equality belongs to the empty region.
+If $C(S,j)>0$ and only axes win there, then
+$C(S,j)\le (j-q)v/2$.
+
+\paragraph{Testing literal antipodality.}
+In the winning set test $\crossweight<0$ and $\sqfirst=\magnitude$ together.
+Indeed, $w_1^2=|w_1w_2|$ with negative product forces equal magnitudes.
+For $I\ne1$ the test always fails. For $I=1$ it must still be checked,
+including at a tie. The full graph test is independent of the detailed equal-importance
+intervals discussed in Section~\ref{sec:examples}.
+
+\begin{theorem}[IV. Exact phase diagram]\label{thm:diagram}
+Over $\Omega$ the graphs of $\optvalue$ and $\winners$, the graph of
+$C$ over $(0,1)\times(0,\infty)$, and the phase and event relations
+of Section~\ref{sec:diagram} are semialgebraic. They include complete
+orbit labels with repetitions, ties, relative boundaries, activation
+changes and exchanges.
+
+Assume exact polynomial arithmetic, real-algebraic root isolation,
+comparison and sign determination. For every rational or real-algebraic
+$p\in\Omega$ the procedure returns the exact minimum, all physical
+minimizers, labels and multiplicities in finitely many operations.
+For fixed algebraic $S,I$ it gives a finite ordered subdivision of
+$\lambda>0$ into points and open intervals, retaining boundary cases
+and events that persist on intervals.
+\end{theorem}
+
+For arbitrary real inputs the answer is symbolic. Execution assumes
+correct arithmetic routines and sufficient resources. We claim neither
+a minimal subdivision nor a practical runtime bound.

@@ -1,0 +1,129 @@
+\section{Global selection}\label{sec:selection}
+
+We prove the recovery assertion of Theorem~\ref{thm:winners}. The
+construction keeps both signs of interference and compares the loss
+at every feasible stationary point with the best axis cost. It does
+not require a bound on the number of stationary points.
+
+\subsection{One output from four corner values}
+For $\alpha>0$ and $z\ne0$ set $T_k(s)=(s_+)^k$ and
+$\mathcal M=\mathbb E[(\alpha X+zY+b)_+^2]$. In the order
+\[
+ (d_0,d_1,d_2,d_3)=(b,b+\alpha,b+z,b+\alpha+z)
+\]
+the entries are the preactivations at $(0,0),(1,0),(0,1),(1,1)$.
+Integrating the squared prediction over the atom, the two edges and
+the square gives
+\begin{align}
+ \mathcal M(\alpha,z,b)
+ &= S^2 T_2(d_0)+\frac{Sq}{3\alpha}\big[T_3(d_1)-T_3(d_0)\big]
+    +\frac{Sq}{3z}\big[T_3(d_2)-T_3(d_0)\big]\notag\\
+ &\quad+\frac{q^2}{12\alpha z}
+ \big[T_4(d_3)-T_4(d_1)-T_4(d_2)+T_4(d_0)\big].
+ \label{eq:moment}
+\end{align}
+Indeed $T_{k+1}/(k+1)$ is a primitive of $T_k$. Integrating first
+in $X$ and then in $Y$ divides by the signed slopes $\alpha$ and $z$.
+When $z<0$ the reversal of the limits is already included in the differences.
+
+Holding $z,b$ fixed, differentiate under the expectation. The derivative
+of $T_2$ is $2s_+$ even at zero, and bounded inputs give a local
+integrable bound. Thus $\partial_\alpha\mathcal M$ is twice the
+target-prediction cross moment. Expanding the square now gives
+\begin{equation}\label{eq:moment-loss}
+ F_S(\alpha,z,b)=q/3+\mathcal M-\partial_\alpha\mathcal M .
+\end{equation}
+Take this derivative before substituting either squared weight. The atom
+term is independent of $\alpha$. Every remaining truncated power in
+the loss has degree at least two, so $F_S$ is continuously differentiable
+in all three variables on this domain.
+
+\subsection{Closed activation regions}
+Choose one sign per corner. A plus requires $d_i\ge0$ and replaces
+$T_k(d_i)$ by $d_i^k$. A minus requires $d_i\le0$ and replaces it
+by zero. Each row of Table~\ref{tab:codes} gives six rational formulas
+by this rule, applied to~\eqref{eq:moment}--\eqref{eq:moment-loss}.
+\begin{table}[ht]
+\centering\small
+\caption{Closed codes in corner order $d_0,d_1,d_2,d_3$. Either sign
+is allowed at zero.}\label{tab:codes}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+$z>0$ & $----$ & $---+$ & $--++$ & $-+-+$ & $-+++$ & $++++$\\
+$z<0$ & $----$ & $-+--$ & $-+-+$ & $++--$ & $++-+$ & $++++$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $z>0$ the smallest and largest entries are $d_0,d_3$.
+For $z<0$ they are $d_2,d_1$. In each case the middle two can
+occur in either order. As $b$ increases the largest entry becomes
+positive first, followed by the middle two and then the smallest.
+This yields exactly the listed codes, including coincident crossings.
+
+\newpage
+\subsection{Stationarity in physical coordinates}
+A sign orbit off the axes has exactly one representative with $w_1>0$.
+Use coordinates $x=(\sigma,a,t,b_1,b_2)$ with $\sigma=\pm1$, $a,t>0$
+and arbitrary real biases. The representative and its loss are
+\begin{align}
+ \Phi(x)&=(\sqrt a,\sigma t/\sqrt a,b_1,b_2),\label{eq:lift}\\
+ H(x)&=F_S(a,\sigma t,b_1)+I F_S(t^2/a,\sigma t,b_2)+2\lambda t^2 .
+ \label{eq:joint}
+\end{align}
+The inverse reads off $a=w_1^2$, $t=|w_1w_2|$, $\sigma=\operatorname{sign}(w_1w_2)$
+and the biases. For fixed $\sigma$ the Jacobian determinant of
+$(w_1,w_2)\mapsto(a,t)$ is $2\sigma w_1^2\ne0$ on the open sign region.
+
+Both outputs use the same $\sigma$. Choose their codes independently
+from the corresponding row of Table~\ref{tab:codes}. This gives
+$2\cdot6^2=72$ systems. Multiply the second output's corner inequalities
+by $a>0$ to clear the fraction. Within each system put
+\[
+ D=12a^3t^5,\qquad N=DH .
+\]
+Here $H$ uses the two chosen extensions. The denominator calculation
+in \suppref{scalar} shows that $N$ is polynomial. Let $\mathcal C_p(x,u)$
+be the disjunction of these systems, each requiring its sign, positive
+$a,t$, the eight closed corner inequalities and
+\begin{equation}\label{eq:stationary}
+ aN_a-3N=tN_t-5N=N_{b_1}=N_{b_2}=0,\qquad N-uD=0 .
+\end{equation}
+The first four expressions are $aD H_a,tD H_t,D H_{b_1},D H_{b_2}$
+by the product rule. Every multiplier is positive.
+
+At a zero corner the two extensions of each surviving truncated
+power agree in value and first derivatives. This holds term by term
+even when several corners vanish simultaneously. Hence an extension
+has the full gradient of the physical loss at every point it describes.
+The inequalities choose formulas for an unconstrained problem. Even on
+their boundaries we differentiate in all four coordinates before
+imposing equalities. Every off-axis minimum therefore satisfies
+$\mathcal C_p(x,\optvalue)$, and every feasible root represents an
+actual stationary tuple of loss $u$.
+
+\subsection{Value comparison and recovery}
+\begin{proposition}\label{prop:select}
+For every $p\in\Omega$, $\optvalue$ is the unique real $u$ satisfying
+\begin{equation}\label{eq:select}
+\begin{aligned}
+ &u\le A,\qquad (u=A)\ \lor\ (\exists x\ \mathcal C_p(x,u)),\\
+ &\neg\exists y,h\ \bigl(\mathcal C_p(y,h)\ \land\ h<u\bigr).
+\end{aligned}
+\end{equation}
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{thm:axes} a winner exists. It is either an optimal
+axis or represented by a root above. No root has lower loss, so the
+minimum passes the test. Conversely the first line witnesses a physical
+tuple of loss $u$, whence $u\ge\optvalue$. If $u>\optvalue$, then
+$\optvalue<A$ and a minimizing off-axis tuple contradicts the second line.
+\end{proof}
+
+Form $R_p=\{x:\mathcal C_p(x,\optvalue)\}$ by set union over the codes.
+For each $x\in R_p$ return $\Phi(x)$ and its simultaneous weight reversal.
+Include $\mathcal A$ exactly when $\optvalue=A$. This is all of $\winners$.
+When $R_p$ is empty only the optimal axes remain. The inverse
+of~\eqref{eq:lift} recovers the same $x$ from either sign
+after choosing $w_1>0$. Overlapping codes thus contribute one orbit,
+while distinct tuples with the same label remain distinct.
