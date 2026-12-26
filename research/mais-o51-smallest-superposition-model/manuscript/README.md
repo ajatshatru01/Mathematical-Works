@@ -1,14 +1,18 @@
-# MAIS-O51 · v1.0-rc1
+# MAIS-O51 · v1.0-rc2
 
 **Global minimizers and the disappearance of superposition in a regularized two-feature ReLU model**
 
 Utsav Ojha ([@ajatshatru01](https://github.com/ajatshatru01)), author and research lead · 26 December 2026
 
-[Paper](release/MAIS-O51-v1.0-rc1.pdf) · [Technical supplement](release/MAIS-O51-supplement-v1.0-rc1.pdf) · [Download and verification guide](release/README.md) · [Computational replay](P13.md)
+[Paper](release-v1.0-rc2/MAIS-O51-v1.0-rc2.pdf) · [Technical supplement](release-v1.0-rc2/MAIS-O51-supplement-v1.0-rc2.pdf) · [Download and verification guide](release-v1.0-rc2/README.md) · [Computational replay](P13.md)
 
 This candidate solution treats independent sparse uniform inputs, positive relative importance and positive interference penalty. [Theorems 2.1–2.4](sections/model.tex) give attainment and the best axes, recovery and a uniform count of all minimizers, the critical penalty, and the exact semialgebraic phase diagram. Section 6 distinguishes opposite signs from the literal equal-length condition in [MAIS-O51](https://github.com/Math-for-AI-Safety/MAIS/blob/main/open-problems/MAIS-O51.md). At a positive cutoff shared configurations may still tie with axes.
 
 The [master theorem](../results/milestone-8-10-master-theorem.md) and [claim map](p1-claims.md) identify the mathematical evidence. [Lean coverage](../formal/README.md) is partial. No end-to-end formal verification, independent review, priority or practical runtime guarantee is claimed.
+
+## Revision notes
+
+RC2 identifies the computer-assisted parts of Theorem 2.2, expands the derivative in Section 5.3 and improves table legibility. The mathematical statements and archived computational evidence are unchanged. The [release manifest](release-v1.0-rc2/SHA256SUMS) covers both volumes, the TeX source archive, computational evidence and the reviewer guide.
 
 ## Build and check
 

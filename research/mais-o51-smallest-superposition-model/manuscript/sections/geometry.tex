@@ -101,14 +101,14 @@ stationary bias $b_i\le0$. Hence both biases are strictly positive.
 
 If the magnitudes agree then $a=c=t$ and the two biases coincide
 by uniqueness. Vary $a$ at fixed $t,b_1,b_2$, with $c=t^2/a$.
-At $a=t$ the derivative of $c$ is $-1$. Thus the derivative of
+At $a=t$ we have $dc/da=-t^2/a^2=-1$. Thus the derivative of
 the objective is $(1-I)\mathcal G_{1,\alpha}=0$. Its second factor is
 strictly negative, forcing $I=1$. This is a necessary condition only.
 
 \subsection{A strict witness at unequal importance}\label{subsec:separation}
 For the trial in~\eqref{eq:trial}, take
 $p=(3/5,9/10,1/40)$ and $\theta_0=(9/10,-7/10,9/100,3/20)$.
-The product is $-63/100$. Both rows have code $++-+$, with final
+The product is $-63/100$. Both rows have code \signcode{++-+}, with final
 corners $27/100$ and $1/100$, respectively.
 Substituting into~\eqref{eq:moment-loss} gives
 \[
@@ -140,16 +140,18 @@ the variance calculation in~\eqref{eq:affine-budget} still holds
 because it depends only on $t^2$. This contradicts~\eqref{eq:budget}.
 
 Thus $0<b_s<t$ and $b_s+\alpha_s-t>0$. The stronger row has code
-$++-+$. With zero assigned to plus for reporting, the other row has
+\signcode{++-+}. With zero assigned to plus for reporting, the other row has
 exactly the following possibilities.
 \begin{center}
-\begin{tabular}{@{}lll@{}}
+\renewcommand{\arraystretch}{1.24}
+\setlength{\tabcolsep}{13pt}
+\begin{tabular}{@{}lcl@{}}
 \toprule
 Weak bias & Code & Region\\
 \midrule
-$0<b_w<t-\alpha_w$ & $++--$ & Mixed\\
-$t-\alpha_w\le b_w<t$ & $++-+$ & Common\\
-$b_w\ge t$ & $++++$ & Affine\\
+$0<b_w<t-\alpha_w$ & \signcode{++--} & Mixed\\
+$t-\alpha_w\le b_w<t$ & \signcode{++-+} & Common\\
+$b_w\ge t$ & \signcode{++++} & Affine\\
 \bottomrule
 \end{tabular}
 \end{center}

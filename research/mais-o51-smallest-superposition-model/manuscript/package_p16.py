@@ -1,4 +1,4 @@
-"""Assemble RC1 from a successful build and the pinned P13 ZIP, without writing to Git."""
+"""Assemble RC2 from a successful build and the pinned P13 ZIP, without writing to Git."""
 from pathlib import Path
 import hashlib
 import json
@@ -14,8 +14,8 @@ from check_p1 import require
 
 HERE = Path(__file__).resolve().parent
 BUILD = HERE / "build"
-OUT = HERE / "release"
-VERSION = "v1.0-rc1"
+VERSION = "v1.0-rc2"
+OUT = HERE / ("release-"+VERSION)
 P13 = "9be5aa576fa0054c8a78b0b5dd60879948711253d074f12dbc99b0f9ba22468a"
 UNSAFE = re.compile(rb"(?i)(?:[a-z]:[\\/]+(?:users|program files|windows|temp)[\\/]|/(?:home|users|tmp)/|"
                     rb"gh[pousr]_[a-z0-9]{30}|github_pat_[a-z0-9_]{30}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY|"
@@ -55,11 +55,12 @@ def pack(stage):
         require(data == (BUILD/(doc+".pdf")).read_bytes(), name)
         with fitz.open(stream=data,filetype="pdf") as pdf:
             require(len(pdf)==30 and VERSION in pdf.metadata["title"] and
-                    all(VERSION in p.get_text()[:80] for p in pdf), name)
+                    all(VERSION in p.get_text()[:80] and "draft" not in p.get_text()[:80] for p in pdf), name)
         payload[name] = data
     source = "MAIS-O51-source-"+VERSION+".zip"
     evidence = "MAIS-O51-computation-"+VERSION+".zip"
-    payload[evidence] = (BUILD/"MAIS-O51-computation.zip").read_bytes()
+    archive_path = OUT/evidence if (OUT/evidence).exists() else BUILD/"MAIS-O51-computation.zip"
+    payload[evidence] = archive_path.read_bytes()
     require(digest(payload[evidence]) == P13, "Evidence archive changed")
     sources = {}
     for key in ["main.tex","supplement.tex","crossrefs.tex","references.bib","main.bbl","supplement.bbl"]:
@@ -81,7 +82,7 @@ def pack(stage):
     dest = tmp/"extract"
     dest.mkdir()
     seen = set()
-    for archive in [BUILD/"MAIS-O51-computation.zip",tmp/source]:
+    for archive in [archive_path,tmp/source]:
         with ZipFile(archive) as z:
             for key in z.namelist():
                 target = dest/key
