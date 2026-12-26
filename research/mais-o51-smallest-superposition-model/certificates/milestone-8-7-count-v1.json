@@ -1,0 +1,101 @@
+{
+  "scope": "Finite monomial lifts, Laurent supports and total degrees under audited isolation",
+  "charts": [
+    {
+      "chart": "++-+",
+      "substitution": {
+        "r": "z",
+        "T": "u**2/z",
+        "H": "y",
+        "K": "b/z"
+      },
+      "equations": [
+        "strong",
+        "weak",
+        "value",
+        "cross"
+      ],
+      "clearing": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "degrees": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "lifts": 2,
+      "assignments": 1,
+      "per_assignment": 300
+    },
+    {
+      "chart": "++--",
+      "substitution": {
+        "r": "z",
+        "T": "u**2/z",
+        "H": "y",
+        "K": "b**2/z"
+      },
+      "equations": [
+        "strong",
+        "weak",
+        "value",
+        "cross"
+      ],
+      "clearing": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "degrees": [
+        5,
+        4,
+        6,
+        4
+      ],
+      "lifts": 4,
+      "assignments": 2,
+      "per_assignment": 120
+    },
+    {
+      "chart": "++++",
+      "substitution": {
+        "r": "z",
+        "T": "u**2/z",
+        "H": "y/z"
+      },
+      "equations": [
+        "strong",
+        "value",
+        "cross"
+      ],
+      "clearing": [
+        2,
+        3,
+        2
+      ],
+      "degrees": [
+        5,
+        5,
+        4
+      ],
+      "lifts": 2,
+      "assignments": 2,
+      "per_assignment": 50
+    }
+  ],
+  "off_axis_orbits": 640,
+  "physical_bound": 1284,
+  "negative_controls": 15,
+  "source_sha256": {
+    "experiments/check_m8_7_count.py": "3264b41a7141d8005dd1a944b8583fee6cfc6314e2113235e30b41fe9a924c13",
+    "experiments/check_m8_4_coverage.py": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458",
+    "certificates/milestone-8-7-equations-v1.json": "bc7feabbf4a00947d395062cf978e081987816f13f95fdbbf08057cc3362cb51",
+    "certificates/milestone-8-7-escape-v2.json": "bcf37e6e8a8da98ec6ed2fb4b1188a344e4f24d33643638a0c92281fce73de53",
+    "results/milestone-8-5-selection-audit.md": "5986eb3177481b3fd690d3d19e9313c7a637133b489bde5d8f0a9d67c236006f"
+  }
+}

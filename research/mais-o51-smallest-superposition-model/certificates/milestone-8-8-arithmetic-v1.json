@@ -1,0 +1,30 @@
+{
+  "scope": "Input representation, exact signs, fallback and dispatch tests",
+  "settings": {
+    "algebraic.zero_accuracy": "0",
+    "pp.decimal": "false"
+  },
+  "repeated_roots": 4,
+  "large_denominator_digits": 5001,
+  "selected_box_root": "[[1, 0, -2], 2]",
+  "decision_pairs": 7,
+  "invalid_inputs_rejected": 16,
+  "source_sha256": {
+    "experiments/check_m8_8_arithmetic.py": "68798bc4d3b95a8f6268095f1776ec3acc729e336cf695a5a3b8e6446571b626",
+    "certificates/milestone-8-8-lifting-v1.json": "7f8ca6b35a4e12c735cd240ac23a919b8f131462b038ad397af4e9a88244959f",
+    "certificates/milestone-8-7-count-v1.json": "2af59f0c718acd3fc39ef97fc2020a154fcb9cbf5f1e84639d0ad23f088c71a2",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "results/end-to-end-completeness-audit.md": "7c3ca34cc0082140967e6b5f17039541a23cd3e53fb7c37c1d912e29aecac2e5",
+    "results/milestone-8-6-disappearance-audit.md": "5af6377595c5276775b3a3f3e580622861ad229654661320107fdc38ab613bb4",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9",
+    "solver/critical_value_selector.py": "23e78570079594a4c3254652bf60c18aeba6d21dd284cfb5259bdf5af10ceabb",
+    "solver/exact_real_decision.py": "e125287a95cac7528766d5aa33d0a239db39b4d66c8cad3abdda41b74b567a00",
+    "solver/algebraic_fiber_v2.py": "a01d66e3e12051dd74659f0754350d3ed9e2bc2f04903cbf1cbd1acd121ceb73",
+    "solver/exact_root_input.py": "75cd9044cd9094d4eac421b9d5057e4cae8280585479769701b3d1a43ea14697",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/mais_exact_v3.py": "23fef81ccb8b5c013ae59e5da940f11fd17825287a7ff156b9b82bf3c108dd75",
+    "solver/mais_classify.py": "15ac028a87c04478b9d567bb40da65994bb3bd68b1b870a126d90aa6d694199c",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea",
+    "solver/inverse_critical_selector_v2.py": "29ac5667038b32070f19b4174e23c8b9e17b32019b92cf1d2822073787e8b106"
+  }
+}

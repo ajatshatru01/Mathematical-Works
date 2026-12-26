@@ -1,0 +1,980 @@
+{
+  "scope": "Declared dependencies and file integrity only",
+  "nodes": {
+    "LAW": {
+      "status": "A",
+      "requires": [],
+      "claim": "T01–03. Product law, two moments, scalar decomposition, simultaneous reversal and swap with penalty divided by I and loss multiplied back by I.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "AXIS": {
+      "status": "A",
+      "requires": [
+        "LAW"
+      ],
+      "claim": "T05. Optimal axis value A. Retained bias zero, dropped bias μ. Two axis orbits at I=1 and one otherwise. Both weights zero lose.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "SCALAR": {
+      "status": "A",
+      "requires": [
+        "LAW"
+      ],
+      "claim": "T08 → T06 → T07. The scalar residual changes sign once off its dead plateau. Conditioning gives F ≥ f(α) ≥ v(1−α)₊², first strict for α positive and z nonzero.",
+      "evidence": [
+        "results/scalar-reduction-theorems.md"
+      ]
+    },
+    "EXIST": {
+      "status": "A",
+      "requires": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "claim": "T04. The sublevel J ≤ A is nonempty and compact. This proves attainment before using stationarity at a winner.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "MOMENT": {
+      "status": "A",
+      "requires": [
+        "LAW"
+      ],
+      "claim": "T16, T25, T31. Differentiate the squared moment at fixed interference before substitution. The resulting scalar loss has matching first derivatives at all corners.",
+      "evidence": [
+        "results/directive-foundations-2026-11-28.md",
+        "algebraic/unified_loss.py"
+      ]
+    },
+    "CHART": {
+      "status": "C",
+      "requires": [
+        "MOMENT"
+      ],
+      "claim": "T21, rule 1. Both signs and the six closed codes per output cover every off-axis winner. The cleared denominator 12a³t⁵ is positive there. Each retained point is feasible.",
+      "evidence": [
+        "results/end-to-end-completeness-audit.md",
+        "experiments/algebraic_candidates.py",
+        "certificates/completeness-model-correspondence-v1.json"
+      ]
+    },
+    "MIN": {
+      "status": "A",
+      "requires": [
+        "EXIST",
+        "CHART"
+      ],
+      "claim": "Rule 2. The least of A and all feasible stationary values exists, is unique as a value and equals the true minimum m. A stationary solution alone gives no lower bound.",
+      "evidence": [
+        "results/end-to-end-completeness-audit.md",
+        "solver/critical_minimizer_graph.py"
+      ]
+    },
+    "RECOVER": {
+      "status": "A",
+      "requires": [
+        "MIN",
+        "AXIS",
+        "LAW"
+      ],
+      "claim": "Rules 3, 7. Retain every point with value m, merge chart duplicates, restore the two physical signs and include optimal axes iff m=A. Undo any feature swap including original feature labels.",
+      "evidence": [
+        "results/final-classification-theorem.md",
+        "results/end-to-end-completeness-audit.md"
+      ]
+    },
+    "LABEL": {
+      "status": "A",
+      "requires": [
+        "RECOVER"
+      ],
+      "claim": "Rule 4. Keep both physical corner codes, zero flags and magnitude ordering. A zero receives canonical plus. Distinct roots count once per orbit regardless of polynomial multiplicity.",
+      "evidence": [
+        "results/end-to-end-completeness-audit.md",
+        "solver/critical_graph_events.py"
+      ]
+    },
+    "CELLS": {
+      "status": "I",
+      "requires": [],
+      "claim": "A semialgebraic set admits finitely many connected smooth cells with piecewise differentiable paths. Projections and first-order definable sets over the reals are semialgebraic.",
+      "evidence": [
+        "results/exact-algorithmic-classification.md",
+        "results/end-to-end-completeness-audit.md"
+      ]
+    },
+    "VALUES": {
+      "status": "A",
+      "requires": [
+        "CHART",
+        "CELLS"
+      ],
+      "claim": "T22. At fixed parameters each smooth extension has constant loss along each critical cell. Feasibility can only remove values. Strict critical-value descent terminates given exact decisions.",
+      "evidence": [
+        "results/exact-algorithmic-classification.md"
+      ]
+    },
+    "TAIL": {
+      "status": "A",
+      "requires": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "claim": "T11. For λ ≥ A only optimal axes win, including equality by strictness off the axes.",
+      "evidence": [
+        "results/scalar-reduction-theorems.md"
+      ]
+    },
+    "CUT": {
+      "status": "A",
+      "requires": [
+        "MIN",
+        "TAIL"
+      ],
+      "claim": "Rule 6. Strict superposition iff m < A, exactly 0 < λ < C with C ≤ A. Empty set gives C=0. At positive C axes win, above C they win alone. Under swap C scales by I.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md",
+        "solver/critical_minimizer_graph.py"
+      ]
+    },
+    "LIMIT": {
+      "status": "A",
+      "requires": [
+        "CUT",
+        "RECOVER",
+        "EXIST"
+      ],
+      "claim": "T27–28. At positive C, coexistence is equivalent to an attained off-axis threshold quotient. Without such attainment all winning sequences from below approach the axis set.",
+      "evidence": [
+        "results/milestone-5-finite-threshold.md",
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "TRIAL": {
+      "status": "A",
+      "requires": [
+        "LAW",
+        "AXIS",
+        "CUT"
+      ],
+      "claim": "For I=1 the clipped opposite-weight trial gives C ≥ qS⁴(1/3+q/4) via its strict improvement interval. Equivalently the reconstruction beats v before adding a small penalty.",
+      "evidence": [
+        "results/milestone-8-2-lemmas.md",
+        "experiments/check_m8_2_identities.py"
+      ]
+    },
+    "PARTICIPATE": {
+      "status": "A",
+      "requires": [
+        "CUT",
+        "TRIAL"
+      ],
+      "claim": "For normalized I ≤ 1, C > 0 iff I exceeds the infimum of F₁/(v−F₂) over t>0, F₂<v. Equality gives C=0. TRIAL places the infimum strictly below one.",
+      "evidence": [
+        "results/milestone-5-unequal-participation.md",
+        "results/milestone-8-2-lemmas.md"
+      ]
+    },
+    "SMALL": {
+      "status": "A",
+      "requires": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "claim": "At normalized importance ≤ min(1/4, q²(1−√2/9)/(54v)) optimal axes alone win for all positive penalties. Apply swap for I>1.",
+      "evidence": [
+        "results/milestone-5-unequal-participation.md",
+        "solver/axis_ray_reduction.py"
+      ]
+    },
+    "EVENTS": {
+      "status": "A",
+      "requires": [
+        "LABEL",
+        "CUT",
+        "CELLS"
+      ],
+      "claim": "Rule 5. Distinct non-axis ties, coexistence, interfaces, one-sided changes, exchanges and phase closures are semialgebraic. Retain all boundary sets even when named flags are false. Axis ties additionally use I=1 and m=A.",
+      "evidence": [
+        "results/end-to-end-completeness-audit.md",
+        "solver/critical_graph_events.py",
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "BUDGET": {
+      "status": "A",
+      "requires": [
+        "LAW",
+        "AXIS"
+      ],
+      "claim": "At every off-axis winner the strictly positive penalty implies F₁+F₂ < v after bounding each importance below by min(1,I). Both scalar biases are live and separately optimal.",
+      "evidence": [
+        "results/algorithmic-coverage-audit.md"
+      ]
+    },
+    "SLOPE": {
+      "status": "A",
+      "requires": [
+        "SCALAR",
+        "BUDGET",
+        "MOMENT"
+      ],
+      "claim": "T09–10. For negative interference, each live stationary bias has positive interference-magnitude derivative. Network stationarity forces both signal derivatives strictly negative.",
+      "evidence": [
+        "results/scalar-reduction-theorems.md"
+      ]
+    },
+    "UNIQUE": {
+      "status": "A",
+      "requires": [
+        "SCALAR"
+      ],
+      "claim": "T24. For strictly negative interference and positive signal the live stationary bias exists uniquely and minimizes the scalar loss, including interfaces.",
+      "evidence": [
+        "results/scalar-reduction-theorems.md",
+        "results/directive-foundations-2026-11-28.md"
+      ]
+    },
+    "BARRIER": {
+      "status": "A",
+      "requires": [
+        "MOMENT"
+      ],
+      "claim": "Corrected T38 subset. Positive interference and b ≤ −α imply F > v for α>0. The corrected sum of squares has the factor q.",
+      "evidence": [
+        "results/milestone-8-2-lemmas.md",
+        "experiments/certify_positive_bias_structure.py",
+        "experiments/check_m8_2_identities.py"
+      ]
+    },
+    "PEANO": {
+      "status": "A",
+      "requires": [
+        "SCALAR"
+      ],
+      "claim": "T14. Positive to negative interference comparison for b+βμ ≥ −α²/(α+1), strict there if b < βS. No extension below this midpoint bound.",
+      "evidence": [
+        "results/corrected-peano-identity.md"
+      ]
+    },
+    "SIGN": {
+      "status": "C",
+      "requires": [
+        "BUDGET",
+        "BARRIER",
+        "PEANO",
+        "SCALAR",
+        "MOMENT"
+      ],
+      "claim": "Positive interference cannot win. The residual comparisons use the unweighted budget, then coordinatewise improvements at fixed magnitudes transfer to any positive importances.",
+      "evidence": [
+        "results/milestone-4-sign-exclusion.md",
+        "experiments/check_positive_residual.py",
+        "results/milestone-5-unequal-participation.md"
+      ]
+    },
+    "BIAS": {
+      "status": "A",
+      "requires": [
+        "SLOPE",
+        "SIGN"
+      ],
+      "claim": "Both off-axis winning biases are positive. A live nonpositive bias contradicts the derivative test under weight scaling.",
+      "evidence": [
+        "results/opposite-global-bias-positivity.md",
+        "experiments/check_opposite_global_bias_sign.py"
+      ]
+    },
+    "ORDER": {
+      "status": "A",
+      "requires": [
+        "SIGN",
+        "BIAS",
+        "BUDGET",
+        "UNIQUE"
+      ],
+      "claim": "Strong output is common. Weak output is mixed, common or affine. Both orientations, half-open seams and one ownership convention at equal magnitudes give six ordered charts.",
+      "evidence": [
+        "results/algorithmic-coverage-audit.md"
+      ]
+    },
+    "EQUAL": {
+      "status": "A",
+      "requires": [
+        "SIGN",
+        "UNIQUE",
+        "SLOPE"
+      ],
+      "claim": "T39. Equal nonzero magnitudes at a winner force I=1 by variation at fixed interference. The converse is not assumed.",
+      "evidence": [
+        "results/unequal-importance-antipodal-exclusion.md"
+      ]
+    },
+    "COMPLEX": {
+      "status": "I",
+      "requires": [],
+      "claim": "Constructible image theorem over the complex numbers. A constructible subset of the affine line is finite or cofinite.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md"
+      ]
+    },
+    "SYSTEM": {
+      "status": "A",
+      "requires": [
+        "ORDER",
+        "MOMENT",
+        "AXIS"
+      ],
+      "claim": "At a winner the scaled difference and first derivatives give equations (1), including matched seams. The affine case eliminates its centered bias and reverses the ratio.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md",
+        "certificates/finite-fiber-identities-v1.json",
+        "experiments/check_finite_fibers.py"
+      ]
+    },
+    "ISOLATE": {
+      "status": "A",
+      "requires": [
+        "SYSTEM",
+        "COMPLEX"
+      ],
+      "claim": "The complex ratio projection is finite. Each positive ratio has finite scale and bias sets. Apply the three scale limits in the two non-affine charts and the separate reversed-ratio argument in the affine chart.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md"
+      ]
+    },
+    "FINITE": {
+      "status": "A",
+      "requires": [
+        "ISOLATE",
+        "AXIS"
+      ],
+      "claim": "For every admissible real triple the entire minimizing set is finite, including ties and disappearance. This says nothing about the dimension of losing stationary sets.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md"
+      ]
+    },
+    "BEZOUT": {
+      "status": "I",
+      "requires": [],
+      "claim": "Affine Bézout bound on isolated complex roots of a square system by the product of total degrees, allowing other components.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md"
+      ]
+    },
+    "BOUND": {
+      "status": "C",
+      "requires": [
+        "FINITE",
+        "BEZOUT",
+        "SYSTEM"
+      ],
+      "claim": "At most 4+4(1568+384+343)=9184 physical quadruples. Isolation precedes degree counting. Sharpness is unverified.",
+      "evidence": [
+        "results/finite-minimizing-fibers.md",
+        "certificates/fiber-equation-audit-v1.json",
+        "experiments/audit_fiber_equations.py"
+      ]
+    },
+    "COUNT": {
+      "status": "A",
+      "requires": [
+        "FINITE",
+        "LABEL"
+      ],
+      "claim": "N distinct non-axis winning orbits give 2N configurations plus zero if m<A, otherwise two if I differs from one and four if I=1.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "ALG": {
+      "status": "I",
+      "requires": [],
+      "claim": "Exact rational and real-algebraic arithmetic, isolation, comparison, determinants, resultants and signs terminate correctly under ideal resources. Inputs name a distinct real root by index.",
+      "evidence": [
+        "results/final-classification-theorem.md",
+        "results/end-to-end-completeness-audit.md"
+      ]
+    },
+    "COLLINS": {
+      "status": "I",
+      "requires": [],
+      "claim": "Imported delineability criterion on connected sign-invariant parent cells, applied to specialized degrees and nonzero polynomials.",
+      "evidence": [
+        "results/algorithmic-coverage-audit.md"
+      ]
+    },
+    "PROJECT": {
+      "status": "A",
+      "requires": [
+        "ALG",
+        "COLLINS"
+      ],
+      "claim": "Coefficients handle degree loss and nullification. Principal subresultants with derivatives and pairs of possible reducta control root counts and coincidences. Retain every real section and sector.",
+      "evidence": [
+        "results/algorithmic-coverage-audit.md",
+        "solver/threshold_cells.py"
+      ]
+    },
+    "DECIDE": {
+      "status": "A",
+      "requires": [
+        "PROJECT"
+      ],
+      "claim": "Quantifier truth is aggregated across entire stacks after fixing algebraic prefixes. Keep the projection tower and cell indices. Unknown results cannot certify exclusion.",
+      "evidence": [
+        "results/end-to-end-completeness-audit.md",
+        "solver/exact_event_cells.py",
+        "solver/exact_graph_cells_v2.py",
+        "solver/exact_real_decision.py"
+      ]
+    },
+    "POINT": {
+      "status": "A",
+      "requires": [
+        "DECIDE",
+        "LABEL"
+      ],
+      "claim": "For each algebraic triple, the full 72-system graph gives exact value, all physical minimizers and labels by lifting. This direct graph route does not require a sign exclusion.",
+      "evidence": [
+        "solver/critical_minimizer_graph.py",
+        "results/final-classification-theorem.md"
+      ]
+    },
+    "INVERSE": {
+      "status": "C",
+      "requires": [
+        "ORDER",
+        "SLOPE",
+        "CHART"
+      ],
+      "claim": "At a winning off-axis root D,N > 0 and both signal factors are negative. Inverse equations reconstruct feasible stationary points with correct value in all weak chambers.",
+      "evidence": [
+        "results/algorithmic-coverage-audit.md",
+        "results/inverse-event-transport.md",
+        "experiments/check_inverse_event_transport.py",
+        "certificates/inverse-event-transport-v2.json"
+      ]
+    },
+    "FAST": {
+      "status": "A",
+      "requires": [
+        "INVERSE",
+        "VALUES",
+        "DECIDE",
+        "RECOVER",
+        "SMALL",
+        "TAIL"
+      ],
+      "claim": "The V3 inverse point path may use proved axis tests, otherwise descends through values and recovers entire equal-value sets. Success of optional proposal generation is unnecessary.",
+      "evidence": [
+        "solver/mais_classify_v3.py",
+        "solver/mais_classify.py",
+        "solver/mais_exact_v3.py",
+        "solver/inverse_critical_selector_v2.py",
+        "solver/algebraic_fiber_v2.py"
+      ]
+    },
+    "RAY": {
+      "status": "A",
+      "requires": [
+        "DECIDE",
+        "EVENTS",
+        "SMALL"
+      ],
+      "claim": "For fixed algebraic S,I the V4 driver merges all positive sections and sectors, including persistent events and full left, at and right data. The small-importance shortcut uses SMALL.",
+      "evidence": [
+        "solver/critical_graph_ray.py",
+        "solver/exact_classification_query.py",
+        "solver/complete_exact_ray_v4.py",
+        "solver/classification_contract.py"
+      ]
+    },
+    "TASK1": {
+      "status": "A",
+      "requires": [
+        "EXIST"
+      ],
+      "claim": "Every admissible triple admits a global minimizer.",
+      "evidence": [
+        "PROBLEM.md",
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "TASK2": {
+      "status": "A",
+      "requires": [
+        "POINT",
+        "COUNT",
+        "BOUND",
+        "SIGN",
+        "BIAS",
+        "CELLS"
+      ],
+      "claim": "All minimizers, labels, signs, biases, value and finite multiplicities over the real domain, executable for algebraic inputs.",
+      "evidence": [
+        "results/final-classification-theorem.md",
+        "results/milestone-7-completion.md"
+      ]
+    },
+    "TASK3": {
+      "status": "A",
+      "requires": [
+        "EVENTS",
+        "RAY",
+        "COUNT",
+        "LIMIT",
+        "PARTICIPATE"
+      ],
+      "claim": "Exact disappearance, coexistence and internal phase predicates over the real domain. Ordered exact refinements for fixed algebraic S,I. No classification at zero penalty.",
+      "evidence": [
+        "results/final-classification-theorem.md",
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "STRICT": {
+      "status": "C",
+      "requires": [
+        "ORDER",
+        "SLOPE"
+      ],
+      "claim": "Unequal magnitudes in the strict common/common and mixed-weak interiors give positive definite physical Hessians at winners.",
+      "evidence": [
+        "results/intermediate-singularity-bands.md",
+        "results/interior-transverse-regularity.md",
+        "results/sparse-corner-exclusions.md",
+        "certificates/hybrid-join-complete.json"
+      ]
+    },
+    "AFFINE": {
+      "status": "C",
+      "requires": [
+        "ORDER",
+        "SLOPE"
+      ],
+      "claim": "No singular affine-weak winner, including the activation seam.",
+      "evidence": [
+        "results/affine-singularity-reduced-proof.md",
+        "results/near-axis-singularity-exclusion.md",
+        "results/affine-singularity-exclusion-complete.md"
+      ]
+    },
+    "SYMMETRIC": {
+      "status": "C",
+      "requires": [
+        "ORDER",
+        "EQUAL"
+      ],
+      "claim": "No singular equal-magnitude off-axis winner.",
+      "evidence": [
+        "results/symmetric-singularity-exclusion.md"
+      ]
+    },
+    "SEAM": {
+      "status": "E",
+      "requires": [
+        "ORDER"
+      ],
+      "claim": "At the specified algebraic input with S=4/5 a mixed/common winner has nullity one and two sign-related configurations.",
+      "evidence": [
+        "results/singular-interface-winner.md",
+        "certificates/singular-interface-winner-v1.json"
+      ]
+    },
+    "MERGERS": {
+      "status": "E",
+      "requires": [
+        "AXIS"
+      ],
+      "claim": "Four certified stationary merger examples lose to an axis.",
+      "evidence": [
+        "results/stationary-branch-mergers.md"
+      ]
+    },
+    "TEN": {
+      "status": "E",
+      "requires": [
+        "AXIS",
+        "ORDER"
+      ],
+      "claim": "At the isolated equal-importance sparse exchange, two symmetric and four asymmetric configurations coexist with four axes.",
+      "evidence": [
+        "results/milestone-4-sparse-exchange.md"
+      ]
+    },
+    "CASES": {
+      "status": "E",
+      "requires": [
+        "LABEL",
+        "CUT"
+      ],
+      "claim": "Five fixed cases, half-slice, anchor and low ray give separate comparisons. Low-ray exchange has four configurations, activation two.",
+      "evidence": [
+        "results/established-case-reconciliation.md",
+        "results/milestone-7-export-audit.md"
+      ]
+    },
+    "DRIVER": {
+      "status": "E",
+      "requires": [
+        "SMALL",
+        "RAY"
+      ],
+      "claim": "Assembled ray at (3/5,1/50) uses the axis shortcut, gives two configurations and C=0.",
+      "evidence": [
+        "certificates/completeness-assembled-ray-v1.json",
+        "certificates/end-to-end-completeness-audit-v1.json"
+      ]
+    },
+    "REPLAY": {
+      "status": "E",
+      "requires": [],
+      "claim": "M7 receipt covers 109 distinct successful jobs. Coverage and inequality checks have different roles.",
+      "evidence": [
+        "results/milestone-7-export-audit.md",
+        "certificates/milestone-7-export-audit-v1.json",
+        "certificates/milestone-7-completion-v1.json",
+        "experiments/check_m7_completion.py"
+      ]
+    },
+    "SPOT": {
+      "status": "E",
+      "requires": [
+        "MOMENT"
+      ],
+      "claim": "142 rational input comparisons and negative controls support the objective translation.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md",
+        "experiments/check_m8_1_objective.py"
+      ]
+    },
+    "COERCIVE": {
+      "status": "D",
+      "requires": [
+        "LAW"
+      ],
+      "claim": "Global coercivity fails along (0,0,−n,−n).",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "FREEBIAS": {
+      "status": "D",
+      "requires": [
+        "AXIS"
+      ],
+      "claim": "Free dropped bias at a minimizing axis contradicts the strictly positive mean.",
+      "evidence": [
+        "results/milestone-8-1-reconciliation.md"
+      ]
+    },
+    "PRINTED": {
+      "status": "D",
+      "requires": [
+        "BARRIER"
+      ],
+      "claim": "The printed T38 equality for the single active double corner omits q.",
+      "evidence": [
+        "results/positive-sign-bias-structure.md",
+        "results/milestone-8-2-lemmas.md"
+      ]
+    },
+    "ALLREGULAR": {
+      "status": "D",
+      "requires": [
+        "SEAM"
+      ],
+      "claim": "Universal nonsingularity fails at the seam example.",
+      "evidence": [
+        "results/singular-interface-winner.md"
+      ]
+    },
+    "BENCH": {
+      "status": "U",
+      "requires": [],
+      "claim": "Unrestricted general-selector performance and agreement on the (3/5,9/10) ray remain optional and unrun.",
+      "evidence": [
+        "results/milestone-7-completion.md"
+      ]
+    },
+    "CENSUS": {
+      "status": "U",
+      "requires": [],
+      "claim": "No exhaustive geometric catalogue of singular seams or minimal three-dimensional table is asserted.",
+      "evidence": [
+        "results/milestone-7-exceptional-case-audit.md",
+        "results/milestone-7-completion.md"
+      ]
+    }
+  },
+  "statuses": {
+    "A": 36,
+    "C": 7,
+    "D": 4,
+    "E": 7,
+    "I": 5,
+    "U": 2
+  },
+  "rules": {
+    "1": "CHART",
+    "2": "MIN",
+    "3": "RECOVER",
+    "4": "COUNT",
+    "5": "EVENTS",
+    "6": "CUT",
+    "7": "LAW"
+  },
+  "task_ancestors": {
+    "TASK1": [
+      "AXIS",
+      "EXIST",
+      "LAW",
+      "SCALAR"
+    ],
+    "TASK2": [
+      "ALG",
+      "AXIS",
+      "BARRIER",
+      "BEZOUT",
+      "BIAS",
+      "BOUND",
+      "BUDGET",
+      "CELLS",
+      "CHART",
+      "COLLINS",
+      "COMPLEX",
+      "COUNT",
+      "DECIDE",
+      "EXIST",
+      "FINITE",
+      "ISOLATE",
+      "LABEL",
+      "LAW",
+      "MIN",
+      "MOMENT",
+      "ORDER",
+      "PEANO",
+      "POINT",
+      "PROJECT",
+      "RECOVER",
+      "SCALAR",
+      "SIGN",
+      "SLOPE",
+      "SYSTEM",
+      "UNIQUE"
+    ],
+    "TASK3": [
+      "ALG",
+      "AXIS",
+      "BARRIER",
+      "BIAS",
+      "BUDGET",
+      "CELLS",
+      "CHART",
+      "COLLINS",
+      "COMPLEX",
+      "COUNT",
+      "CUT",
+      "DECIDE",
+      "EVENTS",
+      "EXIST",
+      "FINITE",
+      "ISOLATE",
+      "LABEL",
+      "LAW",
+      "LIMIT",
+      "MIN",
+      "MOMENT",
+      "ORDER",
+      "PARTICIPATE",
+      "PEANO",
+      "PROJECT",
+      "RAY",
+      "RECOVER",
+      "SCALAR",
+      "SIGN",
+      "SLOPE",
+      "SMALL",
+      "SYSTEM",
+      "TAIL",
+      "TRIAL",
+      "UNIQUE"
+    ]
+  },
+  "topological_order": [
+    "LAW",
+    "CELLS",
+    "COMPLEX",
+    "BEZOUT",
+    "ALG",
+    "COLLINS",
+    "REPLAY",
+    "BENCH",
+    "CENSUS",
+    "AXIS",
+    "SCALAR",
+    "MOMENT",
+    "COERCIVE",
+    "PROJECT",
+    "BUDGET",
+    "MERGERS",
+    "FREEBIAS",
+    "EXIST",
+    "TAIL",
+    "SMALL",
+    "UNIQUE",
+    "PEANO",
+    "CHART",
+    "BARRIER",
+    "SPOT",
+    "DECIDE",
+    "SLOPE",
+    "TASK1",
+    "MIN",
+    "VALUES",
+    "SIGN",
+    "PRINTED",
+    "RECOVER",
+    "CUT",
+    "BIAS",
+    "EQUAL",
+    "LABEL",
+    "LIMIT",
+    "TRIAL",
+    "ORDER",
+    "EVENTS",
+    "POINT",
+    "CASES",
+    "PARTICIPATE",
+    "SYSTEM",
+    "INVERSE",
+    "STRICT",
+    "AFFINE",
+    "SYMMETRIC",
+    "SEAM",
+    "TEN",
+    "RAY",
+    "ISOLATE",
+    "FAST",
+    "ALLREGULAR",
+    "DRIVER",
+    "FINITE",
+    "BOUND",
+    "COUNT",
+    "TASK2",
+    "TASK3"
+  ],
+  "edges": 113,
+  "negative_controls": 10,
+  "frozen_files": 96,
+  "source_sha256": {
+    "DEPENDENCIES.md": "8db1c2085ef7a1e1fce5bfc20657d82cd7b1bb82e6262b0aac935afce5a39510",
+    "LEMMA_GRAPH.md": "77629baf087369337845e6421711669494a68c9d06b7e1f58aeaa52c9a6e7618",
+    "OPEN_PROBLEMS.md": "b5a7b3ae39d7084281d6ed33941c039e4d7525b0dcc0f5d8ed2322d3730afc35",
+    "PROBLEM.md": "9d0cadb013bdca309d929be237bab49ef25648e5288f3cb28da439c44168a4e1",
+    "THEOREMS.md": "45d570e10d4b68c7726871f723d62978bcc614ffdfa2cc198d4d9cac6f4b4424",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/completeness-assembled-ray-v1.json": "02257d3caf3c24a6b3f27140ad05ad4a8a5e69b1add84d2783b744780dc93dce",
+    "certificates/completeness-model-correspondence-v1.json": "4166460e532e2e05bf2a9ad8194c1575547f9492afd9903f1968a3e5b05e8149",
+    "certificates/end-to-end-completeness-audit-v1.json": "d2d5f22b650bc253f03a109f0ef36c3ff793ae4de1ee6747a549de5fdabd3aae",
+    "certificates/fiber-equation-audit-v1.json": "4e9da52ba8b5cf8f5953c85213e7dda2f891d184c07f3829fe529a746743f67f",
+    "certificates/finite-fiber-identities-v1.json": "2509f9626325688ccc8cc5160a04e53bbde42da4e0131d126b12b8803374bd91",
+    "certificates/hybrid-join-complete.json": "1e41046c328e23739f9c50ee098f6ab85c7c6f80a9bb982dd5552d7e452ffd35",
+    "certificates/inverse-event-transport-v2.json": "03d03cbe9e67a21fa7b6de88173f99a920d40f6df542e8012ec6f3b00d57e617",
+    "certificates/milestone-7-completion-v1.json": "b1dd05739693e180f21eb7da7360624c78355566e39317324310c1135205daea",
+    "certificates/milestone-7-export-audit-v1.json": "65557892a19e399f3870029336424d78ed315214ead4fe4eb6438d5cc6b328b9",
+    "certificates/singular-interface-winner-v1.json": "63861d43f81593f400b4e5f3a937feebd2cf45f4680338fb88d64e0c37b7c76e",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f",
+    "experiments/audit_fiber_equations.py": "7efba7f0da5567103bd283e782dbe25ecdf1c4e23bd932b2863bdfd9ab3784a5",
+    "experiments/certify_positive_bias_structure.py": "a7b3945c24c62790516d6a424ec2744c553e10ad750794296b8154050fcd07a2",
+    "experiments/check_completeness_model_correspondence.py": "ee884ba70af8a37afe0c410b5bdddca4a716ce0da725baa0888e23df09ac7723",
+    "experiments/check_equal_importance_restricted_crossing.py": "e25bfcac0e0cf6f859d31b97d57e0c975a4806b1f821db99fbb4d5fd929f8d96",
+    "experiments/check_finite_fibers.py": "6e9a345ef3f3b7461eed940cedec31a2baff6bc642de4db22b4238fda07b0aed",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_inverse_event_transport.py": "69c27b68e402d4f0928c29d4825a22365eca6d62d1ef65dd0465b3ae2246b854",
+    "experiments/check_m7_completion.py": "8bcacdaf9ab666e28252d77b008784323079d85af0feef42296d19d87bae6eed",
+    "experiments/check_m8_1_objective.py": "4b8d01ed0a62346b1cf2c95b2a4009da0080c233bd73523e64c655f9782c6286",
+    "experiments/check_m8_2_dependencies.py": "f0481442f1ebda3b4c870bbb7b846f1ac9698af64091c0e5048dd538b2d7cc47",
+    "experiments/check_m8_2_identities.py": "a6bd474d29789ccd456e19f2e3a2262819835a18309471a9c84b9f733d0f33ec",
+    "experiments/check_opposite_global_bias_sign.py": "5937a44463b795ded147cf05461ed9027da5c64a64ca319087f4e2583f808916",
+    "experiments/check_positive_residual.py": "e26377de9ddcf7e9f91505843dc1e99b26a95a9194715399428da74b8c695dc0",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/check_unequal_internal_exchange.py": "6326901c060df73379464c9290898449631d71ee51c5cc33ac0313ea43de6242",
+    "experiments/check_unequal_jump_rectangle.py": "4f97886cbb29df9d01abe5320e53bebb9231c59571398c20a7a806a999fe30c1",
+    "experiments/check_unequal_low_exchange.py": "c707b3a868cc516114854db0011aaeb5a9f31f0952aa4caac13a6d162112a5ab",
+    "experiments/check_unequal_low_exchange_preconditioned.py": "b0297c36a92af41bc10ca44d2dbc98530f856408c99c8409fbc3c0aabd671776",
+    "experiments/check_unequal_parameter_rectangle.py": "2ff7ef43629147ead35bb7b155b27c7447319024fb21c9c8fd1b7e24df005250",
+    "experiments/check_unequal_stationary_maps.py": "ce93298523e0bfbccc47e1cfb1b98057a7cdb838842a0c4fa41fea95aaa66302",
+    "experiments/check_unequal_three_fifths_threshold.py": "c8afe1f23f51cb0aef7d02847305784fb636717268a793c001f6a06d136bd320",
+    "experiments/check_unequal_transition_bands.py": "165e79596b6524f76d14c838f1fe4704cc494b86dc2f0137d293bfd444bc3dc9",
+    "experiments/exact_phase_certificates.py": "b28f913a442643e412b2e219011da3d86df2b228bb9e34ff82f583ad8ff2b032",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef",
+    "experiments/parameter_bernstein_margin.py": "5c4a4794336caf1038dab5d9ca5ac2f488790278ee8c6e7cdf68b9dced08ba98",
+    "results/affine-singularity-exclusion-complete.md": "5ce23e6329f836ab836564e8def15bbfa6303964fbac44f03f5599078b848b6c",
+    "results/affine-singularity-reduced-proof.md": "414cc9ed4b97d76ae61fe8950f223599fdc3e88af8e24bab4e6accb05f278eff",
+    "results/algorithmic-coverage-audit.md": "e1ecf0a894e217d4ccc1865462fd31d2556c1a06734e748a93934bbb780f4362",
+    "results/corrected-peano-identity.md": "3ec113fafd2293eb532163cceb5dd1913c1f6c96dab19c6371e96bbe23a03404",
+    "results/directive-foundations-2026-11-28.md": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69",
+    "results/end-to-end-completeness-audit.md": "7c3ca34cc0082140967e6b5f17039541a23cd3e53fb7c37c1d912e29aecac2e5",
+    "results/established-case-reconciliation.md": "87f5f91113623da808112454e5203ac0097277bb1b9a7f2e6b7f6eaa189c96b4",
+    "results/exact-algorithmic-classification.md": "199754fd293561681071dce169b5a625a36fdbe32de7618afe835872a44af1eb",
+    "results/exhaustive-algebraic-reduction.md": "ee5bcf268e1812e9b7cd5e737bf0cd1f9095dd61bbb28047e9f915382734f3ba",
+    "results/final-classification-theorem.md": "d067d1e75b3bb73c9c4c1e3fe0ce02c2004e90633b11c8fc04346749506f034e",
+    "results/finite-minimizing-fibers.md": "6849ad332032d1f86fd845de3d1e4959338e81a31905461476b8aae880ca69af",
+    "results/interior-transverse-regularity.md": "2cc8d68c8b4ff15dcdace2d116c5d5edac0006554c102d42b73cc3c82d1d9dc8",
+    "results/intermediate-singularity-bands.md": "49557675c091e6421c8afa112076e98ef5b839a265fd62df512b46d6b049b3ef",
+    "results/inverse-event-transport.md": "f711c8b49630123c22061c59fc5d298c08d0b4e7ae2a14facac28ab09a7c2a64",
+    "results/milestone-4-sign-exclusion.md": "2b14976b4290824c7e3ec31e96ce813e8de31c32c1f9993ef5208b48a475b068",
+    "results/milestone-4-sparse-exchange.md": "d198f99f0540070dade2d4b1250fb4d0ea1d6c5a821c81ab95ffd2d17e19db70",
+    "results/milestone-5-finite-threshold.md": "ea679ce01fc6302344b8f1d2423e8f1b2897319ce321c62fa3f14589e196065a",
+    "results/milestone-5-unequal-participation.md": "018b5f8058c0045cd819d452abb7a251e84b55cee86236409fec0fc15736fd69",
+    "results/milestone-7-completion.md": "6c892c9b76b03635ea20ed5d8e3fd8aa37abfbf14943f2174791369dc0bd890a",
+    "results/milestone-7-exceptional-case-audit.md": "6793e5360a79535088e3e187443778b45971bbe8670c0db222c19d362588d645",
+    "results/milestone-7-export-audit.md": "8ace3f8838fa6ad359bdb01f5755cc11c4cda152afac8c5121fdb5b0663167d2",
+    "results/milestone-8-1-reconciliation.md": "8d3686fe24eb7c2d1a7c61de797c8113ea5f25cd1205fa468bf9d35a4a42897f",
+    "results/milestone-8-2-lemmas.md": "b78e06a144cb4f01dc414e4a41de2df127332f12d20e2068ec01b6b2757eb10e",
+    "results/milestone-8-2-theorem-register.md": "bfa49f46759456ce5da51f7cfef5217ea754e27f7738433846654cc92a7f3f08",
+    "results/near-axis-singularity-exclusion.md": "2185d7eef9e38f2164d50a90a2c07e611f4ec26336c3d40ad0b1be7b466cdfda",
+    "results/opposite-global-bias-positivity.md": "e2596ff2490c062c21b609b152184d77240d5e6c2a3ac6648a4ab30d0ad5a1c5",
+    "results/positive-sign-bias-structure.md": "dadb238ea1d739f6b639b4b826d6e3e64f6da06bb47eb7a891bdb474e39b533c",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "results/singular-interface-winner.md": "034019aa511eaf973e7038b2aeadc8dd6e8d84624c82c13e8479952e19c7b7ce",
+    "results/sparse-corner-exclusions.md": "48a5da890fac9abcc0f9e863eefcd25a1faf24056fb5ad6e1cf41b266d9c9c6e",
+    "results/stationary-branch-mergers.md": "025f6f9d28bd45fbd466eec01adeac29fb90195642b93f2508611190e6d3b62b",
+    "results/symmetric-singularity-exclusion.md": "159eafef1c38867c5a7bd7b007c7f87d76fc01c607ec7400f1bf3ada8089c66d",
+    "results/unequal-importance-antipodal-exclusion.md": "6f236720b2aac749ad8c6020a8aa74ca50780a4292e44615e52d58e6f20ef27b",
+    "solver/algebraic_fiber_v2.py": "a01d66e3e12051dd74659f0754350d3ed9e2bc2f04903cbf1cbd1acd121ceb73",
+    "solver/axis_ray_reduction.py": "85e1485eaf40b700521b709148113f699084f879e504b66bb929b856cdc86d98",
+    "solver/certified_event_v2.py": "559cd1f1d5147c77b7979a735a01a15de5139007b17d8bc04e584add662c2168",
+    "solver/certified_point_v3.py": "4925735729382adb27d66f1d67eff9e2f28a3d81c78a9ccf418bf3ebe46b9bda",
+    "solver/certified_sparse_point.py": "a10a06fc40d56d9e2830722aef517fbb5f661a12f54dbac5511c58eea23af9cb",
+    "solver/classification_contract.py": "b07a5ab66706867645d2cda72dbe86e5271ee4200af28d48ad50692eb1205bd9",
+    "solver/complete_exact_ray_v4.py": "8ca87cd6627c1aeb840d081a6c699ca67b49f8969e22fcfb40aa3ae3ae2c837f",
+    "solver/critical_graph_events.py": "055b1db538f5859a88e6b0a1af6e0cd55f9f0db67fe09bafa666600e217e5d9e",
+    "solver/critical_graph_ray.py": "70c0661a70f6b673d858c2676cf4bbbe68ad31860fbd0cd5397b575004107e07",
+    "solver/critical_minimizer_graph.py": "abec0f18aae4512e7278f4bf414dff85e99d48d271e015da943cebfd92150af2",
+    "solver/critical_value_selector.py": "23e78570079594a4c3254652bf60c18aeba6d21dd284cfb5259bdf5af10ceabb",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/exact_classification_query.py": "6b15f3aaeb8b47e9c4d694026f33095b32beabea62d970f8637e95290c0ce2e8",
+    "solver/exact_determinant.py": "2146fda77943d543d70856d834b8f50242b068e31c7edc2f09f2d0e8f23f6ed6",
+    "solver/exact_event_cells.py": "e2863162d540fb0e4f2e8c6dfc09cdca14dc5399c43f45331ec6fa35805ca829",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18",
+    "solver/exact_real_decision.py": "e125287a95cac7528766d5aa33d0a239db39b4d66c8cad3abdda41b74b567a00",
+    "solver/exact_resultant.py": "4e39af7aeea529b2e1cc8d951003b07054dd78e94e551201f0e8d6f621528f1b",
+    "solver/exact_root_input.py": "75cd9044cd9094d4eac421b9d5057e4cae8280585479769701b3d1a43ea14697",
+    "solver/inverse_critical_selector_v2.py": "29ac5667038b32070f19b4174e23c8b9e17b32019b92cf1d2822073787e8b106",
+    "solver/mais_classify.py": "15ac028a87c04478b9d567bb40da65994bb3bd68b1b870a126d90aa6d694199c",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea",
+    "solver/mais_exact_v3.py": "23fef81ccb8b5c013ae59e5da940f11fd17825287a7ff156b9b82bf3c108dd75",
+    "solver/progress_log.py": "26fc2a3f5525b9902428f4064cbcfe45c476c6357c6465c652ee58879e7a6561",
+    "solver/projection_checkpoint.py": "9cc4739a2777aa4502ea85110d5d0c82bccd649b8cd7d1847200ec13c3d17802",
+    "solver/rational_bernstein.py": "19680abb283076c77cffda7d21edbdc9bf1aaf8897fac5a10a3717eeadd3413f",
+    "solver/sparse_threshold_chart.py": "7b70391da5fbe5e4327528ba30dfc52ef3ac608c5e9bb7ef2ff5a29749c7af3c",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9"
+  }
+}

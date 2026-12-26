@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-24",
+  "milestone": "8.10",
+  "status": "verified",
+  "scope": "Prior 24 checks replayed with --inputs-only. Final check replayed separately as the same driver worker. Earlier global exclusions inherited.",
+  "environment": {
+    "sympy": "1.14.0",
+    "numpy": "2.5.5",
+    "python-flint": "0.9.0",
+    "z3-solver": "4.16.0.0",
+    "python": "3.13.4"
+  },
+  "command": "python -B -X int_max_str_digits=0 experiments/replay_m8_assembly.py",
+  "source_sha256": {
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "certificates/milestone-8-10-inputs-v1.json": "5406ffc1b632712dd92d92eccfef81b5ba4357d33ae955bdb139a730d6279581",
+    "certificates/milestone-8-10-assembly-v1.json": "02f77d701794e8b5099e18da668317c6e6ee51ef196a535df83cec1388ce48ac",
+    "experiments/replay_m8_assembly.py": "bc28bdbf7768790fe18980d049acd1ee0922d7514659c786568a3cebbda277be",
+    "experiments/check_m8_10_master.py": "2d5c60c8cd729cc21c82778ebdcfb98c54d4440ac11069969c193ef28bdbef22"
+  },
+  "checks": [
+    {
+      "job": "1_objective",
+      "script": "experiments/check_m8_1_objective.py",
+      "script_sha256": "4b8d01ed0a62346b1cf2c95b2a4009da0080c233bd73523e64c655f9782c6286",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "2_identities",
+      "script": "experiments/check_m8_2_identities.py",
+      "script_sha256": "a6bd474d29789ccd456e19f2e3a2262819835a18309471a9c84b9f733d0f33ec",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "2_dependencies",
+      "script": "experiments/check_m8_2_dependencies.py",
+      "script_sha256": "f0481442f1ebda3b4c870bbb7b846f1ac9698af64091c0e5048dd538b2d7cc47",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "3_master",
+      "script": "experiments/check_m8_3_master.py",
+      "script_sha256": "ad3a6867f45c2e6e8244f801c4a37a0f7fe9e7bce50093b3dacb757f8fc00668",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "4_double_corners",
+      "script": "experiments/check_m8_4_double_corners.py",
+      "script_sha256": "9e30c046e84654682ad8233fdb771f3aa67be40d2b166289a7bf515129a62451",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "4_coverage",
+      "script": "experiments/check_m8_4_coverage.py",
+      "script_sha256": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "5_reductions",
+      "script": "experiments/check_m8_5_reductions.py",
+      "script_sha256": "036f915edd930ef797562cb992360439073c75f8cae1b0ade51c118dccd99fcc",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "5_filters",
+      "script": "experiments/check_m8_5_filters.py",
+      "script_sha256": "833ec165f9e2ac3317c89cf80e8cb9537540c221f0b82dbfa77b546fef74763c",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "5_inverse",
+      "script": "experiments/check_m8_5_inverse.py",
+      "script_sha256": "c7614d890324e032413f3bddd36d28051d5be40ddcb446d98f73cabc500521be",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "5_selection",
+      "script": "experiments/check_m8_5_selection.py",
+      "script_sha256": "a480d263be31e2f7cbaac30a291d94f9939ac20847095fcb9d7e22e07eb83897",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "6_boundary",
+      "script": "experiments/check_m8_6_boundary.py",
+      "script_sha256": "5d1c70afcc034962a2b42e090e9c9bbf29ec82417c8d336a35cca2f684548115",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "6_predicates",
+      "script": "experiments/check_m8_6_predicates.py",
+      "script_sha256": "045cd6ac02b662fa57d4cb9814436a8a3b08a57db0d7f39e3f0f18c13011ed56",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "6_threshold",
+      "script": "experiments/check_m8_6_threshold.py",
+      "script_sha256": "d4243571b97a71873fa817820772de36f74bb481e1024e8f46bdde44f37c1d22",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "7_seam",
+      "script": "experiments/check_m8_7_seam.py",
+      "script_sha256": "d81dddda0d02586abb53d6991a1d8f70a507716df0401e4f55648222232503e2",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "7_equations",
+      "script": "experiments/check_m8_7_equations.py",
+      "script_sha256": "7d2772e04f2a29744734aa7c4095e0bed9a9847c97940b5d4a6c57e8072ad648",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "7_escape",
+      "script": "experiments/check_m8_7_escape.py",
+      "script_sha256": "b105f2bdd4e418ce9a1584d863d40c82a3dfd756809014c1dfa64a0b9970a249",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "7_count",
+      "script": "experiments/check_m8_7_count.py",
+      "script_sha256": "3264b41a7141d8005dd1a944b8583fee6cfc6314e2113235e30b41fe9a924c13",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "8_projection",
+      "script": "experiments/check_m8_8_projection.py",
+      "script_sha256": "1ca09de85d2457bbb36e4bb81c710988b3362e828346566a33c25b0fb81b61bc",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "8_lifting",
+      "script": "experiments/check_m8_8_lifting.py",
+      "script_sha256": "f5e640e7b024661e15b2ad33fa2a7a5431536396ec9b257cc2edecfc1210c01d",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "8_arithmetic",
+      "script": "experiments/check_m8_8_arithmetic.py",
+      "script_sha256": "68798bc4d3b95a8f6268095f1776ec3acc729e336cf695a5a3b8e6446571b626",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "8_rays",
+      "script": "experiments/check_m8_8_rays.py",
+      "script_sha256": "4d8d07ad6b89cf01e481bb0b75075a55bcedb14dcc4ba552dd7a658d2f329ea3",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "9_fixed",
+      "script": "experiments/check_m8_9_fixed.py",
+      "script_sha256": "f8252cb94e87aee8078320fa2677ef883a87a02448592b5aad1663f6c48ce56e",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "9_rays",
+      "script": "experiments/check_m8_9_rays.py",
+      "script_sha256": "d3258f47ddf7312f1d9a8928117fc1e3d739f78c4ecc89767c920d7c28ae92a1",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "9_reconciliation",
+      "script": "experiments/check_m8_9_reconciliation.py",
+      "script_sha256": "7d5a0db7044773a76207ca135ecc077757bc0ec832296589f9de6fff44f59241",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "job": "10_master",
+      "script": "experiments/check_m8_10_master.py",
+      "script_sha256": "2d5c60c8cd729cc21c82778ebdcfb98c54d4440ac11069969c193ef28bdbef22",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    }
+  ]
+}

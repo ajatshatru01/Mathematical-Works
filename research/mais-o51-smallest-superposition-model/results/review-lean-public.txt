@@ -1,0 +1,28 @@
+Review date: 2026-11-27
+Working directory: formal (relative to repository root)
+Command: lake env lean ../research/mais-o51-smallest-superposition-model/formal/MaisO51.lean
+Toolchain: leanprover/lean4:v4.19.0
+Observed exit code: 0
+Observed output (transcribed from tool result):
+'MaisO51.vVal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.coercivity_edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.quad_linear_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.bias_pos_deriv_ppmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.bias_pos_deriv_ppmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.stop_loss_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.exact_witness_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmm_stationarity_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmm_alpha_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmm_deriv_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmp_den_gt_two_f1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmp_f1_le_zero_numS_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.mpmp_signs_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_q_le_zero_s_le_smax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_neg_P0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_bernstein_quad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_bm_limit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_df_dbp_pos_on_dF_dbm_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmp_ap_ge1_offshell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.ppmm_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaisO51.l5c_mpmp_ap_le1_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+

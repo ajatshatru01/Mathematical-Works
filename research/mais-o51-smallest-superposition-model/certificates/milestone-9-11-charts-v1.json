@@ -1,0 +1,355 @@
+{
+  "scope": "Live stationary interference derivative, strict bias positivity, equal magnitudes and six ordered charts.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Probability",
+      "MaisO51.Reduction",
+      "MaisO51.Scalar",
+      "MaisO51.Attainment",
+      "MaisO51.Moments",
+      "MaisO51.Chambers",
+      "MaisO51.Stationarity",
+      "MaisO51.Systems",
+      "MaisO51.PositiveBarrier",
+      "MaisO51.ShiftReflection",
+      "MaisO51.BiasComparison",
+      "MaisO51.SignExclusion",
+      "MaisO51.NoiseSlope",
+      "MaisO51.LiveBias",
+      "MaisO51.WeightSlope",
+      "MaisO51.OrderedCharts"
+    ]
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Probability": "525b8cd2e03a6c17583d60f9eeb8024804a635b6832ed37ec6b2ac21f625e889",
+    "MaisO51.Reduction": "a2aa361f3e2913381171559f97b408593cd2b8cd024a4df675b08d16a1a31800",
+    "MaisO51.Scalar": "d5620f6b5fe3316978ed581bd8cc6871411fa5df597aaf6780e9303a3d0e2ce9",
+    "MaisO51.Attainment": "6f7266bc632b2d4776c429be61c2e709d82c93a2ea8ac7d146bce6cd423e6cf3",
+    "MaisO51.Moments": "c2c75b8cafb964a27992c3a490b79f6ca4dda52ca4bf090614d510c9d38c0464",
+    "MaisO51.Chambers": "856e9bd0ec3ac3a2f4a7d7d429ae685f5ac16cd8427ea913947ef0514caa8b51",
+    "MaisO51.Stationarity": "13f8495fcb4811ef503ee98a73e7be365efcee4c14d5686cffd1b7096d507691",
+    "MaisO51.Systems": "9c6e77958f178cbb0ed03941cc210923771d4745d16df8d7b2afd41ebb1ba0a4",
+    "MaisO51.PositiveBarrier": "d4f4e477a9942456d549cc9966f43a6de53f4dc36383ef99ba786dae3490b241",
+    "MaisO51.ShiftReflection": "27f50c3bba259c7bcc3fa10afe6f314abc8dbd00d0732d453d3f3dd443449e0c",
+    "MaisO51.BiasComparison": "2c9de316050b43b0897718d68daffd605806525e3a269e6f54a154e29503d28e",
+    "MaisO51.SignExclusion": "32f90c331e04cfcab4c94a3e81f118976db97a347a953aa5488afa53960f700d",
+    "MaisO51.NoiseSlope": "a463c75a92a4223e132d9576d2e44e913478c2635389330be206bae5fec91859",
+    "MaisO51.LiveBias": "b60516b4cc31c9ab2e571213186bdd23ae3294e6dfaa3aeaaece1b564eb2b97c",
+    "MaisO51.WeightSlope": "fd54864edcc9492498276d4867e7a3582a01327afdd1a61e98d0dfd021f77baa",
+    "MaisO51.OrderedCharts": "15bffc66ff1aecf3acfda3eae7b7ceb94426cc2ac3e577edd0bca0616dcd1d37"
+  },
+  "axioms": {
+    "MaisO51.BiasBalance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.negative_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.negative_bias_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.optimal_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_fall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_rise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bias_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.live_of_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.interference_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.left_window_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.middle_residual_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.right_residual_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.balance_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.balance_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineCenter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signalSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.noiseSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ownSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.slope_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scaled_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scaledPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scaleMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scaleOffset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scale_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scale_mass_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.nonpositive_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.OptimalRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WinningRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.optimal_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winning_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weight_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_bias_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_swap_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_below": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WeakKind": [],
+    "MaisO51.chartIndices": [],
+    "MaisO51.six_indices": [
+      "propext"
+    ],
+    "MaisO51.weakKind": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rowCode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weakCode": [],
+    "MaisO51.ChartRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.InOrderedChart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_code_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.canonical_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_seams": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.physical_codes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.negative_window",
+    "MaisO51.negative_bias_deriv",
+    "MaisO51.optimal_balance",
+    "MaisO51.conditional_fall",
+    "MaisO51.conditional_rise",
+    "MaisO51.bias_window",
+    "MaisO51.live_of_budget",
+    "MaisO51.interference_positive",
+    "MaisO51.left_window_order",
+    "MaisO51.middle_residual_order",
+    "MaisO51.right_residual_order",
+    "MaisO51.balance_order",
+    "MaisO51.balance_unique",
+    "MaisO51.affine_balance",
+    "MaisO51.affine_iff",
+    "MaisO51.affine_floor",
+    "MaisO51.slope_coordinates",
+    "MaisO51.scaled_slope",
+    "MaisO51.scale_formula",
+    "MaisO51.scale_mass_pos",
+    "MaisO51.nonpositive_direction",
+    "MaisO51.optimal_row",
+    "MaisO51.winning_row",
+    "MaisO51.weight_equations",
+    "MaisO51.winner_rows",
+    "MaisO51.winner_bias_positive",
+    "MaisO51.winner_swap_order",
+    "MaisO51.strong_below",
+    "MaisO51.six_indices",
+    "MaisO51.weak_code_exact",
+    "MaisO51.chart_rows",
+    "MaisO51.canonical_chart",
+    "MaisO51.chart_seams",
+    "MaisO51.physical_codes"
+  ],
+  "scaling": [
+    81,
+    81,
+    81
+  ],
+  "seams": {
+    "mixed": 20,
+    "common": 45,
+    "affine": 50
+  },
+  "negative_controls": 46,
+  "source_sha256": {
+    "certificates/milestone-9-10-sign-v1.json": "48bf34942dfa49db9f487b5893c6a094590e02a12c3f859f1ef7d05a3d2ebaa7",
+    "formal/milestone-9-11-charts.md": "53edffc3bbaa9d91c18991de2e96b77ec25246ab7b84d698241bba99f59d99c4",
+    "formal/milestone-9-1-baseline.md": "097461254025615108619a1045ce129c1bb8d13740a33a9e7ccd25ffbfd31c6e",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "results/opposite-global-bias-positivity.md": "e2596ff2490c062c21b609b152184d77240d5e6c2a3ac6648a4ab30d0ad5a1c5",
+    "results/unequal-importance-antipodal-exclusion.md": "6f236720b2aac749ad8c6020a8aa74ca50780a4292e44615e52d58e6f20ef27b",
+    "results/algorithmic-coverage-audit.md": "e1ecf0a894e217d4ccc1865462fd31d2556c1a06734e748a93934bbb780f4362",
+    "experiments/run_m9_11_lean.py": "2bd50e3d551ac3e7a082b62d432e43dbe13f7e23589bc7c13b711e2c3748d720",
+    "experiments/check_m9_11_charts.py": "7343cd5a3ce279616536e62e1092200076113a0872a48dfacc37417706ebe07c"
+  }
+}

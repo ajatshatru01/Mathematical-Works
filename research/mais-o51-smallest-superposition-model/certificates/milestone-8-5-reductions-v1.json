@@ -1,0 +1,117 @@
+{
+  "scope": "Residual sign covers and scalar identity replay only",
+  "bands": {
+    "lower": [
+      [
+        "1",
+        "x",
+        "-+-+",
+        7
+      ],
+      [
+        "1",
+        "x",
+        "-+--",
+        7
+      ],
+      [
+        "1",
+        "x",
+        "++-+",
+        10
+      ],
+      [
+        "1",
+        "x",
+        "++--",
+        10
+      ],
+      [
+        "x",
+        "1",
+        "-+-+",
+        8
+      ],
+      [
+        "x",
+        "1",
+        "-+--",
+        8
+      ],
+      [
+        "x",
+        "1",
+        "++-+",
+        13
+      ],
+      [
+        "x",
+        "1",
+        "++--",
+        22
+      ]
+    ],
+    "upper": [
+      [
+        "1",
+        "x",
+        "-+-+",
+        5
+      ],
+      [
+        "1",
+        "x",
+        "-+--",
+        9
+      ],
+      [
+        "1",
+        "x",
+        "++-+",
+        3
+      ],
+      [
+        "1",
+        "x",
+        "++--",
+        3
+      ],
+      [
+        "x",
+        "1",
+        "-+-+",
+        8
+      ],
+      [
+        "x",
+        "1",
+        "-+--",
+        38
+      ],
+      [
+        "x",
+        "1",
+        "++-+",
+        15
+      ],
+      [
+        "x",
+        "1",
+        "++--",
+        11
+      ]
+    ]
+  },
+  "source_sha256": {
+    "experiments/check_m8_5_reductions.py": "036f915edd930ef797562cb992360439073c75f8cae1b0ade51c118dccd99fcc",
+    "experiments/check_positive_residual.py": "e26377de9ddcf7e9f91505843dc1e99b26a95a9194715399428da74b8c695dc0",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef",
+    "experiments/check_opposite_global_bias_sign.py": "5937a44463b795ded147cf05461ed9027da5c64a64ca319087f4e2583f808916",
+    "experiments/check_m8_2_identities.py": "a6bd474d29789ccd456e19f2e3a2262819835a18309471a9c84b9f733d0f33ec",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_equal_importance_restricted_crossing.py": "e25bfcac0e0cf6f859d31b97d57e0c975a4806b1f821db99fbb4d5fd929f8d96",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61"
+  }
+}

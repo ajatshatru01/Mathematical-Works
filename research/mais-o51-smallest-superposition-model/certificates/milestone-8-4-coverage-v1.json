@@ -1,0 +1,57 @@
+{
+  "scope": "Candidate coverage and chart identities only",
+  "counts": {
+    "strata": 422,
+    "incidences": 964,
+    "both_outputs_on_seams": 82,
+    "strict_pairs": 68,
+    "overlap_histogram": {
+      "1": 132,
+      "2": 192,
+      "4": 88,
+      "8": 8,
+      "16": 2
+    },
+    "boundary_only": [
+      [
+        -1,
+        "++--",
+        "++--"
+      ],
+      [
+        -1,
+        "-+-+",
+        "-+-+"
+      ],
+      [
+        1,
+        "-+-+",
+        "-+-+"
+      ],
+      [
+        1,
+        "--++",
+        "--++"
+      ]
+    ],
+    "negative_controls": 13,
+    "loss_extensions": 12,
+    "scalar_faces": 14,
+    "first_jet_comparisons": 18,
+    "swap_identities": 72,
+    "charts": 72,
+    "atoms": 1152
+  },
+  "source_sha256": {
+    "PROBLEM.md": "9d0cadb013bdca309d929be237bab49ef25648e5288f3cb28da439c44168a4e1",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f",
+    "solver/critical_minimizer_graph.py": "abec0f18aae4512e7278f4bf414dff85e99d48d271e015da943cebfd92150af2",
+    "solver/exact_event_cells.py": "e2863162d540fb0e4f2e8c6dfc09cdca14dc5399c43f45331ec6fa35805ca829",
+    "solver/run_instrumented.py": "5f0f0fec632c6f51340972c225ea05eddb080480903764a7bf8ac6fd0b292dad",
+    "solver/progress_log.py": "26fc2a3f5525b9902428f4064cbcfe45c476c6357c6465c652ee58879e7a6561",
+    "certificates/completeness-model-correspondence-v1.json": "4166460e532e2e05bf2a9ad8194c1575547f9492afd9903f1968a3e5b05e8149",
+    "experiments/check_m8_4_coverage.py": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Partial 9.13. No global finiteness claim.",
+  "axioms": {
+    "MaisO51.mul_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.inverse_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.big_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_rescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_unequal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_mixed_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "mul_small",
+    "small_mul",
+    "inverse_small",
+    "big_ne_zero",
+    "strong_rescale",
+    "strong_unequal",
+    "weak_mixed_bound",
+    "strong_square"
+  ],
+  "negative_controls": 9,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-13-affine-v1.json": "c32b2face697bcd03d04a2084d0b52fe8c2a9bd1753a6261b515893dc8d9d8f2",
+    "formal/milestone-9-13-dominance.md": "c102665f610661c0b5b7587611715ac85180e4195424849d9adb2be0faa10ccf",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "experiments/run_m9_13_ratio.py": "dd7d652f38a78b61710d24ebb208f4381b26cc95df407bfc1cab0958c5a51715",
+    "experiments/run_m9_13_dominance.py": "ba377b9d3b3016fdc3a8d5a28fc22d23a861b527715cfbcba4c0da135d8b4f69",
+    "experiments/check_m9_13_dominance.py": "36e79749ed9a70c7974dfe56b0d368913a719010f273155a40295f0df5bdade1",
+    "formal/MaisO51/Dominance.lean": "b7bf023ec84063667ac1258c4b97a1df0453a94b0c801a534b5a04ab1a78beb4"
+  }
+}

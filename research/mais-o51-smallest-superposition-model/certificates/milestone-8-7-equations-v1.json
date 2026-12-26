@@ -1,0 +1,1149 @@
+{
+  "scope": "Equation derivation, coefficient signs, seams and isolated-root degree products",
+  "variables": [
+    "a",
+    "h",
+    "k",
+    "T"
+  ],
+  "charts": [
+    {
+      "chart": "++-+",
+      "denominator_powers": {
+        "strong": 2,
+        "weak": 1,
+        "value": 2,
+        "cross": 2
+      },
+      "supports": {
+        "strong": [
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-s*(s - 1)",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "s + 1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              3,
+              0,
+              1
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          }
+        ],
+        "weak": [
+          {
+            "exp": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              3,
+              0
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "-s*(s - 1)",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "s + 1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          }
+        ],
+        "value": [
+          {
+            "exp": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              4,
+              0
+            ],
+            "coefficient": "-w*(s - 1)**2/12",
+            "sign": -1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "s*(s - 1)/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              3,
+              0
+            ],
+            "coefficient": "s*w*(s - 1)/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "w",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-w*(s + 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "coefficient": "-C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "(6*L + 2*s*w + 2*s + w + 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)**2/12",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "w*(s - 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)/3",
+            "sign": 1
+          }
+        ],
+        "cross": [
+          {
+            "exp": [
+              2,
+              0,
+              4,
+              0
+            ],
+            "coefficient": "w*(s - 1)**2/12",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-2*(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "w*(s - 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-2*C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)*(w + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-2*w*(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/12",
+            "sign": 1
+          }
+        ]
+      },
+      "degrees": [
+        4,
+        7,
+        8,
+        7
+      ],
+      "isolated_complex_bound": 1568
+    },
+    {
+      "chart": "++--",
+      "denominator_powers": {
+        "strong": 2,
+        "weak": 2,
+        "value": 3,
+        "cross": 2
+      },
+      "supports": {
+        "strong": [
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-s*(s - 1)",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "s + 1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              3,
+              0,
+              1
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          }
+        ],
+        "weak": [
+          {
+            "exp": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "coefficient": "(s - 1)**2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "s + 1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-(s - 1)**2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-2*(s - 1)**2/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          }
+        ],
+        "value": [
+          {
+            "exp": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "s*(s - 1)/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              3,
+              0
+            ],
+            "coefficient": "w*(s - 1)/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "w",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-w*(s + 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "coefficient": "-C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "(6*L + 2*s*w + 2*s + w + 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)**2/12",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "w*(s - 1)**2/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "w*(s - 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-w*(s - 1)**2/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -3,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "w*(s - 1)**2/12",
+            "sign": 1
+          }
+        ],
+        "cross": [
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-2*(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "coefficient": "w*(s - 1)**2/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "w*(s - 1)",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-2*C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)*(w + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              1,
+              0
+            ],
+            "coefficient": "-2*w*(s - 1)**2/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-2*w*(s - 1)/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/12",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "w*(s - 1)**2/4",
+            "sign": 1
+          }
+        ]
+      },
+      "degrees": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "isolated_complex_bound": 384
+    },
+    {
+      "chart": "++++",
+      "denominator_powers": {
+        "strong": 1,
+        "value": 2,
+        "cross": 1
+      },
+      "supports": {
+        "strong": [
+          {
+            "exp": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/3",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-s*(s - 1)",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-2",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "s + 1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "1 - s",
+            "sign": 1
+          }
+        ],
+        "value": [
+          {
+            "exp": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)*(3*s + 1)/12",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)**2/12",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              3,
+              0,
+              0
+            ],
+            "coefficient": "s*(s - 1)/3",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "coefficient": "1",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "-s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "coefficient": "-C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(-24*L + 3*s**2*w - 2*s*w - 8*s - w - 4)/12",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -2,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)/3",
+            "sign": 1
+          }
+        ],
+        "cross": [
+          {
+            "exp": [
+              2,
+              4,
+              0,
+              0
+            ],
+            "coefficient": "(s - 1)**2/12",
+            "sign": 1
+          },
+          {
+            "exp": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-w*(s - 1)*(3*s + 1)/6",
+            "sign": 1
+          },
+          {
+            "exp": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "coefficient": "s - 1",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-2*C",
+            "sign": -1
+          },
+          {
+            "exp": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-(s - 1)*(s + 1)/2",
+            "sign": 1
+          },
+          {
+            "exp": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "coefficient": "-2*(s - 1)/3",
+            "sign": 1
+          }
+        ]
+      },
+      "degrees": [
+        7,
+        7,
+        7
+      ],
+      "isolated_complex_bound": 343
+    }
+  ],
+  "conditional_bound": 9184,
+  "negative_controls": 7,
+  "source_sha256": {
+    "experiments/check_m8_7_equations.py": "7d2772e04f2a29744734aa7c4095e0bed9a9847c97940b5d4a6c57e8072ad648",
+    "experiments/check_finite_fibers.py": "6e9a345ef3f3b7461eed940cedec31a2baff6bc642de4db22b4238fda07b0aed",
+    "experiments/audit_fiber_equations.py": "7efba7f0da5567103bd283e782dbe25ecdf1c4e23bd932b2863bdfd9ab3784a5",
+    "experiments/check_equal_importance_restricted_crossing.py": "e25bfcac0e0cf6f859d31b97d57e0c975a4806b1f821db99fbb4d5fd929f8d96",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/finite-fiber-identities-v1.json": "2509f9626325688ccc8cc5160a04e53bbde42da4e0131d126b12b8803374bd91",
+    "certificates/fiber-equation-audit-v1.json": "4e9da52ba8b5cf8f5953c85213e7dda2f891d184c07f3829fe529a746743f67f",
+    "results/finite-minimizing-fibers.md": "6849ad332032d1f86fd845de3d1e4959338e81a31905461476b8aae880ca69af",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/milestone-8-5-selection-audit.md": "5986eb3177481b3fd690d3d19e9313c7a637133b489bde5d8f0a9d67c236006f"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Exact roots, fixed prefixes, free cells, serialization and truth",
+  "stacks": 17,
+  "free_cells": [
+    9,
+    9,
+    27,
+    23
+  ],
+  "quantified_cases": {
+    "degree-loss": 3,
+    "nullification": 3,
+    "repeated": 3,
+    "forall-exists": 3,
+    "exists-forall": 3,
+    "negated": 3,
+    "eliminate": 3,
+    "paired": 3,
+    "empty-disjunction": 1,
+    "empty-conjunction": 1,
+    "negated-switch": 5,
+    "three-blocks": 3,
+    "early": 5,
+    "strict-endpoints": 7
+  },
+  "negative_controls": 13,
+  "source_sha256": {
+    "experiments/check_m8_8_lifting.py": "f5e640e7b024661e15b2ad33fa2a7a5431536396ec9b257cc2edecfc1210c01d",
+    "certificates/milestone-8-8-projection-v1.json": "d8ed5f754325e3d368772208031a87a0f104a6f5b890bf4ca36e0970a03d90f7",
+    "solver/exact_event_cells.py": "e2863162d540fb0e4f2e8c6dfc09cdca14dc5399c43f45331ec6fa35805ca829",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9",
+    "solver/exact_root_input.py": "75cd9044cd9094d4eac421b9d5057e4cae8280585479769701b3d1a43ea14697",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/exact_classification_query.py": "6b15f3aaeb8b47e9c4d694026f33095b32beabea62d970f8637e95290c0ce2e8",
+    "solver/critical_graph_events.py": "055b1db538f5859a88e6b0a1af6e0cd55f9f0db67fe09bafa666600e217e5d9e",
+    "solver/critical_graph_ray.py": "70c0661a70f6b673d858c2676cf4bbbe68ad31860fbd0cd5397b575004107e07",
+    "solver/complete_exact_ray_v4.py": "8ca87cd6627c1aeb840d081a6c699ca67b49f8969e22fcfb40aa3ae3ae2c837f"
+  }
+}

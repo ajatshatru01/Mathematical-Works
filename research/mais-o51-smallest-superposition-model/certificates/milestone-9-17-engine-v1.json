@@ -1,0 +1,781 @@
+{
+  "scope": "9.17. Algebraic codes, pivot determinants, finite sign projection, continuous lifting and real quantifier elimination.",
+  "axioms": {
+    "MaisO51.signedInt": [],
+    "MaisO51.putInt": [],
+    "MaisO51.signed_put": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MaisO51.put_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.codePoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.code_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.code_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.code_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.represented_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.representation_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.represent_isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.code_adequacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Short": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MaisO51.short_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.short_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PivotRegular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gcd_parts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_before": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_invariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.degree_survival": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PivotIndex": [],
+    "MaisO51.pivotBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivotRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivotDet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pivot_determinant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CompatibleEnds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.JetCompatible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.InteriorSign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.thom_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.thom_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.thom_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.thom_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.BoxPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.section_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.DiffClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.OpenRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WeakRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.openRow_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_contains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_connected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_extrema": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SignMatch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_trans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_pos_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.boundary_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PolyRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.fibreRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.MatchAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WallAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.off_wall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.move_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.extend_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.specRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.erase_drop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.erase_specialize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reduceAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reduce_drop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reduce_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SameSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.same_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.same_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Auxiliary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.remainder_branches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.family_branches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Agree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Projectable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coefficient_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.derivative_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.diff_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.constant_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.project_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.eval_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.project_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.projection_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Env": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.termRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.atEnv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_and": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_not": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_or": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_iff_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_boolean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_by_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_onto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ChartPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.valueAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.eliminate_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.eliminate_forall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RingSentence": [],
+    "MaisO51.Satisfies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.quantifier_elimination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WallRoots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_walls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.stack_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_jets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.section_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reverse_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.carry_wall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.no_crossing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ordered_sections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.nonzero_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sector_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "signed_put",
+    "put_rat",
+    "code_eval",
+    "code_exists",
+    "code_root",
+    "represented_nonzero",
+    "representation_unique",
+    "represent_isolated",
+    "code_adequacy",
+    "short_of_ne",
+    "short_dvd",
+    "gcd_parts",
+    "pivot_before",
+    "pivot_at",
+    "pivot_first",
+    "pivot_invariance",
+    "degree_survival",
+    "pivot_kernel",
+    "pivot_determinant",
+    "jet_tail",
+    "thom_step",
+    "thom_inside",
+    "thom_order",
+    "jet_reverse",
+    "thom_unique",
+    "section_continuous",
+    "openRow_open",
+    "weak_contains",
+    "jet_weak",
+    "positive_between",
+    "row_right",
+    "row_left",
+    "weak_closure",
+    "row_connected",
+    "row_extrema",
+    "sign_same",
+    "sign_symm",
+    "sign_trans",
+    "sign_zero",
+    "sign_pos_mul",
+    "sign_product",
+    "sign_weak",
+    "sign_scale",
+    "boundary_lift",
+    "off_wall",
+    "match_open",
+    "move_inside",
+    "extend_row",
+    "erase_drop",
+    "erase_specialize",
+    "reduce_drop",
+    "reduce_value",
+    "positive_remainder",
+    "same_zero",
+    "same_erase",
+    "remainder_branches",
+    "family_branches",
+    "coefficient_tests",
+    "derivative_rows",
+    "diff_image",
+    "match_subset",
+    "constant_projection",
+    "project_subset",
+    "eval_endpoint",
+    "project_step",
+    "projection_bound",
+    "finite_projection",
+    "formula_change",
+    "formula_and",
+    "formula_not",
+    "formula_or",
+    "formula_const",
+    "formula_iff_const",
+    "formula_sign",
+    "finite_boolean",
+    "formula_by_signs",
+    "chart_pos",
+    "chart_onto",
+    "chart_term",
+    "chart_test",
+    "chart_formula",
+    "eliminate_exists",
+    "eliminate_forall",
+    "quantifier_elimination",
+    "finite_walls",
+    "stack_tests",
+    "match_jets",
+    "sign_nonnegative",
+    "match_unique",
+    "section_eval",
+    "reverse_match",
+    "carry_wall",
+    "no_crossing",
+    "ordered_sections",
+    "nonzero_sign",
+    "sector_sign"
+  ],
+  "negative_controls": 50,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-16-phases-v1.json": "5e1c8ec4611148df31054ff096611f928d7d09ec72f1517550a66c9cfc3f8cd7",
+    "formal/milestone-9-17-engine.md": "697bd4575c9b3a923c02e7d702b661a02b12fd0b662f30b11b8cd8fc973848b3",
+    "results/milestone-8-8-exact-decision-audit.md": "b9b969a8949d40070a1c5e27499b4d3d4b67e012c3b4e2757a4594d46c9e459d",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "formal/MaisO51/Phases.lean": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "formal/MaisO51/Exact.lean": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "formal/MaisO51/Targets.lean": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "experiments/run_m9_17_lean.py": "d5ff5e1575f23e62587b9a0a50382d7c2d7554c09660c7406fc882576faa3983",
+    "experiments/check_m9_17_engine.py": "133bc18e0a7d0b29a8fe01d059701c29bddf4eaccffaec9b53c495e9cc7b805e",
+    "formal/MaisO51/AlgebraicCodes.lean": "ad55772bdfd05451dd3cd7ee264c5d1869489b6b38591668b498c715df8d5345",
+    "formal/MaisO51/GcdPivots.lean": "1271ff5769dd3de74d94b8d8f985c5630f85c1a2ce0b23c78dc5ff6780108b5e",
+    "formal/MaisO51/PivotMatrix.lean": "ac3fad6e6b31230a0ba2e71e5e18a587a1b0d2225ba55b53cccd99493127ead3",
+    "formal/MaisO51/ThomIntervals.lean": "4c0a67db314669f5cb2364da622dbdf19fd8f5959921c37b22a6e76223dfa7ed",
+    "formal/MaisO51/ThomSection.lean": "ba3f29f5686083772ed7d6ed575dd3449194407aa19abf2d4736df1ad187858a",
+    "formal/MaisO51/ThomCells.lean": "cbd33fdbcfd57b3fd0abc325ec2a1aad753c9de0b731f96be871a5101c13eff6",
+    "formal/MaisO51/SignLift.lean": "e9e932bf1bc15cd11a54122d90785c6ad90c3e0c281f009886065870a34ab30a",
+    "formal/MaisO51/RowTransfer.lean": "7be98fbc5544a3bb24b5dff9311dc572ac95f776cda43624e48bf58d1222b332",
+    "formal/MaisO51/PositiveRemainder.lean": "9e4011d64ec8873d8ee39230482c0aaf2a0f7b363fe12d31688817c52e9ab7dc",
+    "formal/MaisO51/RemainderBranches.lean": "2cf33113e56a57512f15721e8de18188901ec1ede213a291707f53d6b0dec8b6",
+    "formal/MaisO51/ProjectionData.lean": "8de326e69dae315705dee883c3e4615c567e07149b4ba2c5fa3a92e44a5cf52a",
+    "formal/MaisO51/ProjectionStep.lean": "30a90136469458040c962ffe94fa7a46cb4512fabfd69986bb736efbc1f92abc",
+    "formal/MaisO51/FiniteProjection.lean": "64c71f06305eba06b81f4a3ab4874458f51e3e1fa6353c85436fa1338c9dce78",
+    "formal/MaisO51/FormulaSigns.lean": "b476684a26de577d4bbef9ac7af96f76218d529a61c47e4c664a20c3cde39178",
+    "formal/MaisO51/SignFormula.lean": "b63ec7874f144c968a713a99cd5cd419ceab45def7b7a5719a165a25cb129708",
+    "formal/MaisO51/ChartTerms.lean": "0b70f57c3b9e1ae0d5d810d9a9869ea4d9775d262e5b09275b9dc0f7eab9d1ab",
+    "formal/MaisO51/QuantifierElimination.lean": "7d3886734a15531fc5d0f3859a18ccac64021d0fcc67e940a7c98d5121b12c83",
+    "formal/MaisO51/SignStack.lean": "2b578a3a844a9c78997a62c2fcb7cd20137b29e217bb0c2d9c6689d81a8ad4fc"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "scope": "Scalar loss, SymmetryTarget, normalization and signed coordinates.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Probability",
+      "MaisO51.Reduction"
+    ]
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Probability": "525b8cd2e03a6c17583d60f9eeb8024804a635b6832ed37ec6b2ac21f625e889",
+    "MaisO51.Reduction": "a2aa361f3e2913381171559f97b408593cd2b8cd024a4df675b08d16a1a31800"
+  },
+  "axioms": {
+    "MaisO51.conditionalLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalarLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_condition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.second_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cross_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss_penalty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exchange_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss_exchange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.symmetry_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.orderedConfig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ordered_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.normalized_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.normalized_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisValue_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.minimum_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SignedPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ChartValid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chartMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chartCoords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_valid_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_signals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coords_after_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coords_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.map_after_coords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.penalty_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ordered_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sheetInverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sheetInverse_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sheetInverse_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chart_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.scalar_condition",
+    "MaisO51.second_scalar",
+    "MaisO51.loss_scalar",
+    "MaisO51.cross_square",
+    "MaisO51.loss_penalty",
+    "MaisO51.loss_flip",
+    "MaisO51.exchange_twice",
+    "MaisO51.loss_exchange",
+    "MaisO51.symmetry_target",
+    "MaisO51.ordered_twice",
+    "MaisO51.normalized_formula",
+    "MaisO51.normalized_domain",
+    "MaisO51.loss_normalized",
+    "MaisO51.axisValue_normalized",
+    "MaisO51.winner_normalized",
+    "MaisO51.minimum_normalized",
+    "MaisO51.chart_valid_iff",
+    "MaisO51.chart_cross",
+    "MaisO51.chart_signals",
+    "MaisO51.coords_after_map",
+    "MaisO51.chart_range",
+    "MaisO51.coords_flip",
+    "MaisO51.map_after_coords",
+    "MaisO51.chart_orbit",
+    "MaisO51.chart_unique",
+    "MaisO51.chart_loss",
+    "MaisO51.penalty_normalized",
+    "MaisO51.ordered_axis",
+    "MaisO51.sheetInverse_chart",
+    "MaisO51.sheetInverse_smooth",
+    "MaisO51.chart_smooth"
+  ],
+  "negative_controls": 30,
+  "source_sha256": {
+    "certificates/milestone-9-3-probability-v1.json": "f44893a98c9e25116b01299ecdfe99b3deaa17cec627d54454fa53db18709283",
+    "formal/milestone-9-4-reduction.md": "8ecd9e7dc054b30afb2b1173a7fb3948eea3aba24aff05f8853b376035585aea",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "experiments/run_m9_4_lean.py": "81cc17c9a04f45ac975c5a8fb15e3661a01a28d68b2cdc9596c8794f9d6f3982",
+    "experiments/check_m9_4_reduction.py": "7010aa9c293664d797e2865516d3c9868bcaaeb737cf1b1d9bb9145f2c7bcfe0"
+  }
+}

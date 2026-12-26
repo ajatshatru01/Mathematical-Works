@@ -1,0 +1,137 @@
+{
+  "scope": "Root identity and multiplicities. Global exclusions inherited.",
+  "cases": [
+    {
+      "case": "asymmetric-fifth",
+      "parameters": [
+        "1/5",
+        "1",
+        "1/200"
+      ],
+      "nonaxis_orbits": 2,
+      "axis_orbits": 0,
+      "configurations": 4,
+      "strong_feature": 1,
+      "physical_chambers": [
+        "++-+",
+        "++++"
+      ]
+    },
+    {
+      "case": "third-3987",
+      "parameters": [
+        "1/3",
+        "1",
+        "3987/1000000"
+      ],
+      "nonaxis_orbits": 2,
+      "axis_orbits": 0,
+      "configurations": 4,
+      "strong_feature": 1,
+      "physical_chambers": [
+        "++-+",
+        "++-+"
+      ]
+    },
+    {
+      "case": "unequal-four-fifths",
+      "parameters": [
+        "4/5",
+        "5",
+        "1/100"
+      ],
+      "nonaxis_orbits": 1,
+      "axis_orbits": 0,
+      "configurations": 2,
+      "strong_feature": 2,
+      "physical_chambers": [
+        "++--",
+        "++-+"
+      ]
+    },
+    {
+      "case": "symmetric-half",
+      "parameters": [
+        "1/2",
+        "1",
+        "1/100"
+      ],
+      "nonaxis_orbits": 1,
+      "axis_orbits": 0,
+      "configurations": 2,
+      "physical_chambers": [
+        "++-+",
+        "++-+"
+      ]
+    },
+    {
+      "case": "three-fifths-coexistence",
+      "parameters": [
+        "3/5",
+        "1",
+        "exact-tie-three-fifths"
+      ],
+      "nonaxis_orbits": 1,
+      "axis_orbits": 2,
+      "configurations": 6,
+      "physical_chambers": [
+        "++-+",
+        "++-+"
+      ]
+    }
+  ],
+  "family_patterns": [
+    [
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      4
+    ],
+    [
+      1,
+      1,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      1,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      6
+    ],
+    [
+      0,
+      1,
+      1,
+      8
+    ],
+    [
+      1,
+      1,
+      1,
+      10
+    ]
+  ],
+  "negative_controls": 8,
+  "historical_evidence_files": 157,
+  "source_sha256": {
+    "certificates/established-case-reconciliation-v1.json": "cb077d73271c34102b584434b0bfe161b88872a5d397baa2a96e0b2db2a66352",
+    "certificates/global-suite-replay.json": "6ac544014f8131f38e17d9dd7caf16a1661a13c0b8c4e7aadfa45ce85165deab",
+    "certificates/independent-fixed-root-reconciliation-v1.json": "66f1a722a7c1fc6a6677a289e4eb7e6d1b21a09345f6b0cd5834fdbe7a1bd779",
+    "certificates/milestone-8-3-assembly-v1.json": "eaa10e8a38d68f016dfe90d65e7620e4a951e64bf1c33df7a2fc2a2a2c2b4882",
+    "certificates/symmetric-case-reconciliation-v1.json": "0d60c6290818ea2ec3640cc962d7815506fe39f9e82f0ecb9301f2fa49301d88",
+    "experiments/check_m8_9_fixed.py": "f8252cb94e87aee8078320fa2677ef883a87a02448592b5aad1663f6c48ce56e"
+  }
+}

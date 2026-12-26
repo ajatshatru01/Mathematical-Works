@@ -1,0 +1,37 @@
+{
+  "scope": "Synthetic relations and recovery fixtures, six actual axis inputs, M1 root transport only",
+  "predicate_fixtures": 18,
+  "axis_inputs": 6,
+  "synthetic_selections": 3,
+  "negative_controls": 5,
+  "nine_root_methods": [
+    "exact CAD",
+    "exact CAD",
+    "exact enumeration and unsatisfiability"
+  ],
+  "certified_point_chart_indices": [
+    1
+  ],
+  "source_sha256": {
+    "solver/inverse_critical_selector_v2.py": "29ac5667038b32070f19b4174e23c8b9e17b32019b92cf1d2822073787e8b106",
+    "solver/algebraic_fiber_v2.py": "a01d66e3e12051dd74659f0754350d3ed9e2bc2f04903cbf1cbd1acd121ceb73",
+    "solver/critical_value_selector.py": "23e78570079594a4c3254652bf60c18aeba6d21dd284cfb5259bdf5af10ceabb",
+    "solver/critical_minimizer_graph.py": "abec0f18aae4512e7278f4bf414dff85e99d48d271e015da943cebfd92150af2",
+    "solver/critical_graph_ray.py": "70c0661a70f6b673d858c2676cf4bbbe68ad31860fbd0cd5397b575004107e07",
+    "solver/exact_real_decision.py": "e125287a95cac7528766d5aa33d0a239db39b4d66c8cad3abdda41b74b567a00",
+    "solver/exact_event_cells.py": "e2863162d540fb0e4f2e8c6dfc09cdca14dc5399c43f45331ec6fa35805ca829",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea",
+    "solver/mais_classify.py": "15ac028a87c04478b9d567bb40da65994bb3bd68b1b870a126d90aa6d694199c",
+    "solver/mais_exact_v3.py": "23fef81ccb8b5c013ae59e5da940f11fd17825287a7ff156b9b82bf3c108dd75",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9",
+    "experiments/check_m8_5_selection.py": "a480d263be31e2f7cbaac30a291d94f9939ac20847095fcb9d7e22e07eb83897",
+    "experiments/check_m8_3_master.py": "ad3a6867f45c2e6e8244f801c4a37a0f7fe9e7bce50093b3dacb757f8fc00668",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/milestone-8-4-coverage-audit.md": "89152454701a95beed34e5ab6d0783cfa11ba4dbd65e7a88cf9e3e2cfff256de",
+    "certificates/milestone-8-3-assembly-v1.json": "eaa10e8a38d68f016dfe90d65e7620e4a951e64bf1c33df7a2fc2a2a2c2b4882",
+    "certificates/milestone-8-4-coverage-v1.json": "b57e88f78d7adb59984fd19c60507db5c127f2a84862027e1dcc2a4fc38b4c3e",
+    "certificates/milestone-8-5-inverse-v1.json": "52ccd27abe0daf98c7a0de05e1f64498f2c1b2a262680662de2d464f8f5e2ac1",
+    "certificates/milestone-8-5-reductions-v1.json": "a2cc629741063038bdff24aacec0237564d420e11e22fbfde755b82f9129c05e"
+  }
+}

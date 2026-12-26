@@ -1,0 +1,83 @@
+{
+  "scope": "Partial 9.13. No global finiteness claim.",
+  "axioms": {
+    "MaisO51.small_signal_common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_signal_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bounded_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bounded_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bounded_div_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bound_small_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pole_linear_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_scale_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_elimination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_pole_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "small_signal_common",
+    "small_signal_mixed",
+    "bounded_sub",
+    "bounded_add",
+    "bounded_div_const",
+    "bound_small_moments",
+    "pole_linear_contradiction",
+    "small_scale_affine",
+    "affine_elimination",
+    "affine_pole_excluded",
+    "finite_affine"
+  ],
+  "negative_controls": 10,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-13-fixed-v1.json": "816696adb09ff9ea080ba3fadfe29b3d37053f6e0a7781338282d3b77f586c3c",
+    "formal/milestone-9-13-affine.md": "0e4fa1bd36d71e7d3e94e45c3daeb729579bb7a17d1845ad39b8c8309611196f",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "experiments/run_m9_13_charts.py": "fcba374be47ff45657a17fd0aef36396c5604cb9b4b1265c79fb2de40f7f51dd",
+    "experiments/check_m9_13_ratio.py": "7e4e9d436bebe06a9a99303adb919463bb09eaa1a0f9abb874dc76de3b6b3f2b",
+    "formal/MaisO51/RatioBounds.lean": "a280cf76e6d88f578e88c33dd46dbb48a060d5f359a14b59268a93edbe9818cc"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parameters": [
+    "2/5",
+    "7/4",
+    "1/73"
+  ],
+  "guards": [
+    17,
+    17,
+    15,
+    17,
+    17,
+    15
+  ],
+  "scope": "Fixed parameters, polynomial comparisons in all shape variables",
+  "negative_controls": 3,
+  "source_sha256": {
+    "experiments/check_m8_5_filters.py": "833ec165f9e2ac3317c89cf80e8cb9537540c221f0b82dbfa77b546fef74763c",
+    "certificates/milestone-8-5-inverse-v1.json": "52ccd27abe0daf98c7a0de05e1f64498f2c1b2a262680662de2d464f8f5e2ac1",
+    "certificates/milestone-8-5-selection-v1.json": "ebf078553df4da79cd402508727153f43bd3ac2784cf498ecb118cb7b7e13107"
+  }
+}

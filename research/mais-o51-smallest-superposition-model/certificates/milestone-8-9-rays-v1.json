@@ -1,0 +1,96 @@
+{
+  "scope": "Boundary, dual and trial comparisons with inherited global covers",
+  "negative_controls": 4,
+  "source_sha256": {
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/certified-low-ray-output-check-v1.json": "3f1158e29dadc83369a3dad5ba6ff4f323216cdaee9f0e324f5e95a5ee1d665f",
+    "certificates/certified-low-ray-output-v2.json": "3c282040668816752329e86d1982ffb8143a143a5f1f01a77ad2c6fcaccb75d3",
+    "certificates/completeness-assembled-ray-v1.json": "02257d3caf3c24a6b3f27140ad05ad4a8a5e69b1add84d2783b744780dc93dce",
+    "certificates/milestone-8-6-boundary-v1.json": "8e6dd7abcaf6f0eb3effb20c64bd3bc94ca22fd6df48072db7f9bddecd81fdba",
+    "certificates/milestone-8-6-threshold-v1.json": "3a7356c1dc7f880c70e6391a5f80bc2c033d0aea4312dd4e963a20268c7ee4d1",
+    "certificates/milestone-8-7-seam-v1.json": "e3d1aa40d359f0cb4881851d4ed154bd4f99f80dd8535b29c0b021e291edc392",
+    "certificates/milestone-8-8-rays-v1.json": "9850b37b7ed5921e8f923188a64f24547305ebbd2be9174277ee1bac0e2fb9e5",
+    "certificates/milestone-8-9-fixed-v1.json": "494c06cda35705e7162c356c819e218fa6e1c978c8e675859519bb9927acc855",
+    "certificates/participating-sparse-output-v1.json": "8b938a719fd1ac95d44c8d873fd623f69adf9b41f00d6679017f38dc693464a1",
+    "certificates/unequal-sparse-all-rays-v1.json": "323e0025aca54f2c74ed6862d637fa83e6b3d774ffb082c390d5cb7b3de4cafd",
+    "certificates/unequal-three-fifths-ray-replay.json": "854fa4a4c844323acd3255797fc0e758c76f25cf8d4aee3cb006b0ad41a7f6ca",
+    "certificates/unequal-three-fifths-threshold.json": "78aa27a35fd9b15bceb336474de81307440e2126e5d2d0420ce6e0ed72e1b55a",
+    "experiments/check_certified_low_ray_output.py": "421afa8cb49b43ab3c4c96592a556a85bd1dc9689d806bae3221c76d6cc5bf32",
+    "experiments/check_m8_9_fixed.py": "f8252cb94e87aee8078320fa2677ef883a87a02448592b5aad1663f6c48ce56e",
+    "experiments/check_m8_9_rays.py": "d3258f47ddf7312f1d9a8928117fc1e3d739f78c4ecc89767c920d7c28ae92a1",
+    "solver/certified_low_ray_v2.py": "fb32ea04a5ff6c26e10050b1cd2cdb5e1d47d5d43a557458bd984d71d354cc58"
+  },
+  "trials": {
+    "F": "-h**4/64 + h**3/12 + 3*h**2/32 - h/8 + 5/64",
+    "loss": "601309/12582912",
+    "derivative": "-23/65536",
+    "unit_lower": "18017/1048576",
+    "strict_separations": [
+      "9/10",
+      "10/9",
+      "1",
+      "[[10,0,-9],2]",
+      "[[9,0,-10],2]"
+    ],
+    "inconclusive": "1/2"
+  },
+  "anchor": {
+    "panels": 27,
+    "leaves": 2065,
+    "axis_limit": "7/300",
+    "penalty": "1/40",
+    "cuts": {
+      "9/10": [
+        "6727982210321081524837/250000000000000000000000",
+        "26911928841284326099349/1000000000000000000000000"
+      ],
+      "10/9": [
+        "6727982210321081524837/225000000000000000000000",
+        "26911928841284326099349/900000000000000000000000"
+      ]
+    },
+    "counts": [
+      2,
+      4,
+      2
+    ]
+  },
+  "low_ray": {
+    "counts": [
+      2,
+      4,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "axis_limit": "3989867/240000000",
+    "dual_multiplier": "100000/99999",
+    "order": [
+      "exchange",
+      "activation",
+      "continuous disappearance"
+    ]
+  },
+  "sparse": {
+    "parameters": [
+      [
+        "1152921504606846975/1152921504606846976",
+        "1/1152921504606846976",
+        "1/13292279957849158729038070602803445760"
+      ],
+      [
+        "1152921504606846975/1152921504606846976",
+        "1152921504606846976",
+        "1/11529215046068469760"
+      ]
+    ],
+    "multiplier": "1152921504606846976"
+  },
+  "edge_cases": {
+    "axis_events": 0,
+    "singular_nullity": 1,
+    "singular_configurations": 2
+  }
+}

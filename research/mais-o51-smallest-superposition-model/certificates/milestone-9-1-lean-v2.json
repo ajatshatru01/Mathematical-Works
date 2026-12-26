@@ -1,0 +1,891 @@
+{
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "source_sha256": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a"
+  },
+  "baseline": [
+    "MaisO51.vVal_bounds",
+    "MaisO51.coercivity_edge_bound",
+    "MaisO51.quad_linear_lower_bound",
+    "MaisO51.bias_pos_deriv_ppmm",
+    "MaisO51.bias_pos_deriv_ppmp",
+    "MaisO51.stop_loss_core",
+    "MaisO51.exact_witness_half",
+    "MaisO51.mpmm_stationarity_window",
+    "MaisO51.mpmm_alpha_gt_one",
+    "MaisO51.mpmm_deriv_signs",
+    "MaisO51.mpmp_den_gt_two_f1",
+    "MaisO51.mpmp_f1_le_zero_numS_neg",
+    "MaisO51.mpmp_signs_pos",
+    "MaisO51.ppmm_q_le_zero_s_le_smax",
+    "MaisO51.ppmm_neg_P0_pos",
+    "MaisO51.ppmm_bernstein_quad_pos",
+    "MaisO51.ppmm_bm_limit_pos",
+    "MaisO51.ppmm_df_dbp_pos_on_dF_dbm_le_zero",
+    "MaisO51.ppmp_ap_ge1_offshell",
+    "MaisO51.ppmm_gap_lower_bound",
+    "MaisO51.l5c_mpmp_ap_le1_mono"
+  ],
+  "additional": [
+    "MaisO51.qVal",
+    "MaisO51.muVal",
+    "MaisO51.vVal",
+    "MaisO51.vVal_identities",
+    "MaisO51.ppmm_negP0_sub_4bp3_pos",
+    "_private.MaisO51.0.MaisO51.ppmm_hid_ab",
+    "_private.MaisO51.0.MaisO51.ppmm_hid_xs"
+  ],
+  "axiom_output": {
+    "MaisO51.vVal_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coercivity_edge_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.quad_linear_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bias_pos_deriv_ppmm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bias_pos_deriv_ppmp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.stop_loss_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exact_witness_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmm_stationarity_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmm_alpha_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmm_deriv_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmp_den_gt_two_f1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmp_f1_le_zero_numS_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mpmp_signs_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_q_le_zero_s_le_smax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_neg_P0_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_bernstein_quad_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_bm_limit_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_df_dbp_pos_on_dF_dbm_le_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmp_ap_ge1_offshell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_gap_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.l5c_mpmp_ap_le1_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.qVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.muVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.vVal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.vVal_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ppmm_negP0_sub_4bp3_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.MaisO51.0.MaisO51.ppmm_hid_ab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "_private.MaisO51.0.MaisO51.ppmm_hid_xs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "declarations": {
+    "MaisO51.qVal": {
+      "kind": "noncomputable def",
+      "line": 18,
+      "statement": "noncomputable def qVal (S : ℝ) : ℝ := 1 - S",
+      "proposed_reuse": "9.2",
+      "correspondence": "Defines $1-S$ on all reals. Show it is the continuous mass.",
+      "uses": []
+    },
+    "MaisO51.muVal": {
+      "kind": "noncomputable def",
+      "line": 19,
+      "statement": "noncomputable def muVal (S : ℝ) : ℝ := qVal S / 2",
+      "proposed_reuse": "9.3",
+      "correspondence": "Defines $q/2$. Prove expectation against the mixed law.",
+      "uses": [
+        "MaisO51.qVal"
+      ]
+    },
+    "MaisO51.vVal": {
+      "kind": "noncomputable def",
+      "line": 20,
+      "statement": "noncomputable def vVal (S : ℝ) : ℝ := qVal S / 3 - (muVal S) ^ 2",
+      "proposed_reuse": "9.3",
+      "correspondence": "Defines $q/3-\\mu^2$. Prove the second moment and variance.",
+      "uses": [
+        "MaisO51.qVal",
+        "MaisO51.muVal"
+      ]
+    },
+    "MaisO51.vVal_identities": {
+      "kind": "theorem",
+      "line": 22,
+      "statement": "theorem vVal_identities (S : ℝ) : vVal S = qVal S * S / 3 + (qVal S) ^ 2 / 12 ∧ vVal S = qVal S * (4 - 3 * qVal S) / 12",
+      "proposed_reuse": "9.3",
+      "correspondence": "Two algebraic factorizations of $v$ for arbitrary real $S$.",
+      "uses": [
+        "MaisO51.qVal",
+        "MaisO51.muVal",
+        "MaisO51.vVal"
+      ]
+    },
+    "MaisO51.vVal_bounds": {
+      "kind": "theorem",
+      "line": 28,
+      "statement": "theorem vVal_bounds {S : ℝ} (hS0 : 0 < S) (hS1 : S < 1) : 0 < vVal S ∧ vVal S < qVal S / 3",
+      "proposed_reuse": "9.6",
+      "correspondence": "Proves $0<v<q/3$ on the open domain. Apply after deriving the integrated error.",
+      "uses": [
+        "MaisO51.qVal",
+        "MaisO51.vVal",
+        "MaisO51.vVal_identities"
+      ]
+    },
+    "MaisO51.coercivity_edge_bound": {
+      "kind": "theorem",
+      "line": 42,
+      "statement": "theorem coercivity_edge_bound {a x0 : ℝ} (ha : 1 < a) (hx0 : 0 ≤ x0) (hx1 : x0 ≤ 1) : (a - 1) ^ 2 / (3 * (a + 1) ^ 2) ≤ x0 ^ 3 / 3 + (a - 1) ^ 2 * (1 - x0) ^ 3 / 12",
+      "proposed_reuse": "9.5",
+      "correspondence": "For $a>1$, $0\\le x_0\\le1$, bounds the sum of two cubics below by $(a-1)^2/[3(a+1)^2]$. Recover the lost factor $q$ when integrating. Global coercivity is false.",
+      "uses": []
+    },
+    "MaisO51.quad_linear_lower_bound": {
+      "kind": "theorem",
+      "line": 102,
+      "statement": "theorem quad_linear_lower_bound {I a c : ℝ} (hI0 : 0 < I) (hI1 : I ≤ 1) (ha : 0 ≤ a) (hc : 0 ≤ c) : I ≤ (1 - a) ^ 2 + I * (1 - c) ^ 2 + (1 + I) * a * c",
+      "proposed_reuse": "9.10",
+      "correspondence": "For $0<I\\le1$ and $a,c\\ge0$, the affine quadratic with cross coefficient $1+I$ is at least $I$. Center the biases first. The tail argument with coefficient $2I$ requires its own inequality.",
+      "uses": []
+    },
+    "MaisO51.bias_pos_deriv_ppmm": {
+      "kind": "theorem",
+      "line": 129,
+      "statement": "theorem bias_pos_deriv_ppmm {S α β : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hα0 : 0 < α) (hα1 : α ≤ 1) (hβ : 0 < β) : 0 < 3 * S * (1 - S) * (1 - α) * β + (1 - S) ^ 2 * α * (2 - α)",
+      "proposed_reuse": "9.11",
+      "correspondence": "At $0<a\\le1,t>0$ a polynomial is positive. In mixed it equals $-3tF_b(0)$. Check $t\\ge a$ for that chart.",
+      "uses": []
+    },
+    "MaisO51.bias_pos_deriv_ppmp": {
+      "kind": "theorem",
+      "line": 143,
+      "statement": "theorem bias_pos_deriv_ppmp {S α β : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hβ0 : 0 < β) (hβα : β ≤ α) (hα1 : α ≤ 1) : α - 1 - (1 - S) * β + (1 - S) * (α + 1) * β ^ 2 / (3 * α ^ 2) < 0",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $0<t\\le a\\le1$, the expression $F_b(0)/q$ in common is negative. Zero-bias tests alone cannot exclude all negative biases.",
+      "uses": []
+    },
+    "MaisO51.stop_loss_core": {
+      "kind": "theorem",
+      "line": 205,
+      "statement": "theorem stop_loss_core {S w : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hw0 : 0 ≤ w) (hwq : w ≤ 1 - S) : S * w ^ 2 + (1 - S) * w ^ 3 / 3 < (1 - S) * (S + w) ^ 3 / 3",
+      "proposed_reuse": "9.10",
+      "correspondence": "For $0\\le w\\le q$ compares two cubic expressions strictly. Derive the expectation comparison and the remaining Peano terms separately.",
+      "uses": []
+    },
+    "MaisO51.exact_witness_half": {
+      "kind": "theorem",
+      "line": 221,
+      "statement": "theorem exact_witness_half : ((1 / 10 : ℝ) ^ 2 * (((1 / 2 : ℝ) * (1 / 6 - (1 / 4 : ℝ) ^ 2) + (1 / 2 : ℝ) * ((1 / 2 : ℝ) * (1 / 4 : ℝ) ^ 2 + (1 / 2 : ℝ) * (1 / 4 : ℝ) ^ 3 / 3)) - 1 * (5 / 48 : ℝ) + 2 * (1 / 100 : ℝ)) - (2 / 3 : ℝ) * (1 / 2 : ℝ) * (1 / 10 : ℝ) ^ 3 * ((1 / 2 : ℝ) * (3 / 4 : ℝ) ^ 4 / 4) + 1 * (5 / 48 : ℝ) * (1 / 10 : ℝ) ^ 4) = (-4741 / 30720000 : ℝ) ∧ ((1 / 10 : ℝ) ^ 2 * (((1 / 2 : ℝ) * (1 / 6 - (1 / 4 : ℝ) ^ 2) + (1 / 2 : ℝ) * ((1 / 2 : ℝ) * (1 / 4 : ℝ) ^ 2 + (1 / 2 : ℝ) * (1 / 4 : ℝ) ^ 3 / 3)) - 1 * (5 / 48 : ℝ) + 2 * (1 / 100 : ℝ)) - (2 / 3 : ℝ) * (1 / 2 : ℝ) * (1 / 10 : ℝ) ^ 3 * ((1 / 2 : ℝ) * (3 / 4 : ℝ) ^ 4 / 4) + 1 * (5 / 48 : ℝ) * (1 / 10 : ℝ) ^ 4) < 0",
+      "proposed_reuse": "9.18",
+      "correspondence": "A fixed rational expression equals $-4741/30720000<0$. Prove the loss identity at the physical trial and distinguish this from optimality.",
+      "uses": []
+    },
+    "MaisO51.mpmm_stationarity_window": {
+      "kind": "theorem",
+      "line": 235,
+      "statement": "theorem mpmm_stationarity_window {S ap bm w : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hap : 0 < ap) (hbm : 0 < bm) (hw : 0 < w) (hstat : 3 * S * bm * (2 * ap - (ap + 1) * w) + (1 - S) * w * (3 * ap - (ap + 1) * w) = 0) : 2 * ap < (ap + 1) * w ∧ (ap + 1) * w < 3 * ap",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $a,t,w>0$ the polynomial stationarity hypothesis gives $2a<(a+1)w<3a$. Derive it for $w=a-n$.",
+      "uses": []
+    },
+    "MaisO51.mpmm_alpha_gt_one": {
+      "kind": "theorem",
+      "line": 254,
+      "statement": "theorem mpmm_alpha_gt_one {ap w : ℝ} (hap : 0 < ap) (hw_lt : w < ap) (hwin : 2 * ap < (ap + 1) * w) : 1 < ap",
+      "proposed_reuse": "9.11",
+      "correspondence": "$a>0$, $w<a$ and the strict lower window imply $a>1$. The seam $w=a$ needs separate treatment.",
+      "uses": []
+    },
+    "MaisO51.mpmm_deriv_signs": {
+      "kind": "theorem",
+      "line": 260,
+      "statement": "theorem mpmm_deriv_signs {S ap w : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hap1 : 1 < ap) (hw : 0 < w) (hhigh : (ap + 1) * w < 3 * ap) : 0 < w ^ 3 * (1 - S) ^ 2 * (4 * ap - (ap + 1) * w) ∧ 0 < S * w ^ 3 * (1 - S) * (ap - 1) * ((ap + 1) * w - 6 * ap) / ((ap + 1) * w - 3 * ap)",
+      "proposed_reuse": "9.11",
+      "correspondence": "Given $a>1$, $w>0$ and the strict upper window, proves two positive expressions. Identify them with scaled derivatives after stationary substitution.",
+      "uses": []
+    },
+    "MaisO51.mpmp_den_gt_two_f1": {
+      "kind": "theorem",
+      "line": 277,
+      "statement": "theorem mpmp_den_gt_two_f1 {bm bn k : ℝ} (hbm : 0 < bm) (hbn : 0 ≤ bn) (hk : 0 ≤ k) : 2 * ((bm + bn + k + 1) * (bm + k) - 2 * (bm + bn + k)) < (2 * bm ^ 2 + 2 * bm * bn + 5 * bm * k - bm + 3 * bn * k - 3 * bn + 3 * k ^ 2)",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $t>0,n,k\\ge0$ proves the denominator polynomial exceeds $2f_1$. Positivity still needs $f_1>0$.",
+      "uses": []
+    },
+    "MaisO51.mpmp_f1_le_zero_numS_neg": {
+      "kind": "theorem",
+      "line": 290,
+      "statement": "theorem mpmp_f1_le_zero_numS_neg {bm bn k : ℝ} (hbm : 0 < bm) (hk : 0 ≤ k) (hm2 : bm + k < 2) (hf1 : (bm + bn + k + 1) * (bm + k) - 2 * (bm + bn + k) ≤ 0) : bm ^ 3 + bm ^ 2 * bn - 2 * bm ^ 2 - 3 * bm * bn + 3 * k ^ 3 + k ^ 2 * (6 * bm + 3 * bn - 3) + k * (4 * bm ^ 2 + 3 * bm * bn - 6 * bm - 6 * bn) < 0",
+      "proposed_reuse": "9.11",
+      "correspondence": "If $t>0,k\\ge0,t+k<2,f_1\\le0$, the numerator is negative. No hypothesis $n\\ge0$ is needed here.",
+      "uses": []
+    },
+    "MaisO51.mpmp_signs_pos": {
+      "kind": "theorem",
+      "line": 317,
+      "statement": "theorem mpmp_signs_pos {S bm bn k : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hbm : 0 < bm) (hbn : 0 ≤ bn) (hk : 0 ≤ k) (hstat : S * bm * (2 * bm ^ 2 + 2 * bm * bn + 5 * bm * k - bm + 3 * bn * k - 3 * bn + 3 * k ^ 2) + (bm ^ 3 + bm ^ 2 * bn - 2 * bm ^ 2 - 3 * bm * bn + 3 * k ^ 3 + k ^ 2 * (6 * bm + 3 * bn - 3) + k * (4 * bm ^ 2 + 3 * bm * bn - 6 * bm - 6 * bn)) = 0) : 0 < (bm + bn + k + 1) * (bm + k) - 2 * (bm + bn + k) ∧ 0 < 2 * bm ^ 2 + 2 * bm * bn + 5 * bm * k - bm + 3 * bn * k - 3 * bn + 3 * k ^ 2 ∧ bm ^ 3 + bm ^ 2 * bn - 2 * bm ^ 2 - 3 * bm * bn + 3 * k ^ 3 + k ^ 2 * (6 * bm + 3 * bn - 3) + k * (4 * bm ^ 2 + 3 * bm * bn - 6 * bm - 6 * bn) < 0 ∧ bm ^ 3 + bm ^ 2 * bn + 5 * bm ^ 2 * k - 3 * bm ^ 2 + 4 * bm * bn * k - 4 * bm * bn + 10 * bm * k ^ 2 - 12 * bm * k + 6 * bn * k ^ 2 - 12 * bn * k + 6 * k ^ 3 - 6 * k ^ 2 < 0 ∧ bm ^ 4 + bm ^ 3 * bn + 6 * bm ^ 3 * k - 5 * bm ^ 3 + 5 * bm ^ 2 * bn * k - 6 * bm ^ 2 * bn + 15 * bm ^ 2 * k ^ 2 - 25 * bm ^ 2 * k + 10 * bm * bn * k ^ 2 - 24 * bm * bn * k + 16 * bm * k ^ 3 - 38 * bm * k ^ 2 + 6 * bn * k ^ 3 - 24 * bn * k ^ 2 + 6 * k ^ 4 - 18 * k ^ 3 < 0",
+      "proposed_reuse": "9.11",
+      "correspondence": "With $t>0,n,k\\ge0$ and the stationary polynomial equation, proves two positive and three negative factors. Use $a=t+n+k$ and recover the derivative multipliers.",
+      "uses": [
+        "MaisO51.mpmp_den_gt_two_f1",
+        "MaisO51.mpmp_f1_le_zero_numS_neg"
+      ]
+    },
+    "MaisO51.ppmm_q_le_zero_s_le_smax": {
+      "kind": "theorem",
+      "line": 395,
+      "statement": "theorem ppmm_q_le_zero_s_le_smax {x s : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) (hs : 0 < s) (hQ : ((1 - x) * s) ^ 2 + (x * s - 1) * ((1 - x) * s) + x * s * (x * s - 2) / 3 ≤ 0) : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x ∧ 1 ≤ x ^ 2 - 3 * x + 3 ∧ (x ^ 2 - 3 * x + 3) ≤ (3 - x) ∧ (3 - x) ≤ 2 * (x ^ 2 - 3 * x + 3) ∧ x * (3 - x) ≤ 2 * (x ^ 2 - 3 * x + 3) ∧ (1 - x) * (3 - x) ≤ x ^ 2 - 3 * x + 3",
+      "proposed_reuse": "9.11",
+      "correspondence": "$0\\le x\\le1,s>0,Q_{\\rm mm}\\le0$ gives $Ds\\le3-x$ and five auxiliary bounds. Show the chart satisfies the premise.",
+      "uses": []
+    },
+    "MaisO51.ppmm_neg_P0_pos": {
+      "kind": "theorem",
+      "line": 433,
+      "statement": "theorem ppmm_neg_P0_pos {x s : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) (hs : 0 < s) (hsm : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x) : 0 < -((x * s) ^ 3 + 4 * (x * s) ^ 2 * ((1 - x) * s) + 6 * (x * s) * ((1 - x) * s) ^ 2 - 3 * (x * s) ^ 2 - 8 * (x * s) * ((1 - x) * s) - 6 * ((1 - x) * s) ^ 2)",
+      "proposed_reuse": "9.11",
+      "correspondence": "$0\\le x\\le1,s>0,Ds\\le3-x$ implies $-P_0>0$. Needed for division.",
+      "uses": []
+    },
+    "MaisO51.ppmm_bernstein_quad_pos": {
+      "kind": "theorem",
+      "line": 476,
+      "statement": "theorem ppmm_bernstein_quad_pos {x s : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) (hsm : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x) : 0 < (-3 * (x - 2) * (x + 2) * (x ^ 2 - 4 * x + 6)) + (-2 * (x ^ 6 - 5 * x ^ 5 - 2 * x ^ 4 + 38 * x ^ 3 - 61 * x ^ 2 + 20 * x + 18)) * s + (-x * (2 * x ^ 6 - 13 * x ^ 5 + 32 * x ^ 4 - 26 * x ^ 3 - 26 * x ^ 2 + 64 * x - 36)) * s ^ 2",
+      "proposed_reuse": "9.11",
+      "correspondence": "A particular quadratic in $s$ is positive for $0\\le x\\le1,Ds\\le3-x$, even without a positive lower bound on $s$. This is a fixed polynomial proof.",
+      "uses": []
+    },
+    "MaisO51.ppmm_negP0_sub_4bp3_pos": {
+      "kind": "theorem",
+      "line": 539,
+      "statement": "theorem ppmm_negP0_sub_4bp3_pos {x s : ℝ} (hx1 : x ≤ 1) (hs : 0 < s) (hsm : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x) : 0 < -((x * s) ^ 3 + 4 * (x * s) ^ 2 * ((1 - x) * s) + 6 * (x * s) * ((1 - x) * s) ^ 2 - 3 * (x * s) ^ 2 - 8 * (x * s) * ((1 - x) * s) - 6 * ((1 - x) * s) ^ 2) - 4 * ((1 - x) * s) ^ 3",
+      "proposed_reuse": "9.11",
+      "correspondence": "Under $x\\le1,s>0,Ds\\le3-x$, proves $-P_0-4b^3>0$. No lower bound on $x$ is assumed.",
+      "uses": []
+    },
+    "_private.MaisO51.0.MaisO51.ppmm_hid_ab": {
+      "kind": "private theorem",
+      "line": 581,
+      "statement": "private theorem ppmm_hid_ab (ap bp bm P0 : ℝ) (hP0 : P0 = ap ^ 3 + 4 * ap ^ 2 * bp + 6 * ap * bp ^ 2 - 3 * ap ^ 2 - 8 * ap * bp - 6 * bp ^ 2) : (3 * (bm - bp) * (1 - ap) + ap * (ap - 2)) * (4 * bp ^ 3) ^ 2 + 3 * (bm * (ap - 1 - 2 * bp) + bp ^ 2) * (4 * bp ^ 3) * (-P0) + 3 * (2 * bm * bp) * P0 ^ 2 = 2 * bp * (3 * ap ^ 7 + 27 * ap ^ 6 * bp - 18 * ap ^ 6 + 102 * ap ^ 5 * bp ^ 2 - 138 * ap ^ 5 * bp + 27 * ap ^ 5 + 210 * ap ^ 4 * bp ^ 3 - 432 * ap ^ 4 * bp ^ 2 + 171 * ap ^ 4 * bp + 246 * ap ^ 3 * bp ^ 4 - 708 * ap ^ 3 * bp ^ 3 + 426 * ap ^ 3 * bp ^ 2 + 152 * ap ^ 2 * bp ^ 5 - 618 * ap ^ 2 * bp ^ 4 + 522 * ap ^ 2 * bp ^ 3 + 36 * ap * bp ^ 6 - 256 * ap * bp ^ 5 + 312 * ap * bp ^ 4 - 36 * bp ^ 6 + 72 * bp ^ 5) + 6 * bp * (bm - (ap + bp)) * (-P0 - 4 * bp ^ 3) * (-P0 + 2 * (ap - 1) * bp ^ 2)",
+      "proposed_reuse": "9.11",
+      "correspondence": "Private polynomial identity in $a,b,t,P_0$ under the defining equation for $P_0$. Used internally.",
+      "uses": []
+    },
+    "_private.MaisO51.0.MaisO51.ppmm_hid_xs": {
+      "kind": "private theorem",
+      "line": 594,
+      "statement": "private theorem ppmm_hid_xs (x s : ℝ) : 2 * ((1 - x) * s) * (3 * (x * s) ^ 7 + 27 * (x * s) ^ 6 * ((1 - x) * s) - 18 * (x * s) ^ 6 + 102 * (x * s) ^ 5 * ((1 - x) * s) ^ 2 - 138 * (x * s) ^ 5 * ((1 - x) * s) + 27 * (x * s) ^ 5 + 210 * (x * s) ^ 4 * ((1 - x) * s) ^ 3 - 432 * (x * s) ^ 4 * ((1 - x) * s) ^ 2 + 171 * (x * s) ^ 4 * ((1 - x) * s) + 246 * (x * s) ^ 3 * ((1 - x) * s) ^ 4 - 708 * (x * s) ^ 3 * ((1 - x) * s) ^ 3 + 426 * (x * s) ^ 3 * ((1 - x) * s) ^ 2 + 152 * (x * s) ^ 2 * ((1 - x) * s) ^ 5 - 618 * (x * s) ^ 2 * ((1 - x) * s) ^ 4 + 522 * (x * s) ^ 2 * ((1 - x) * s) ^ 3 + 36 * (x * s) * ((1 - x) * s) ^ 6 - 256 * (x * s) * ((1 - x) * s) ^ 5 + 312 * (x * s) * ((1 - x) * s) ^ 4 - 36 * ((1 - x) * s) ^ 6 + 72 * ((1 - x) * s) ^ 5) = 2 * s ^ 6 * (1 - x) * ((-3 * (x - 2) * (x + 2) * (x ^ 2 - 4 * x + 6)) + (-2 * (x ^ 6 - 5 * x ^ 5 - 2 * x ^ 4 + 38 * x ^ 3 - 61 * x ^ 2 + 20 * x + 18)) * s + (-x * (2 * x ^ 6 - 13 * x ^ 5 + 32 * x ^ 4 - 26 * x ^ 3 - 26 * x ^ 2 + 64 * x - 36)) * s ^ 2)",
+      "proposed_reuse": "9.11",
+      "correspondence": "Private identity factoring the substituted degree-eight polynomial as $2s^6(1-x)$ times the displayed quadratic. Used internally.",
+      "uses": []
+    },
+    "MaisO51.ppmm_bm_limit_pos": {
+      "kind": "theorem",
+      "line": 608,
+      "statement": "theorem ppmm_bm_limit_pos {x s : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) (hs : 0 < s) (hsm : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x) : 0 < -((x * s) ^ 3 + 4 * (x * s) ^ 2 * ((1 - x) * s) + 6 * (x * s) * ((1 - x) * s) ^ 2 - 3 * (x * s) ^ 2 - 8 * (x * s) * ((1 - x) * s) - 6 * ((1 - x) * s) ^ 2) + 2 * (x * s - 1) * ((1 - x) * s) ^ 2",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $0\\le x\\le1,s>0,Ds\\le3-x$ proves $-P_0+2(a-1)b^2>0$. No limit theorem is encoded.",
+      "uses": []
+    },
+    "MaisO51.ppmm_df_dbp_pos_on_dF_dbm_le_zero": {
+      "kind": "theorem",
+      "line": 647,
+      "statement": "theorem ppmm_df_dbp_pos_on_dF_dbm_le_zero {x s bm q : ℝ} (hx0 : 0 < x) (hx1 : x < 1) (hs : 0 < s) (hsm : (x ^ 2 - 3 * x + 3) * s ≤ 3 - x) (hbm : s ≤ bm) (hq0 : 0 ≤ q) (hq1 : q ≤ 1) (hdbm : q * (-((x * s) ^ 3 + 4 * (x * s) ^ 2 * ((1 - x) * s) + 6 * (x * s) * ((1 - x) * s) ^ 2 - 3 * (x * s) ^ 2 - 8 * (x * s) * ((1 - x) * s) - 6 * ((1 - x) * s) ^ 2)) ≤ 4 * ((1 - x) * s) ^ 3) : 0 < 2 * bm * ((1 - x) * s) + q * (bm * (x * s - 1 - 2 * ((1 - x) * s)) + ((1 - x) * s) ^ 2) + q ^ 2 * ((bm - (1 - x) * s) * (1 - x * s) + (x * s) * (x * s - 2) / 3)",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $0<x<1$, $0<s\\le t$, $Ds\\le3-x$, $0\\le q\\le1$ and $q(-P_0)\\le4b^3$, proves the polynomial for $tF_b$ positive. Prove the reductions from the derivative hypothesis before using it.",
+      "uses": [
+        "MaisO51.ppmm_neg_P0_pos",
+        "MaisO51.ppmm_bernstein_quad_pos",
+        "MaisO51.ppmm_negP0_sub_4bp3_pos",
+        "_private.MaisO51.0.MaisO51.ppmm_hid_ab",
+        "_private.MaisO51.0.MaisO51.ppmm_hid_xs",
+        "MaisO51.ppmm_bm_limit_pos"
+      ]
+    },
+    "MaisO51.ppmp_ap_ge1_offshell": {
+      "kind": "theorem",
+      "line": 895,
+      "statement": "theorem ppmp_ap_ge1_offshell {S ap bm u : ℝ} (hS0 : 0 ≤ S) (hS1 : S ≤ 1) (hap1 : 1 ≤ ap) (hu0 : 0 < u) (hubm : u < bm) (huap : u < ap) : 0 < (6 * S + 2) * ap ^ 2 * bm ^ 3 - 6 * S * (1 + S) * ap ^ 2 * bm * u ^ 2 + 4 * S * ap ^ 2 * u ^ 3 + (1 - S) * (ap + 1) * u ^ 3 * (u - 2 * (1 + S) * bm)",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $0\\le S\\le1$, $a\\ge1$, $0<u<\\min(t,a)$ proves a numerator positive. The derivative multiplier needs $q>0$. The shift convention below matters.",
+      "uses": []
+    },
+    "MaisO51.ppmm_gap_lower_bound": {
+      "kind": "theorem",
+      "line": 933,
+      "statement": "theorem ppmm_gap_lower_bound {q ap bm u : ℝ} (hq0 : 0 < q) (hq1 : q < 1) (hap0 : 0 < ap) (hau : ap ≤ u) (hubm : u ≤ bm) (hb : bm ≤ (1 - ap + bm) * q / 2) : u ^ 2 / 6 < ((bm - u) - (1 - ap + bm) * q / 2) ^ 2 - q / (12 * bm) * (4 * u ^ 3 + 6 * q * (1 - ap) * u ^ 2 - 4 * q * ap * (2 - ap) * u + q * ap ^ 2 * (3 - ap))",
+      "proposed_reuse": "9.11",
+      "correspondence": "For $0<q<1$, $0<a\\le u\\le t\\le(1-a+t)q/2$, the displayed difference exceeds $u^2/6$. Identify the centered affine comparator.",
+      "uses": []
+    },
+    "MaisO51.l5c_mpmp_ap_le1_mono": {
+      "kind": "theorem",
+      "line": 1005,
+      "statement": "theorem l5c_mpmp_ap_le1_mono {S ap bm m : ℝ} (hS0 : 0 < S) (hS1 : S < 1) (hbm : 0 < bm) (hbmm : bm ≤ m) (hmap : m ≤ ap) (hap1 : ap ≤ 1) : 0 < 3 * S * (ap - m) * (ap * (1 - ap) + m * (1 + ap)) + (1 - S) * ((1 - ap) * (3 * (ap ^ 2 - m ^ 2) + bm * (3 * m - bm)) + ap * (3 * (ap - m) * (2 * m - bm) + bm * (3 * m - 2 * bm)))",
+      "proposed_reuse": "9.10",
+      "correspondence": "For $0<t\\le m\\le a\\le1$ proves the numerator of the positive-interference $m$ derivative positive. Link $b=-m$ and the factor $q/(3a^2)$.",
+      "uses": []
+    }
+  },
+  "direct_edges": 17,
+  "gaps": {
+    "planned_dependencies": {
+      "9.1": [],
+      "9.2": [
+        "9.1"
+      ],
+      "9.3": [
+        "9.2"
+      ],
+      "9.4": [
+        "9.3"
+      ],
+      "9.5": [
+        "9.4"
+      ],
+      "9.6": [
+        "9.5"
+      ],
+      "9.7": [
+        "9.4"
+      ],
+      "9.8": [
+        "9.7"
+      ],
+      "9.9": [
+        "9.2"
+      ],
+      "9.10": [
+        "9.6",
+        "9.8",
+        "9.9"
+      ],
+      "9.11": [
+        "9.10"
+      ],
+      "9.12": [
+        "9.6",
+        "9.8"
+      ],
+      "9.13": [
+        "9.11",
+        "9.12"
+      ],
+      "9.14": [
+        "9.13"
+      ],
+      "9.15": [
+        "9.6",
+        "9.12"
+      ],
+      "9.16": [
+        "9.14",
+        "9.15"
+      ],
+      "9.17": [
+        "9.2"
+      ],
+      "9.18": [
+        "9.9",
+        "9.14",
+        "9.15",
+        "9.16",
+        "9.17"
+      ],
+      "9.19": [
+        "9.16",
+        "9.17"
+      ],
+      "9.20": [
+        "9.18",
+        "9.19"
+      ]
+    },
+    "valid_order": [
+      "9.1",
+      "9.2",
+      "9.3",
+      "9.9",
+      "9.17",
+      "9.4",
+      "9.5",
+      "9.7",
+      "9.6",
+      "9.8",
+      "9.10",
+      "9.12",
+      "9.11",
+      "9.15",
+      "9.13",
+      "9.14",
+      "9.16",
+      "9.18",
+      "9.19",
+      "9.20"
+    ],
+    "unverified": {
+      "9.2": "Pin the project and specify the unrestricted four-real domain, positive penalty, independent mixed law, objective, sign orbits, axes, cuts and target statements. Define propositions without assuming their proofs.",
+      "9.3": "Prove the probability and integration facts, integrability, independence, atom and edge contributions, moments and conditioning.",
+      "9.4": "Derive scalar loss, both symmetries, normalized penalty and value, and the two-way off-axis coordinate map.",
+      "9.5": "Integrate and optimize the scalar branches, including zero signal, strictness and all equality cases.",
+      "9.6": "Compute the exact axes with unique dropped bias, prove continuity and compactness of the relevant sublevel and attainment. Disprove global coercivity separately. This closes Task 1.",
+      "9.7": "Establish the truncated-power moment, derivative cross moment and 12 closed scalar extensions with every seam.",
+      "9.8": "Prove differentiability, positive clearing factors and coverage by the 72 stationary systems, including simultaneous zero corners.",
+      "9.9": "Prove soundness of any certificate languages used for exact signs, covers, contraction and uniqueness. Replace certificates with direct formal proofs where feasible.",
+      "9.10": "Prove sign exclusion for both importance orders using the corrected T38 barrier, comparisons and exact remaining covers.",
+      "9.11": "Prove monotonicity at live optimal biases, strict bias positivity, equality restrictions, ordering and six charts with canonical seams.",
+      "9.12": "Select the least value and recover exactly the winning set, including ties and axes. Prove the sign-orbit bijection. The faster inverse route also uses 9.11 and 9.17. Finite cardinality uses 9.13.",
+      "9.13": "Prove winning-level relaxation, complex projection and fixed-ratio finiteness, all nine escape exclusions from v2 and complex isolation even for singular roots.",
+      "9.14": "Supply an isolated-root affine Bézout theorem, verify cleared degrees and lift counts, deduce 640 off-axis orbits and 1,284 physical tuples.",
+      "9.15": "Prove the cut predicate including zero, scaling, quotient characterization, participation, strict upper bound, limiting-axis estimate and coexistence.",
+      "9.16": "Define complete label lists, relative boundaries and physical incidence. Verify all one-sided event tests, ties, interfaces, persistent events and multiplicities.",
+      "9.17": "Prove the general algebraic engine, including degree drops, gcd pivots, lifting, sign invariance, quantifiers, termination and algebraic encodings. Specialize to the graphs of 9.12, 9.15 and 9.16 in 9.19.",
+      "9.18": "Formalise the five fixed cases, equal-importance regimes, exceptional and reciprocal rays, exchanges, activation, singularity and the strict improved trial bound. Include global comparisons for all optimality claims.",
+      "9.19": "Combine Tasks 1–3 and conclusions I–IV over all admissible reals. Prove the finite exact procedure on algebraic inputs and the inverse implementation equivalence wherever relied upon.",
+      "9.20": "Check the full closure of the main theorem and examples, clean builds, axioms, assumption parity and source fidelity. Only then assess end-to-end verification."
+    },
+    "historical_dependencies": {
+      "LAW": [],
+      "AXIS": [
+        "LAW"
+      ],
+      "SCALAR": [
+        "LAW"
+      ],
+      "EXIST": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "MOMENT": [
+        "LAW"
+      ],
+      "CHART": [
+        "MOMENT"
+      ],
+      "MIN": [
+        "EXIST",
+        "CHART"
+      ],
+      "RECOVER": [
+        "MIN",
+        "AXIS",
+        "LAW"
+      ],
+      "LABEL": [
+        "RECOVER"
+      ],
+      "CELLS": [],
+      "VALUES": [
+        "CHART",
+        "CELLS"
+      ],
+      "TAIL": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "CUT": [
+        "MIN",
+        "TAIL"
+      ],
+      "LIMIT": [
+        "CUT",
+        "RECOVER",
+        "EXIST"
+      ],
+      "TRIAL": [
+        "LAW",
+        "AXIS",
+        "CUT"
+      ],
+      "PARTICIPATE": [
+        "CUT",
+        "TRIAL"
+      ],
+      "SMALL": [
+        "AXIS",
+        "SCALAR"
+      ],
+      "EVENTS": [
+        "LABEL",
+        "CUT",
+        "CELLS"
+      ],
+      "BUDGET": [
+        "LAW",
+        "AXIS"
+      ],
+      "SLOPE": [
+        "SCALAR",
+        "BUDGET",
+        "MOMENT"
+      ],
+      "UNIQUE": [
+        "SCALAR"
+      ],
+      "BARRIER": [
+        "MOMENT"
+      ],
+      "PEANO": [
+        "SCALAR"
+      ],
+      "SIGN": [
+        "BUDGET",
+        "BARRIER",
+        "PEANO",
+        "SCALAR",
+        "MOMENT"
+      ],
+      "BIAS": [
+        "SLOPE",
+        "SIGN"
+      ],
+      "ORDER": [
+        "SIGN",
+        "BIAS",
+        "BUDGET",
+        "UNIQUE"
+      ],
+      "EQUAL": [
+        "SIGN",
+        "UNIQUE",
+        "SLOPE"
+      ],
+      "COMPLEX": [],
+      "SYSTEM": [
+        "ORDER",
+        "MOMENT",
+        "AXIS"
+      ],
+      "ISOLATE": [
+        "SYSTEM",
+        "COMPLEX"
+      ],
+      "FINITE": [
+        "ISOLATE",
+        "AXIS"
+      ],
+      "BEZOUT": [],
+      "BOUND": [
+        "FINITE",
+        "BEZOUT",
+        "SYSTEM"
+      ],
+      "COUNT": [
+        "FINITE",
+        "LABEL"
+      ],
+      "ALG": [],
+      "COLLINS": [],
+      "PROJECT": [
+        "ALG",
+        "COLLINS"
+      ],
+      "DECIDE": [
+        "PROJECT"
+      ],
+      "POINT": [
+        "DECIDE",
+        "LABEL"
+      ],
+      "INVERSE": [
+        "ORDER",
+        "SLOPE",
+        "CHART"
+      ],
+      "FAST": [
+        "INVERSE",
+        "VALUES",
+        "DECIDE",
+        "RECOVER",
+        "SMALL",
+        "TAIL"
+      ],
+      "RAY": [
+        "DECIDE",
+        "EVENTS",
+        "SMALL"
+      ],
+      "TASK1": [
+        "EXIST"
+      ],
+      "TASK2": [
+        "POINT",
+        "COUNT",
+        "BOUND",
+        "SIGN",
+        "BIAS",
+        "CELLS"
+      ],
+      "TASK3": [
+        "EVENTS",
+        "RAY",
+        "COUNT",
+        "LIMIT",
+        "PARTICIPATE"
+      ],
+      "STRICT": [
+        "ORDER",
+        "SLOPE"
+      ],
+      "AFFINE": [
+        "ORDER",
+        "SLOPE"
+      ],
+      "SYMMETRIC": [
+        "ORDER",
+        "EQUAL"
+      ],
+      "SEAM": [
+        "ORDER"
+      ],
+      "MERGERS": [
+        "AXIS"
+      ],
+      "TEN": [
+        "AXIS",
+        "ORDER"
+      ],
+      "CASES": [
+        "LABEL",
+        "CUT"
+      ],
+      "DRIVER": [
+        "SMALL",
+        "RAY"
+      ],
+      "REPLAY": [],
+      "SPOT": [
+        "MOMENT"
+      ],
+      "COERCIVE": [
+        "LAW"
+      ],
+      "FREEBIAS": [
+        "AXIS"
+      ],
+      "PRINTED": [
+        "BARRIER"
+      ],
+      "ALLREGULAR": [
+        "SEAM"
+      ],
+      "BENCH": [],
+      "CENSUS": []
+    },
+    "register_disposition": {
+      "LAW": "9.4",
+      "SCALAR": "9.5",
+      "AXIS": "9.6",
+      "EXIST": "9.6",
+      "MOMENT": "9.7",
+      "CHART": "9.8",
+      "BUDGET": "9.10",
+      "BARRIER": "9.10",
+      "PEANO": "9.10",
+      "SIGN": "9.10",
+      "SLOPE": "9.11",
+      "UNIQUE": "9.11",
+      "BIAS": "9.11",
+      "ORDER": "9.11",
+      "EQUAL": "9.11",
+      "MIN": "9.12",
+      "RECOVER": "9.12",
+      "COMPLEX": "9.13",
+      "SYSTEM": "9.13",
+      "ISOLATE": "9.13",
+      "FINITE": "9.13",
+      "BEZOUT": "9.14",
+      "BOUND": "9.14",
+      "TAIL": "9.15",
+      "CUT": "9.15",
+      "LIMIT": "9.15",
+      "TRIAL": "9.15",
+      "PARTICIPATE": "9.15",
+      "SMALL": "9.15",
+      "LABEL": "9.16",
+      "COUNT": "9.16",
+      "EVENTS": "9.16",
+      "CELLS": "9.17",
+      "ALG": "9.17",
+      "COLLINS": "9.17",
+      "PROJECT": "9.17",
+      "DECIDE": "9.17",
+      "VALUES": "9.17",
+      "SEAM": "9.18",
+      "MERGERS": "9.18",
+      "TEN": "9.18",
+      "CASES": "9.18",
+      "DRIVER": "9.18",
+      "SPOT": "9.18",
+      "INVERSE": "9.19",
+      "POINT": "9.19",
+      "FAST": "9.19",
+      "RAY": "9.19",
+      "TASK1": "9.19",
+      "TASK2": "9.19",
+      "TASK3": "9.19",
+      "STRICT": "supplementary results",
+      "AFFINE": "supplementary results",
+      "SYMMETRIC": "supplementary results",
+      "REPLAY": "historical receipt",
+      "COERCIVE": "disproved",
+      "FREEBIAS": "disproved",
+      "PRINTED": "disproved",
+      "ALLREGULAR": "disproved",
+      "BENCH": "unverified extension",
+      "CENSUS": "unverified extension"
+    },
+    "strengthened_goals": {
+      "9.13": "Use only escape v2",
+      "9.14": "640 off-axis orbits and 1284 physical tuples",
+      "9.15": "C < A, continuous limit and participation",
+      "9.18": "C(1/2,1) > 18017/1048576",
+      "9.19": "Master I-IV with finite output towers"
+    }
+  },
+  "external_comparisons": [
+    "mixed bias at zero",
+    "common bias at zero",
+    "common off-shell",
+    "affine optimum gap",
+    "mixed bias numerator",
+    "mixed interference numerator",
+    "positive interference",
+    "single corner stationarity",
+    "single corner interference",
+    "single corner radial",
+    "two corner stationarity",
+    "two corner q",
+    "two corner interference",
+    "two corner radial",
+    "half trial",
+    "witness left",
+    "witness right",
+    "witness sign"
+  ],
+  "supersedes": "9.1 draft v1 with stale relative register link",
+  "source_sha256": {
+    "formal/MaisO51.lean": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "formal/milestone-9-1-baseline.md": "097461254025615108619a1045ce129c1bb8d13740a33a9e7ccd25ffbfd31c6e",
+    "results/review-lean-output.txt": "d209099eaf3501f2c55a5265ce58d608fda2847cfa9d8b4fdcbba233892b2acf",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "certificates/milestone-8-2-dependencies-v1.json": "ac3e21f2aab80fe04ea82c55c732bde85279bae8636d6aa0f9693c6972a4deb9",
+    "certificates/milestone-8-10-assembly-v1.json": "02f77d701794e8b5099e18da668317c6e6ee51ef196a535df83cec1388ce48ac",
+    "PROBLEM.md": "9d0cadb013bdca309d929be237bab49ef25648e5288f3cb28da439c44168a4e1",
+    "formal/source_correspondence.md": "894bb8e3e5901f3082b46787fc494be970d1356587b592d5cea086cf05c6bc2a",
+    "experiments/check_m9_1_baseline.py": "54c3ad06d91c93092295c7cb06a99830cc3ba9a0e7fc12e184f05b879c2e38a0",
+    "experiments/run_m9_1_lean.py": "441bb38696cda58abf6f47270cf5070b0e6f81412608360cddb2593825c993ae",
+    "experiments/check_m9_1_links.py": "25800ea239e6b41ad7af3e67337ca697fb7f8e599e3de81c9775b574a5cfba59",
+    "experiments/algebraic_candidates.py": "d40d95e2e55f6b94d37da67ac026077f90bcf097572a2e00b31d3be8da0aa55f",
+    "experiments/check_m8_1_objective.py": "4b8d01ed0a62346b1cf2c95b2a4009da0080c233bd73523e64c655f9782c6286",
+    "experiments/exact_axis_certificate.py": "bb34ff20681568df3522014c3d5f1e4a3d0d4ab879e3863eb302e5a44518c290",
+    "results/milestone-8-2-theorem-register.md": "bfa49f46759456ce5da51f7cfef5217ea754e27f7738433846654cc92a7f3f08"
+  },
+  "shared_project_sha256": {
+    "lean-toolchain": "ee6fd37555065223ddad24dff70b5447dfbac23c14f48fb8e3ddf266104bfa87",
+    "lakefile.toml": "8501001a90cdce284226d01c73a8945f8ad5dc078781b22b0edc09dc9f7cfb81",
+    "lake-manifest.json": "1bba3114d2d258e32023da6e14922c4ba955423b697474b54f525369db1dae80"
+  },
+  "negative_controls": 13,
+  "scope": "Algebraic baseline only. External comparisons and planned tasks are not Lean proofs."
+}

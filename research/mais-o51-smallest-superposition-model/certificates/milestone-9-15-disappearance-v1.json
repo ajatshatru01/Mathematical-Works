@@ -1,0 +1,324 @@
+{
+  "scope": "9.15. DisappearanceTarget, including participation and limiting-axis estimate.",
+  "axioms": {
+    "MaisO51.axis_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.improve_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_axis_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gain_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gain_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gains_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.gains_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.improves_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_sup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_eq_of_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_super": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_tie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cross_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.slice_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.live_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sliceMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pair_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.pair_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.min_square_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.interference_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_distance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.partFloor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.partFloor_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_saving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.participation_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trialGain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trialGain_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trial_improves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.participation_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trial_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.participation_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisTest_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisTest_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exchange_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.limiting_axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_cut_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.at_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.disappearance_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_coexistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.forced_coexistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "axis_swap",
+    "improve_swap",
+    "cut_swap",
+    "strict_axis_normal",
+    "strict_axis",
+    "gain_lt",
+    "gain_bound",
+    "gains_nonempty",
+    "gains_bdd",
+    "improves_gain",
+    "cut_sup",
+    "cut_eq_of_spec",
+    "cut_minimum",
+    "cut_super",
+    "cut_tie",
+    "cut_above",
+    "cross_mono",
+    "slice_lower",
+    "live_slice",
+    "strong_slice",
+    "pair_lower",
+    "pair_integral",
+    "min_square_integral",
+    "interference_bound",
+    "cut_near",
+    "cut_distance",
+    "partFloor_pos",
+    "weak_saving",
+    "participation_floor",
+    "trialGain_pos",
+    "trial_improves",
+    "participation_iff",
+    "trial_cut",
+    "participation_target",
+    "axisTest_exclusion",
+    "axisTest_near",
+    "exchange_one",
+    "limiting_axis",
+    "strict_cut_normal",
+    "strict_cut",
+    "at_cut",
+    "cut_spec",
+    "disappearance_target",
+    "cut_coexistence",
+    "forced_coexistence",
+    "cut_zero_iff"
+  ],
+  "negative_controls": 38,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-14-count-v1.json": "5959358f4f7831a0a67fcf23906089bfad89716fda6046f53edddf88ae4a8853",
+    "formal/milestone-9-15-disappearance.md": "b9d661d0d03a57c6f046d03d5878927093aaa63d9bc2c05ffa47f7d254679846",
+    "results/milestone-8-6-disappearance-audit.md": "5af6377595c5276775b3a3f3e580622861ad229654661320107fdc38ab613bb4",
+    "formal/MaisO51/Targets.lean": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "experiments/run_m9_15_lean.py": "9cc901ff342a192769286e81148f5187de506d0bd7a33f613f725e75d64215c0",
+    "experiments/check_m9_15_disappearance.py": "33753520d7e0e1f23e429d03a1dee0fe6f65dbbc35cfc61bde18b6ed56efcd96",
+    "formal/MaisO51/CutBase.lean": "4b095f710f15da466201d5df732327204f7a44639b70b2bdbcdc2c8fbc8fecff",
+    "formal/MaisO51/Slices.lean": "16e9a0918daa5cec982dea3ab5836e0cc28fb01bf9e1ce6b9224e71d857a8eff",
+    "formal/MaisO51/CutNear.lean": "a726c224fabf0dbf9a6575079f9e4ab05fa46abc63c9623af8d7e52fbb2f8338",
+    "formal/MaisO51/Participation.lean": "498fdb52ead04c9a5f5c63c3fecebcfdb2ac5441e77beaeda1de02a7a14a09c6",
+    "formal/MaisO51/AxisLimit.lean": "787cc573f7597b64f7a388180efd8e8346070728c2f1c21f3436b007e4f2e711",
+    "formal/MaisO51/Disappearance.lean": "77051ddd3f07ef6634a72f6944f09969c4f4d205269065354931e36528d61d03"
+  }
+}

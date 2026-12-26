@@ -1,0 +1,441 @@
+{
+  "scope": "Moments, signal derivative at fixed interference and bias, scalar extensions and first-order agreement.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Probability",
+      "MaisO51.Reduction",
+      "MaisO51.Scalar",
+      "MaisO51.Attainment",
+      "MaisO51.Moments",
+      "MaisO51.Chambers"
+    ]
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Probability": "525b8cd2e03a6c17583d60f9eeb8024804a635b6832ed37ec6b2ac21f625e889",
+    "MaisO51.Reduction": "a2aa361f3e2913381171559f97b408593cd2b8cd024a4df675b08d16a1a31800",
+    "MaisO51.Scalar": "d5620f6b5fe3316978ed581bd8cc6871411fa5df597aaf6780e9303a3d0e2ce9",
+    "MaisO51.Attainment": "6f7266bc632b2d4776c429be61c2e709d82c93a2ea8ac7d146bce6cd423e6cf3",
+    "MaisO51.Moments": "c2c75b8cafb964a27992c3a490b79f6ca4dda52ca4bf090614d510c9d38c0464",
+    "MaisO51.Chambers": "856e9bd0ec3ac3a2f4a7d7d429ae685f5ac16cd8427ea913947ef0514caa8b51"
+  },
+  "axioms": {
+    "MaisO51.truncPow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trunc_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trunc_C1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trunc_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trunc_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.predictionMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.crossMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PowerTable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.truncatedTable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.momentFormula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.prediction_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.prediction_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.momentSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.lossFormula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PowerRule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.momentFormula_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cross_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_signal_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CornerCode": [],
+    "MaisO51.positiveCodes": [],
+    "MaisO51.negativeCodes": [],
+    "MaisO51.twelve_codes": [],
+    "MaisO51.closedSide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.closedChamber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signedCodes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.closedSide_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_order": [
+      "propext"
+    ],
+    "MaisO51.negative_order": [
+      "propext"
+    ],
+    "MaisO51.chamber_listed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chamber_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.codeAt": [],
+    "MaisO51.branchPower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.branchTable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.branch_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.branch_rule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.branch_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ScalarPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.FirstOrderMatch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.match_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chamberLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalarAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.formula_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chamber_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chamber_prediction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.closed_extensions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.seam_agreement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_double_seam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.negative_double_seam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.closedSide_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.chamber_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.closedSide_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.second_closed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.trunc_deriv",
+    "MaisO51.trunc_C1",
+    "MaisO51.trunc_integral",
+    "MaisO51.trunc_square",
+    "MaisO51.prediction_formula",
+    "MaisO51.prediction_deriv",
+    "MaisO51.scalar_moments",
+    "MaisO51.momentFormula_deriv",
+    "MaisO51.cross_formula",
+    "MaisO51.scalar_formula",
+    "MaisO51.scalar_signal_zero",
+    "MaisO51.twelve_codes",
+    "MaisO51.closedSide_order",
+    "MaisO51.positive_order",
+    "MaisO51.negative_order",
+    "MaisO51.chamber_listed",
+    "MaisO51.chamber_cover",
+    "MaisO51.branch_deriv",
+    "MaisO51.branch_rule",
+    "MaisO51.branch_value",
+    "MaisO51.match_self",
+    "MaisO51.match_add",
+    "MaisO51.match_sub",
+    "MaisO51.match_mul",
+    "MaisO51.match_div",
+    "MaisO51.match_power",
+    "MaisO51.formula_match",
+    "MaisO51.chamber_match",
+    "MaisO51.chamber_prediction",
+    "MaisO51.closed_extensions",
+    "MaisO51.seam_agreement",
+    "MaisO51.positive_double_seam",
+    "MaisO51.negative_double_seam",
+    "MaisO51.closedSide_closed",
+    "MaisO51.chamber_closed",
+    "MaisO51.closedSide_scale",
+    "MaisO51.second_closed_iff"
+  ],
+  "codes": {
+    "positiveCodes": [
+      "----",
+      "---+",
+      "--++",
+      "-+-+",
+      "-+++",
+      "++++"
+    ],
+    "negativeCodes": [
+      "----",
+      "-+--",
+      "-+-+",
+      "++--",
+      "++-+",
+      "++++"
+    ]
+  },
+  "grid": {
+    "doubled_coordinates": {
+      "positiveCodes/----": [
+        2,
+        2,
+        -14
+      ],
+      "positiveCodes/---+": [
+        2,
+        2,
+        -3
+      ],
+      "positiveCodes/-+++": [
+        2,
+        2,
+        -1
+      ],
+      "positiveCodes/++++": [
+        2,
+        2,
+        1
+      ],
+      "positiveCodes/--++": [
+        2,
+        4,
+        -3
+      ],
+      "positiveCodes/-+-+": [
+        4,
+        2,
+        -3
+      ],
+      "negativeCodes/----": [
+        2,
+        -2,
+        -14
+      ],
+      "negativeCodes/-+--": [
+        2,
+        -2,
+        -1
+      ],
+      "negativeCodes/++-+": [
+        2,
+        -2,
+        1
+      ],
+      "negativeCodes/++++": [
+        2,
+        -2,
+        3
+      ],
+      "negativeCodes/++--": [
+        2,
+        -4,
+        1
+      ],
+      "negativeCodes/-+-+": [
+        4,
+        -2,
+        -1
+      ]
+    },
+    "cases_by_zero_count": [
+      348,
+      60,
+      6
+    ]
+  },
+  "negative_controls": 34,
+  "source_sha256": {
+    "certificates/milestone-9-6-attainment-v1.json": "bb33c7d4e47ed445c3740d9380de4c9d4da2cf1ad89f76b21bfb201e9612510f",
+    "formal/milestone-9-7-moments.md": "dfa84affbb4ecb5f10dd19cff6e497772edcbcf94fe95b259c89d05853f90062",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "results/directive-foundations-2026-11-28.md": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69",
+    "experiments/run_m9_7_lean.py": "c6275cc98826027b9cd247f5e6b4822fce4f41fef35f10377ac33fd9c3fa207d",
+    "experiments/check_m9_7_moments.py": "5e32892f8d1c160e2f85602f000c9a471a571e147dd06b7e18078497309d1f89"
+  }
+}

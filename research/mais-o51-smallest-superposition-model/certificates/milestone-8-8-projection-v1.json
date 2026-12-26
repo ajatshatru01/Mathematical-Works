@@ -1,0 +1,62 @@
+{
+  "scope": "Projection cuts, derivative and pair gcd degrees over rational polynomials",
+  "pairs_by_gcd_degree": {
+    "0": 120,
+    "1": 222,
+    "2": 168,
+    "3": 70,
+    "4": 15
+  },
+  "derivative_pairs": 34,
+  "determinants": 4,
+  "families": [
+    {
+      "input": [
+        "t**4*x + t**2*z + t/3 + v",
+        "t**3*z + t*x + v - 1",
+        "x - z"
+      ],
+      "cut_count": 18
+    },
+    {
+      "input": [
+        "x + (t - 2)*(t - 1)",
+        "z + (t - 1)*(t - v)"
+      ],
+      "cut_count": 7
+    },
+    {
+      "input": [
+        "t*x + z + (t - 1)**2*(t - v)"
+      ],
+      "cut_count": 5
+    },
+    {
+      "input": [
+        "t*x + z",
+        "t**2*x + t*z + v",
+        "t**2 + 1",
+        "t**2 + 2"
+      ],
+      "cut_count": 11
+    },
+    {
+      "input": [
+        "t**3*v + t*z + x",
+        "t**2*x + t*z + 2/7",
+        "-v + z**2"
+      ],
+      "cut_count": 11
+    }
+  ],
+  "negative_controls": 8,
+  "source_sha256": {
+    "experiments/check_m8_8_projection.py": "1ca09de85d2457bbb36e4bb81c710988b3362e828346566a33c25b0fb81b61bc",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9",
+    "solver/exact_resultant.py": "4e39af7aeea529b2e1cc8d951003b07054dd78e94e551201f0e8d6f621528f1b",
+    "solver/exact_determinant.py": "2146fda77943d543d70856d834b8f50242b068e31c7edc2f09f2d0e8f23f6ed6",
+    "solver/projection_checkpoint.py": "9cc4739a2777aa4502ea85110d5d0c82bccd649b8cd7d1847200ec13c3d17802",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/algorithmic-coverage-audit.md": "e1ecf0a894e217d4ccc1865462fd31d2556c1a06734e748a93934bbb780f4362"
+  }
+}

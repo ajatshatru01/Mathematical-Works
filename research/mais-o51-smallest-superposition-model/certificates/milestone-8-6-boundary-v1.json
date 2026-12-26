@@ -1,0 +1,33 @@
+{
+  "witness": {
+    "weights": [
+      "9/10",
+      "-7/10"
+    ],
+    "biases": [
+      "9/100",
+      "3/20"
+    ],
+    "S": "3/5",
+    "I": "9/10",
+    "penalty": "1/40",
+    "losses": [
+      "15697/750000",
+      "194913189/4201750000"
+    ],
+    "margin": "372094489/252105000000",
+    "axis_limit_bound": "7/300"
+  },
+  "synthetic_cut": "[[512, 0, -1], 2]",
+  "synthetic_cases": 2,
+  "negative_controls": 11,
+  "source_sha256": {
+    "experiments/check_m8_6_boundary.py": "5d1c70afcc034962a2b42e090e9c9bbf29ec82417c8d336a35cca2f684548115",
+    "certificates/milestone-8-6-predicates-v1.json": "d7a34d1c10819a00ef18162152899f323e3ffd1f7ba246f1e167d866d1418130",
+    "solver/exact_root_input.py": "75cd9044cd9094d4eac421b9d5057e4cae8280585479769701b3d1a43ea14697",
+    "solver/classification_contract.py": "b07a5ab66706867645d2cda72dbe86e5271ee4200af28d48ad50692eb1205bd9",
+    "solver/complete_exact_ray_v4.py": "8ca87cd6627c1aeb840d081a6c699ca67b49f8969e22fcfb40aa3ae3ae2c837f",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9"
+  }
+}

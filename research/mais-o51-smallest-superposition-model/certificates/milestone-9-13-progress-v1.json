@@ -1,0 +1,184 @@
+{
+  "scope": "Partial 9.13. No global finiteness claim.",
+  "axioms": {
+    "MaisO51.linear_escape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.escape9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.level_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.relaxed_level": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.UnaryTests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_or_cofinite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.projection_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.isolated_over_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.normalizedOutput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rowA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rowB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scaled_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scale_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scale_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_scale_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.linear_escape",
+    "MaisO51.mixed_positive",
+    "MaisO51.escape1",
+    "MaisO51.escape2",
+    "MaisO51.escape3",
+    "MaisO51.escape4",
+    "MaisO51.escape5",
+    "MaisO51.escape6",
+    "MaisO51.escape7",
+    "MaisO51.escape8",
+    "MaisO51.escape9",
+    "MaisO51.level_bounds",
+    "MaisO51.relaxed_level",
+    "MaisO51.finite_bias",
+    "MaisO51.common_fiber",
+    "MaisO51.mixed_fiber",
+    "MaisO51.finite_or_cofinite",
+    "MaisO51.projection_finite",
+    "MaisO51.isolated_over_ratio",
+    "MaisO51.scaled_row",
+    "MaisO51.scale_identity",
+    "MaisO51.scale_stationary",
+    "MaisO51.winner_scale_coordinates"
+  ],
+  "patterns": 9,
+  "forms": 35,
+  "negative_controls": 14,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-12-selection-v1.json": "5bdcc9f22ab62838715d660d477e502ff2ff1ceb449ac147526873823ee5bc97",
+    "certificates/milestone-8-7-escape-v2.json": "bcf37e6e8a8da98ec6ed2fb4b1188a344e4f24d33643638a0c92281fce73de53",
+    "formal/milestone-9-13-progress.md": "d77f65a716a8840501fad4f4088a4d11f87dabe9d692d19cd2c3dba588936abd",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "experiments/run_m9_13_lean.py": "c4d0820b425c042791fa3bed9ecce6bdd1fdd457579e7ea012ad998b345e5ade",
+    "experiments/check_m9_13_progress.py": "3a353ef63bca298a112d7e0fc0e017901bc9ce98975ea4b8512b5d57310e7deb",
+    "formal/MaisO51/Escape.lean": "9ce43babbebf8c86bcac411496768668aab188acb41d456fb58d516ce44fb368",
+    "formal/MaisO51/Isolation.lean": "f571d95d10fec313900b2c94db66972505851a3c7b9d0d73d672470e092c6686"
+  }
+}

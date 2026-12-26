@@ -1,0 +1,206 @@
+{
+  "scope": "9.13. All winning-level loci finite, complex isolation and physical finiteness. No uniform bound claimed.",
+  "axioms": {
+    "MaisO51.mixed_A_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixB0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixB1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixA0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixA1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixA2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_cross_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cross_dominance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_slower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.TopMixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.top_mixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.tiny_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.fourth_close": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_unit_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_pole_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_no_pole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.all_level_projections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winning_finiteness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.selected_roots_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.complex_isolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.all_level_isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.physical_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.full_level_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.AffinePoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineLocus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.dropAffine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_level_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_complex_isolation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "mixed_A_expansion",
+    "mixed_coefficients",
+    "mixed_exact",
+    "mixed_bounded",
+    "mixed_cross_normal",
+    "cross_dominance",
+    "mixed_slower",
+    "top_mixed",
+    "tiny_factor",
+    "fourth_close",
+    "mixed_unit_exclusion",
+    "mixed_pole_excluded",
+    "mixed_no_pole",
+    "all_level_projections",
+    "winning_finiteness",
+    "selected_roots_finite",
+    "complex_isolation",
+    "all_level_isolated",
+    "physical_count",
+    "full_level_finite",
+    "affine_image",
+    "affine_level_finite",
+    "affine_complex_isolation"
+  ],
+  "totals": {
+    "theorems": 122,
+    "declarations": 162,
+    "controls": 79
+  },
+  "negative_controls": 20,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-13-common-v1.json": "1e86bd08657d567b1126cdf649bfa89583b1122f08964043d43677ef013f145b",
+    "formal/milestone-9-13-isolation.md": "c22529ddc56215e10ad566940d35072f1dd3ed0b9eb3024f0c6b376d9fe2f34d",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "experiments/run_m9_13_ratio.py": "dd7d652f38a78b61710d24ebb208f4381b26cc95df407bfc1cab0958c5a51715",
+    "experiments/run_m9_13_mixed.py": "5603cc8b11b39fa2ecccb960f8a842b1629e9c5639ea66d9a4cc3f468354d691",
+    "experiments/check_m9_13_isolation.py": "bd3532472c0e455448e789b440606e5e979cb3a4f9c71de1e01e09cec7583ccd",
+    "formal/MaisO51/MixedBalance.lean": "686505d3af60c1fd31f3ec9aee0afe409cb4563faab4ae2bd1ce8152b45824d8"
+  }
+}

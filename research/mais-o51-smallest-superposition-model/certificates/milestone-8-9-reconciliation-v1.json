@@ -1,0 +1,94 @@
+{
+  "scope": "Receipt integrity, equal-importance table and statement consistency",
+  "audited_receipts": 16,
+  "distinct_audit_inputs": 97,
+  "equal_importance_counts": [
+    [
+      "\\(0<S<S_0\\)",
+      [
+        4
+      ],
+      8,
+      4
+    ],
+    [
+      "\\(S_0\\le S\\le S_2\\)",
+      [
+        4
+      ],
+      4,
+      4
+    ],
+    [
+      "\\(S_2<S<S_x\\)",
+      [
+        2,
+        6,
+        4
+      ],
+      4,
+      4
+    ],
+    [
+      "\\(S_x\\le S<S_B\\)",
+      [
+        2
+      ],
+      6,
+      4
+    ],
+    [
+      "\\(S=S_B\\)",
+      [
+        2
+      ],
+      10,
+      4
+    ],
+    [
+      "\\(S_B<S<1\\)",
+      [
+        2,
+        6,
+        4
+      ],
+      8,
+      4
+    ]
+  ],
+  "off_axis_limit": 640,
+  "physical_limit": 1284,
+  "negative_controls": 7,
+  "source_sha256": {
+    "certificates/milestone-8-2-dependencies-v1.json": "ac3e21f2aab80fe04ea82c55c732bde85279bae8636d6aa0f9693c6972a4deb9",
+    "certificates/milestone-8-3-assembly-v1.json": "eaa10e8a38d68f016dfe90d65e7620e4a951e64bf1c33df7a2fc2a2a2c2b4882",
+    "certificates/milestone-8-4-coverage-v1.json": "b57e88f78d7adb59984fd19c60507db5c127f2a84862027e1dcc2a4fc38b4c3e",
+    "certificates/milestone-8-5-filters-v1.json": "8ced07bbb7f3fc6e32c092c12053eba4ed53b131ea63e150fc71d3e989c470e9",
+    "certificates/milestone-8-5-inverse-v1.json": "52ccd27abe0daf98c7a0de05e1f64498f2c1b2a262680662de2d464f8f5e2ac1",
+    "certificates/milestone-8-5-reductions-v1.json": "a2cc629741063038bdff24aacec0237564d420e11e22fbfde755b82f9129c05e",
+    "certificates/milestone-8-5-selection-v1.json": "ebf078553df4da79cd402508727153f43bd3ac2784cf498ecb118cb7b7e13107",
+    "certificates/milestone-8-6-boundary-v1.json": "8e6dd7abcaf6f0eb3effb20c64bd3bc94ca22fd6df48072db7f9bddecd81fdba",
+    "certificates/milestone-8-6-predicates-v1.json": "d7a34d1c10819a00ef18162152899f323e3ffd1f7ba246f1e167d866d1418130",
+    "certificates/milestone-8-6-threshold-v1.json": "3a7356c1dc7f880c70e6391a5f80bc2c033d0aea4312dd4e963a20268c7ee4d1",
+    "certificates/milestone-8-7-count-v1.json": "2af59f0c718acd3fc39ef97fc2020a154fcb9cbf5f1e84639d0ad23f088c71a2",
+    "certificates/milestone-8-7-equations-v1.json": "bc7feabbf4a00947d395062cf978e081987816f13f95fdbbf08057cc3362cb51",
+    "certificates/milestone-8-7-escape-v2.json": "bcf37e6e8a8da98ec6ed2fb4b1188a344e4f24d33643638a0c92281fce73de53",
+    "certificates/milestone-8-7-seam-v1.json": "e3d1aa40d359f0cb4881851d4ed154bd4f99f80dd8535b29c0b021e291edc392",
+    "certificates/milestone-8-8-arithmetic-v1.json": "7f4e78b78ddf9a56c582d9d17672075b5ba6f99c658a136cf9cac10a647eed6c",
+    "certificates/milestone-8-8-lifting-v1.json": "7f8ca6b35a4e12c735cd240ac23a919b8f131462b038ad397af4e9a88244959f",
+    "certificates/milestone-8-8-projection-v1.json": "d8ed5f754325e3d368772208031a87a0f104a6f5b890bf4ca36e0970a03d90f7",
+    "certificates/milestone-8-8-rays-v1.json": "9850b37b7ed5921e8f923188a64f24547305ebbd2be9174277ee1bac0e2fb9e5",
+    "certificates/milestone-8-9-fixed-v1.json": "494c06cda35705e7162c356c819e218fa6e1c978c8e675859519bb9927acc855",
+    "certificates/milestone-8-9-rays-v1.json": "d0cbf0b84e355a17d12951f6170500c0f82404511d67c152813554486415c18f",
+    "experiments/check_m8_9_reconciliation.py": "7d5a0db7044773a76207ca135ecc077757bc0ec832296589f9de6fff44f59241",
+    "results/established-case-reconciliation.md": "87f5f91113623da808112454e5203ac0097277bb1b9a7f2e6b7f6eaa189c96b4",
+    "results/milestone-4-complete.md": "4d715787b41c0de2bfe478bddf24ae4dc54b2567b9b3fa0219ca56cbe7f0616a",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/milestone-8-4-coverage-audit.md": "89152454701a95beed34e5ab6d0783cfa11ba4dbd65e7a88cf9e3e2cfff256de",
+    "results/milestone-8-5-selection-audit.md": "5986eb3177481b3fd690d3d19e9313c7a637133b489bde5d8f0a9d67c236006f",
+    "results/milestone-8-6-disappearance-audit.md": "5af6377595c5276775b3a3f3e580622861ad229654661320107fdc38ab613bb4",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "results/milestone-8-8-exact-decision-audit.md": "b9b969a8949d40070a1c5e27499b4d3d4b67e012c3b4e2757a4594d46c9e459d",
+    "results/milestone-8-9-case-reconciliation.md": "abc8c4cb09ff7c7f6480181ed333a26aec9a25729608bd7717790493ef4d8550"
+  }
+}

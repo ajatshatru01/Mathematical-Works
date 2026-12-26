@@ -1,0 +1,270 @@
+{
+  "scope": "9.16. Complete physical phases, boundary and incidence semantics, seven event tests and sector persistence.",
+  "axioms": {
+    "MaisO51.phase_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axis_flags": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coexistence_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.many_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.orbit_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.nonaxis_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_multiplicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.label_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.order_label": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_indexed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.paramVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sq_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.physical_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.parameter_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.paramRegion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.approaches_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.relative_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.physicalGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.incidence_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SideSequence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.side_sequence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.corner_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.side_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.incident_at_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.boundary_approach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.activation_interface": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exchange_tie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_interface": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phaseTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.event_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.uniform_flag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sector_persistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.branch_labels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sector_fibres": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.persistent_axes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.phase_target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.diagram_remaining": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "phase_exists",
+    "phase_length",
+    "phase_bound",
+    "phase_complete",
+    "axis_flags",
+    "coexistence_count",
+    "many_iff",
+    "orbit_count",
+    "nonaxis_count",
+    "phase_multiplicity",
+    "phase_empty",
+    "label_zero",
+    "sign_scale",
+    "order_label",
+    "phase_indexed",
+    "sq_ball",
+    "physical_ball",
+    "parameter_ball",
+    "approaches_closure",
+    "relative_boundary",
+    "incidence_closure",
+    "side_sequence",
+    "corner_cont",
+    "side_sign",
+    "incident_at_zero",
+    "boundary_approach",
+    "activation_interface",
+    "exchange_tie",
+    "phase_interface",
+    "event_test",
+    "uniform_flag",
+    "sector_persistence",
+    "branch_labels",
+    "sector_fibres",
+    "persistent_axes",
+    "phase_target",
+    "diagram_remaining"
+  ],
+  "negative_controls": 40,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-15-disappearance-v1.json": "3d02479bba8cc080ba480b9a2f926d9b40e51f3772c80d6edf2b4a85d2c6d4a8",
+    "formal/milestone-9-16-phases.md": "eec54b6e3d58f735d15d2bb09b5371fd1b9bac99bd3a821f49f0b38d014997b2",
+    "results/milestone-8-6-disappearance-audit.md": "5af6377595c5276775b3a3f3e580622861ad229654661320107fdc38ab613bb4",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "formal/MaisO51/Phases.lean": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "formal/MaisO51/Exact.lean": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "formal/MaisO51/Targets.lean": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "experiments/run_m9_16_lean.py": "6831217aac5b9966e295d1021f1fb86b2f11882455c546e8336d27e1e1ade12d",
+    "experiments/check_m9_16_phases.py": "2871f4f247c290e1150ccc9ac1ab525159ca2e492502069d826b0295de4dec5e",
+    "formal/MaisO51/PhaseLists.lean": "fd8d75a284656e8ea4de7f7ad867ae251c6dddc8fafd8645860d76eef3e96354",
+    "formal/MaisO51/PhysicalLimits.lean": "3ca511031335d4cd171acad8b26cd63f6bbce91e0539eda9cf0f24983057814a",
+    "formal/MaisO51/PhaseEvents.lean": "e2490ad2bc89e57b580540a84a9d3d0ac0ddfc401a29c8acf57f82dd916dfdad"
+  }
+}

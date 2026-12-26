@@ -1,0 +1,530 @@
+{
+  "scope": "Soundness of sign covers, rational enclosures and local root certificates.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Checks",
+      "Audit92",
+      "MaisO51.SignCover",
+      "MaisO51.RootBounds",
+      "MaisO51.RootCertificates"
+    ],
+    "reuse": null
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Checks": "03fce74e4a1a783284d4fe1e2ce2a29f72e3ede1387d65cf812edd1c39e045e4",
+    "MaisO51.SignCover": "ce9c7844a08bc25f41eb940f13b865d4651f025a8ebcb2dd41128a5e43bd2ca4",
+    "MaisO51.RootBounds": "f0cf1e8146a839efbfa57b84bda97efae7a110913427ef56158347c2c678f41b",
+    "MaisO51.RootCertificates": "2f9e2502ac88b1f41631e313a4ad5de5e2af22b8fa8ab80586f171f2cbff4b0b"
+  },
+  "axioms": {
+    "MaisO51.Bounds": [
+      "propext"
+    ],
+    "MaisO51.RationalBox": [
+      "propext"
+    ],
+    "MaisO51.RealPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Encloses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.InBox": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.orderedBox": [
+      "propext"
+    ],
+    "MaisO51.addBounds": [
+      "propext"
+    ],
+    "MaisO51.mulBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ordered_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.enclose_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.interval_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.enclose_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.termBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.term_enclosure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ControlNet": [
+      "propext"
+    ],
+    "MaisO51.netFloor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.blendParam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.evalNet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.blend_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.net_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.lowerChild": [
+      "propext"
+    ],
+    "MaisO51.upperChild": [
+      "propext"
+    ],
+    "MaisO51.split_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SignTree": [
+      "propext"
+    ],
+    "MaisO51.signPass": [
+      "propext"
+    ],
+    "MaisO51.signGoal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.treeCheck": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.TreeIdentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.AcceptCover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sign_pass_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.tree_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cover_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_clearing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.OrderedDistances": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.distance_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.six_orders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.samplePair": [
+      "propext"
+    ],
+    "MaisO51.split_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sampleSquare": [
+      "propext"
+    ],
+    "MaisO51.bern_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_forged_net": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_zero_strict": [
+      "propext"
+    ],
+    "MaisO51.interval_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.interval_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_reversed_box": [
+      "propext"
+    ],
+    "MaisO51.RootSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RootData": [
+      "propext"
+    ],
+    "MaisO51.rootCheck": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.centerVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.radiusVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rootBox": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.in_root_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.center_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RowBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CenterBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.linear_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.row_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strict_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rows_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.fixed_in_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.newtonStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.step_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.certified_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.same_isolated_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.newton_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jacobian_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sampleRootData": [
+      "propext"
+    ],
+    "MaisO51.root_check_examples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_singular_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rationalRect": [
+      "propext"
+    ],
+    "MaisO51.centerRect": [
+      "propext"
+    ],
+    "MaisO51.rect_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.center_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.FractionTerm": [],
+    "MaisO51.absCheck": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.FractionIdentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.abs_check_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RootTerms": [],
+    "MaisO51.intervalRootCheck": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RootIdentities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.interval_root_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrtData": [
+      "propext"
+    ],
+    "MaisO51.sqrtTerms": [
+      "propext"
+    ],
+    "MaisO51.sqrt_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reject_pole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrtResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrt_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrt_isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrtCode": [],
+    "MaisO51.sqrt_code_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrt_represents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.ordered_nonempty",
+    "MaisO51.enclose_add",
+    "MaisO51.interval_factor",
+    "MaisO51.enclose_mul",
+    "MaisO51.term_enclosure",
+    "MaisO51.blend_unit",
+    "MaisO51.net_lower",
+    "MaisO51.split_closed",
+    "MaisO51.sign_pass_sound",
+    "MaisO51.tree_sound",
+    "MaisO51.cover_sound",
+    "MaisO51.strict_exclusion",
+    "MaisO51.positive_clearing",
+    "MaisO51.distance_factors",
+    "MaisO51.six_orders",
+    "MaisO51.residual_strip",
+    "MaisO51.split_example",
+    "MaisO51.reject_gap",
+    "MaisO51.bern_example",
+    "MaisO51.reject_forged_net",
+    "MaisO51.reject_zero_strict",
+    "MaisO51.interval_order",
+    "MaisO51.interval_strict",
+    "MaisO51.reject_reversed_box",
+    "MaisO51.in_root_box",
+    "MaisO51.row_check",
+    "MaisO51.center_mem",
+    "MaisO51.linear_row",
+    "MaisO51.row_difference",
+    "MaisO51.strict_image",
+    "MaisO51.rows_lipschitz",
+    "MaisO51.fixed_in_box",
+    "MaisO51.step_root",
+    "MaisO51.certified_root",
+    "MaisO51.same_isolated_root",
+    "MaisO51.newton_derivative",
+    "MaisO51.jacobian_rows",
+    "MaisO51.root_check_examples",
+    "MaisO51.reject_singular_step",
+    "MaisO51.rect_iff",
+    "MaisO51.center_rect",
+    "MaisO51.abs_check_sound",
+    "MaisO51.interval_root_sound",
+    "MaisO51.sqrt_check",
+    "MaisO51.reject_pole",
+    "MaisO51.sqrt_identities",
+    "MaisO51.sqrt_isolated",
+    "MaisO51.sqrt_code_equiv",
+    "MaisO51.sqrt_represents"
+  ],
+  "examples": {
+    "net_points": 9,
+    "ordered_triples": 512,
+    "rate": "1/3",
+    "error": "1/12",
+    "image_radius": "1/4"
+  },
+  "negative_controls": 39,
+  "source_sha256": {
+    "certificates/milestone-9-2-spec-v1.json": "615dac7db3ecc30bbf97acd8bda39f03e1c87157d3a7731d85b8c3232f6c56bf",
+    "formal/milestone-9-9-certificates.md": "e3cb2a5fab96212fc791ee8c706a646c0e23626ddb1ec833f78f810884fce410",
+    "formal/milestone-9-1-baseline.md": "097461254025615108619a1045ce129c1bb8d13740a33a9e7ccd25ffbfd31c6e",
+    "results/milestone-4-sign-exclusion.md": "2b14976b4290824c7e3ec31e96ce813e8de31c32c1f9993ef5208b48a475b068",
+    "experiments/check_positive_residual.py": "e26377de9ddcf7e9f91505843dc1e99b26a95a9194715399428da74b8c695dc0",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/check_unequal_internal_exchange.py": "6326901c060df73379464c9290898449631d71ee51c5cc33ac0313ea43de6242",
+    "solver/interval_stationary_replay.py": "714cff45939204ccf28342abb5b4c2a66c78e668811fc5500cadb47bdaf29b0d",
+    "experiments/reconcile_independent_fixed_roots.py": "187f7126a3911c7a1ccb1595c844ab960754919eab5907d5cc2207e1dcf4990f",
+    "experiments/run_m9_9_lean.py": "8bdae12776c3c5ef622e2b967ab3e0711166078df85ba6fe198dd359eb9faa08",
+    "experiments/check_m9_9_certificates.py": "66e1e5b9fae02f876a671cb5011e1e253bcf70f5de201e2d4f0949109991e6b8"
+  }
+}

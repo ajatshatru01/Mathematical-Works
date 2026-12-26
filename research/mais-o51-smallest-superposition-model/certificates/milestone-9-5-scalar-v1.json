@@ -1,0 +1,245 @@
+{
+  "scope": "Scalar branches, derivative and residual, exact minima and equality cases.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Probability",
+      "MaisO51.Reduction",
+      "MaisO51.Scalar"
+    ]
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Probability": "525b8cd2e03a6c17583d60f9eeb8024804a635b6832ed37ec6b2ac21f625e889",
+    "MaisO51.Reduction": "a2aa361f3e2913381171559f97b408593cd2b8cd024a4df675b08d16a1a31800",
+    "MaisO51.Scalar": "d5620f6b5fe3316978ed581bd8cc6871411fa5df597aaf6780e9303a3d0e2ce9"
+  },
+  "axioms": {
+    "MaisO51.bestShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalarFloor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.middleLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_square_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_dead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_live": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_middle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_dead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_live": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_middle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_C1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.shift_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bestShift_active": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_best": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_best": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalarFloor_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_ae_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_uncoupled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.affine_square_integral",
+    "MaisO51.conditional_integral",
+    "MaisO51.conditional_dead",
+    "MaisO51.conditional_live",
+    "MaisO51.conditional_middle",
+    "MaisO51.residual_integral",
+    "MaisO51.residual_dead",
+    "MaisO51.residual_affine",
+    "MaisO51.residual_live",
+    "MaisO51.residual_middle",
+    "MaisO51.conditional_deriv",
+    "MaisO51.residual_continuous",
+    "MaisO51.conditional_C1",
+    "MaisO51.shift_range",
+    "MaisO51.bestShift_active",
+    "MaisO51.residual_neg",
+    "MaisO51.residual_pos",
+    "MaisO51.residual_best",
+    "MaisO51.residual_zero_iff",
+    "MaisO51.conditional_best",
+    "MaisO51.conditional_zero",
+    "MaisO51.conditional_strict",
+    "MaisO51.conditional_minimum",
+    "MaisO51.scalarFloor_bounds",
+    "MaisO51.affine_ae_constant",
+    "MaisO51.conditional_continuous",
+    "MaisO51.scalar_minimum",
+    "MaisO51.scalar_strict",
+    "MaisO51.scalar_lower",
+    "MaisO51.scalar_uncoupled",
+    "MaisO51.scalar_zero_iff"
+  ],
+  "negative_controls": 27,
+  "source_sha256": {
+    "certificates/milestone-9-4-reduction-v1.json": "056a16f72de5a3fff3db5c3b48ff830f12ac290ce30d2b3b8f7d26bda92845e3",
+    "formal/milestone-9-5-scalar.md": "90b721594d7e6cbc4db20617cdab761d6c8bfd6ad727fdfa11ef396e61120dad",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "experiments/run_m9_5_lean.py": "e16653852775c1a76e62304d44aa2bc0d3d04b81a1aa779d4c85d40db3cb10cd",
+    "experiments/check_m9_5_scalar.py": "465baec80728f842be2384eaabedbdf03ae54abefa3e738e68554f6b5c314288"
+  }
+}

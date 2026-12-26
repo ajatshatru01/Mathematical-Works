@@ -1,0 +1,422 @@
+{
+  "scope": "9.14. Affine Bezout on a principal open, lift counts, 640 representatives and 1284 winners.",
+  "axioms": {
+    "MaisO51.locus_quotient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jetShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jetShift_surj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jet_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.finite_locus_dimension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.openRoots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.specializeAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.specializeAt_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.specializeAt_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.specializeAt_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.no_finite_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.deformation_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.point_separators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.slicePoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.slice_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.diagonal_independence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.deformation_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.TruncExp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MaisO51.truncFamily": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.trunc_member": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.outside_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bezout_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bezout_isolated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.liftTerm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.liftTerm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem_eval0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem_eval1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem_eval2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonSystem_eval3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem_eval0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem_eval1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem_eval2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedSystem_eval3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineSystem_degree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineSystem_eval0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineSystem_eval1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineSystem_eval2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.lifted_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sqrtChoice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signLift_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signLift_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signLift_inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonDown": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedDown": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affineDown": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.commonPhysical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixedPhysical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.mixed_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affinePhysical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.countedRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.countSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.counted_rows_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.otherSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.count_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.other_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.representatives_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winners_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "locus_quotient",
+    "jetShift_surj",
+    "jet_low",
+    "jet_expand",
+    "jet_bound",
+    "finite_locus_dimension",
+    "specializeAt_C",
+    "specializeAt_X",
+    "specializeAt_smul",
+    "no_finite_open",
+    "deformation_zero",
+    "point_separators",
+    "slice_independence",
+    "diagonal_independence",
+    "deformation_independent",
+    "trunc_member",
+    "outside_box",
+    "bezout_open",
+    "bezout_isolated",
+    "liftTerm_bound",
+    "commonSystem_degree",
+    "commonSystem_eval0",
+    "commonSystem_eval1",
+    "commonSystem_eval2",
+    "commonSystem_eval3",
+    "mixedSystem_degree",
+    "mixedSystem_eval0",
+    "mixedSystem_eval1",
+    "mixedSystem_eval2",
+    "mixedSystem_eval3",
+    "affineSystem_degree",
+    "affineSystem_eval0",
+    "affineSystem_eval1",
+    "affineSystem_eval2",
+    "lifted_card",
+    "signLift_sq",
+    "signLift_cover",
+    "signLift_inj",
+    "common_roots",
+    "mixed_roots",
+    "affine_roots",
+    "common_card",
+    "mixed_card",
+    "affine_card",
+    "counted_rows_mem",
+    "count_cover",
+    "other_card",
+    "representatives_bound",
+    "winners_bound"
+  ],
+  "negative_controls": 40,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-13-isolation-v1.json": "63b21ad5c2b265fa6d328dff9137983612fde292ebd3980f3a7fd5420930dbc1",
+    "formal/milestone-9-14-count.md": "cf2e709583af57af46a58df377d6468896aaf3ec6196e17599e4917d43bd2a0d",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "certificates/milestone-8-7-equations-v1.json": "bc7feabbf4a00947d395062cf978e081987816f13f95fdbbf08057cc3362cb51",
+    "certificates/milestone-8-7-count-v1.json": "2af59f0c718acd3fc39ef97fc2020a154fcb9cbf5f1e84639d0ad23f088c71a2",
+    "experiments/run_m9_14_lean.py": "c1239f360297d8c5aa02e3eca1dea396344a9856bdd112e492c944275d7c13d8",
+    "experiments/check_m9_14_count.py": "d9ca55c19dabe0be8cb9c7ab0b6d11b1a9fa83393217ec42f8c044dcbf11cdab",
+    "formal/MaisO51/Jets.lean": "adbf0aebe194735478baa6c1af66f81b066767d373e41ae2c127f33882985c72",
+    "formal/MaisO51/Deform.lean": "c94609bf1a1aa61a6b4598e58d9441cf352f74acbac0e7952316beef08a4131c",
+    "formal/MaisO51/Bezout.lean": "492dfd2b9fa6a6bbcc0c9fcbfa600da4809f2668f0b866f4b93e1045c0dc1b3b",
+    "formal/MaisO51/LiftSystems.lean": "c0372aa88f9ac6acf857de65592d7b939971db1248acd70957abef7e6950b1e0",
+    "formal/MaisO51/LiftCount.lean": "5548e3246ca3f50965d37c417991e5b35129c2e866084118eae57a815872dfea",
+    "formal/MaisO51/WinnerBound.lean": "460bdf5823f138866f1c3de32850d0a6955f22f7b4d6df5b0735b8f367c786d9"
+  }
+}

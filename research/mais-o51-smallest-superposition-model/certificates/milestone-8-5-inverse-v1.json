@@ -1,0 +1,44 @@
+{
+  "scope": "Polynomial identities and degree bounds only, conditional on complex isolation for counting",
+  "adverse_controls": 4,
+  "chart_components": 36,
+  "bounds": [
+    {
+      "chart": "++--",
+      "degrees": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "isolated_complex_bound": 384
+    },
+    {
+      "chart": "++-+",
+      "degrees": [
+        4,
+        7,
+        8,
+        7
+      ],
+      "isolated_complex_bound": 1568
+    },
+    {
+      "chart": "++++",
+      "degrees": [
+        7,
+        7,
+        7
+      ],
+      "isolated_complex_bound": 343
+    }
+  ],
+  "source_sha256": {
+    "experiments/check_m8_5_inverse.py": "c7614d890324e032413f3bddd36d28051d5be40ddcb446d98f73cabc500521be",
+    "experiments/check_m8_4_coverage.py": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458",
+    "experiments/check_unequal_stationary_maps.py": "ce93298523e0bfbccc47e1cfb1b98057a7cdb838842a0c4fa41fea95aaa66302",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/fiber-equation-audit-v1.json": "4e9da52ba8b5cf8f5953c85213e7dda2f891d184c07f3829fe529a746743f67f"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "One singular global winner and the two local strict-interior guards",
+  "precision_bits": 256,
+  "leaves": {
+    "(0, '++--')": 1286,
+    "(0, '++-+')": 1163,
+    "(0, '++++')": 1,
+    "(1, '++--')": 186,
+    "(1, '++-+')": 192,
+    "(1, '++++')": 1
+  },
+  "orbits": 1,
+  "configurations": 2,
+  "nullity": 1,
+  "guard_radii": {
+    "++--": "1/1000000",
+    "++-+": "1/10000000"
+  },
+  "displaced_loss_rejected": true,
+  "receipt_controls": 3,
+  "source_sha256": {
+    "experiments/check_m8_7_seam.py": "d81dddda0d02586abb53d6991a1d8f70a507716df0401e4f55648222232503e2",
+    "experiments/audit_singular_winner.py": "bbfa6e0e0796c29364cafbc2d68bf65605ecb6a2557d7014b52bb51a1e059276",
+    "experiments/singular_interior_guard.py": "1ac967519220990e225264f2d9f9497edfdd3271f33eb4d396f3d63498d5a735",
+    "experiments/singular_global.py": "a7609c10887b9c839df43f49f4d1d920c74afe357b84f42673138c6b02f05a60",
+    "experiments/singular_witness.py": "0684abe8fcd8569effba71bc013b9a7245e708fee9f8dab4030d44228f8c2758",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef",
+    "experiments/check_unequal_internal_exchange.py": "6326901c060df73379464c9290898449631d71ee51c5cc33ac0313ea43de6242",
+    "experiments/check_unequal_parameter_rectangle.py": "2ff7ef43629147ead35bb7b155b27c7447319024fb21c9c8fd1b7e24df005250",
+    "experiments/output/singular-root-4-5.json": "005aa7e49a9af6606427c80c70b8164f786043047f1125109f5e61937b535dd9",
+    "experiments/output/singular-gap-cover-v1.json": "23da534070429c15e4d997a630a13ea2ec5b47774a816554d317714b52d40a52",
+    "experiments/output/singular-tube-v1.json": "f7d3a744baa84be7221673c4df833a77813bc5324d215a31876b139eacbde69a",
+    "algebraic/unified_loss.py": "102b56887931c557f17617ae1368a9917e0a5a3a22b1051ca6fe5e86dd6bdf61",
+    "certificates/singular-interface-winner-v1.json": "63861d43f81593f400b4e5f3a937feebd2cf45f4680338fb88d64e0c37b7c76e",
+    "certificates/singular-interior-guard-v2.json": "21b575e98fac45f0ff2b6dd564ac1799441919993a7c21c71c109eeb47b7758d",
+    "results/singular-interface-winner.md": "034019aa511eaf973e7038b2aeadc8dd6e8d84624c82c13e8479952e19c7b7ce"
+  }
+}

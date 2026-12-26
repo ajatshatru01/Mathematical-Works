@@ -1,0 +1,611 @@
+{
+  "scope": "Definitions and regression theorems only. MasterStatement remains unproved.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Checks",
+      "Audit92"
+    ],
+    "reuse": null
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Checks": "03fce74e4a1a783284d4fe1e2ce2a29f72e3ede1387d65cf812edd1c39e045e4"
+  },
+  "axioms": {
+    "MaisO51.Parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Config": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RayDomain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.coords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.relu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.inputLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.jointLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.firstError": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.secondError": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reconstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.penalty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.flipWeights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SameOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exchangeFeatures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.dual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axisFamily": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Winner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winners": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.MinimumAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Superposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Coexistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Improves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Representative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.representatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.OrbitTie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.NonaxisTie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.signCode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.activeCorner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Label": [],
+    "MaisO51.label": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Phase": [],
+    "MaisO51.HasPhase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.configDistSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.paramDistSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Approaches": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RelativeBoundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Incident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SideLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Interface": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ActivationChange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Exchange": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Event": [],
+    "MaisO51.Occurs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ZCode": [],
+    "MaisO51.QCode": [],
+    "MaisO51.AlgCode": [],
+    "MaisO51.intReal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ratReal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rootOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Represents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CodeAdequacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Term": [],
+    "MaisO51.evalTerm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Formula": [],
+    "MaisO51.Holds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.HasFormula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.readParam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.GraphDescription": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ConfigCode": [],
+    "MaisO51.PointInput": [],
+    "MaisO51.PointOutput": [],
+    "MaisO51.EncodesConfig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.encodeLabel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.events": [],
+    "MaisO51.PointCorrect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.PointProcedure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.sector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.termCode": [],
+    "MaisO51.formulaCode": [],
+    "MaisO51.SectorCode": [],
+    "MaisO51.RayOutput": [],
+    "MaisO51.BranchCorrect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SectorCorrect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RayCorrect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.RayProcedure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ProbabilityTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.SymmetryTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.AttainmentTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.Selected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CandidateTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.AxisCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.WinnerTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.quotientSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.participationSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.AtCut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.CutSpec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.ParticipationTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.DisappearanceTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.DiagramTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.MasterStatement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.objective_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.rejects_zero_penalty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.domain_edges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.unrestricted_bias_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.flip_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.orbit_equivalence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.swap_is_separate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bias_is_retained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.axes_at_equal_importance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.seam_convention": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.no_improvement_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.cut_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.code_unambiguous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.zero_polynomial_rejected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.no_negative_ray_samples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.objective_expansion",
+    "MaisO51.rejects_zero_penalty",
+    "MaisO51.domain_edges",
+    "MaisO51.unrestricted_bias_example",
+    "MaisO51.flip_twice",
+    "MaisO51.orbit_equivalence",
+    "MaisO51.swap_is_separate",
+    "MaisO51.bias_is_retained",
+    "MaisO51.axes_at_equal_importance",
+    "MaisO51.seam_convention",
+    "MaisO51.no_improvement_cut",
+    "MaisO51.cut_unique",
+    "MaisO51.code_unambiguous",
+    "MaisO51.zero_polynomial_rejected",
+    "MaisO51.no_negative_ray_samples"
+  ],
+  "negative_controls": 47,
+  "clauses": {
+    "Model": [
+      "0 < S \u2227 S < 1 \u2227 0 < I",
+      "RayDomain p.S p.I \u2227 0 < p.lam",
+      "ENNReal.ofReal S \u2022 Measure.dirac (0 : \u211d)",
+      "ENNReal.ofReal (qVal S) \u2022 (volume.restrict (Set.Icc (0 : \u211d) 1))",
+      "(inputLaw S).prod (inputLaw S)",
+      "firstError z xy + I * secondError z xy",
+      "2 * lam * z.w\u2081 ^ 2 * z.w\u2082 ^ 2",
+      "\u2200 y : Config, loss p z \u2264 loss p y",
+      "\u00ac \u2203 z, Winner p z \u2227 Axis z",
+      "0 \u2264 c \u2227 \u2200 l : \u211d, 0 < l \u2192 (Improves S I l \u2194 l < c)"
+    ],
+    "Phases": [
+      "xs.Nodup",
+      "\u2200 z, z \u2208 xs \u2194 Representative p z",
+      "Admissible p \u2227 Approaches P p \u2227 Approaches (fun r => \u00ac P r) p",
+      "\u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2203 l : \u211d, \u2203 y : Config",
+      "0 < l \u2227 (if right then p.lam < l else l < p.lam)",
+      "SideLimit p true x (fun y => activeCorner y j i = !side)"
+    ],
+    "Exact": [
+      "\u2200 y, rootOf c y \u2192 y = x",
+      "IsAlgebraic \u211a x \u2194 \u2203 c : AlgCode, Represents c x",
+      "\u2203 f : Formula n, \u2200 x, Holds x f \u2194 P x",
+      "Computable solve",
+      "Computable partition",
+      "\u2200 z, z \u2208 zs \u2194 Winner p z",
+      "row.2 = formulaCode f",
+      "ContinuousOn (fun l => coords (g l)) U",
+      "\u2200 z, z \u2208 branches.map (fun g => g r) \u2194 Winner \u27e8S,I,r\u27e9 z",
+      "0 < c \u2192 Cut S I c \u2192 c \u2208 cuts",
+      "\u2203! r, r \u2208 samples \u2227 l \u2208 sector cuts r"
+    ],
+    "Targets": [
+      "IsProbabilityMeasure (jointLaw S)",
+      "Integrable (reconstruction I z)",
+      "IsCompact (coords '' {z | loss p z \u2264 axisValue p.S p.I})",
+      "\u2200 u, Selected p u \u2194 MinimumAt p u",
+      "\u2203! m, MinimumAt p m",
+      "(winners p).Finite",
+      "z.w\u2081 * z.w\u2082 < 0",
+      "0 < z.b\u2081 \u2227 0 < z.b\u2082",
+      "(representatives p).ncard \u2264 640",
+      "(winners p).ncard \u2264 1284",
+      "Cut S I c \u2227 c < axisValue S I",
+      "0 < c \u2192 AtCut S I c",
+      "(\u2203! c, Cut S I c)",
+      "c \u2264 (I - qVal S)*vVal S/2",
+      "GraphDescription \u2227 CodeAdequacy \u2227 PointProcedure \u2227 RayProcedure",
+      "ProbabilityTarget \u2227 SymmetryTarget \u2227 AttainmentTarget \u2227 WinnerTarget \u2227 DisappearanceTarget \u2227 DiagramTarget"
+    ]
+  },
+  "source_sha256": {
+    "formal/milestone-9-2-specification.md": "06d57e26804a7120716940c5c1bc2d773b33e54c9795e43f06c41cd4f6d7c45e",
+    "PROBLEM.md": "9d0cadb013bdca309d929be237bab49ef25648e5288f3cb28da439c44168a4e1",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "certificates/milestone-9-1-lean-v2.json": "e813705eb0879d1290e3aae277780c91e08ae5a871e10b577953d27fbf059422",
+    "experiments/check_m9_2_spec.py": "4f9741b6df79d3f446bb0a70e619898cebdd236b2d650b009a3b23e998af0fa9",
+    "experiments/run_m9_2_lean.py": "15ddcdc0be25cab28ee9d5d54ffc0c7ac4cef6795fa5446ce407da17a46833f1",
+    "experiments/run_m9_1_lean.py": "441bb38696cda58abf6f47270cf5070b0e6f81412608360cddb2593825c993ae",
+    "solver/run_instrumented.py": "5f0f0fec632c6f51340972c225ea05eddb080480903764a7bf8ac6fd0b292dad",
+    "formal/MaisO51/Targets.lean": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "formal/MaisO51/Checks.lean": "03fce74e4a1a783284d4fe1e2ce2a29f72e3ede1387d65cf812edd1c39e045e4",
+    "formal/milestone-9-1-baseline.md": "097461254025615108619a1045ce129c1bb8d13740a33a9e7ccd25ffbfd31c6e",
+    "formal/MaisO51.lean": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "formal/MaisO51/Model.lean": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "formal/MaisO51/Phases.lean": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "formal/MaisO51/Exact.lean": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897"
+  }
+}

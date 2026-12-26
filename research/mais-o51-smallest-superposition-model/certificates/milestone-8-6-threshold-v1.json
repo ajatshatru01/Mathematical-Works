@@ -1,0 +1,65 @@
+{
+  "scope": "Identities, two SMALL equality rays, two orientations of the 3/5 certificate",
+  "bound_tests": 6,
+  "axis_rays": [
+    {
+      "importance": [
+        [
+          164025,
+          -14580,
+          316
+        ],
+        1
+      ],
+      "feature": 1,
+      "ray_cells": 1,
+      "events_per_cell": 20
+    },
+    {
+      "importance": [
+        [
+          316,
+          -14580,
+          164025
+        ],
+        2
+      ],
+      "feature": 2,
+      "ray_cells": 1,
+      "events_per_cell": 20
+    }
+  ],
+  "positive_enclosures": {
+    "9/10": [
+      "6727982210321081524837/250000000000000000000000",
+      "26911928841284326099349/1000000000000000000000000"
+    ],
+    "10/9": [
+      "6727982210321081524837/225000000000000000000000",
+      "26911928841284326099349/900000000000000000000000"
+    ]
+  },
+  "negative_controls": 11,
+  "source_sha256": {
+    "experiments/check_m8_6_threshold.py": "d4243571b97a71873fa817820772de36f74bb481e1024e8f46bdde44f37c1d22",
+    "experiments/check_m8_4_coverage.py": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458",
+    "experiments/check_unequal_three_fifths_threshold.py": "c8afe1f23f51cb0aef7d02847305784fb636717268a793c001f6a06d136bd320",
+    "experiments/check_intermediate_disappearance.py": "80692c8dc83c2222cd2fe146e3ad87e0bf225778652c302f9a5826d4db8cbab4",
+    "experiments/check_symmetric_threshold_band.py": "0076e345840c34f453c99e74f96ded3bb5e5618099bd4b42b95e388e3e82d26e",
+    "experiments/integer_bernstein_cover.py": "d29d3bf8121bc4c926db1bba034f21eff683d719a2441b96a152b65689b5deef",
+    "certificates/unequal-three-fifths-threshold.json": "78aa27a35fd9b15bceb336474de81307440e2126e5d2d0420ce6e0ed72e1b55a",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/milestone-8-5-selection-audit.md": "5986eb3177481b3fd690d3d19e9313c7a637133b489bde5d8f0a9d67c236006f",
+    "results/milestone-5-unequal-participation.md": "018b5f8058c0045cd819d452abb7a251e84b55cee86236409fec0fc15736fd69",
+    "results/milestone-5-finite-threshold.md": "ea679ce01fc6302344b8f1d2423e8f1b2897319ce321c62fa3f14589e196065a",
+    "solver/axis_ray_reduction.py": "85e1485eaf40b700521b709148113f699084f879e504b66bb929b856cdc86d98",
+    "solver/disappearance_selector.py": "defa9159a3f31f4b283f993b8976f1166b6a6b6cd40315cf54a9bd07b80489c7",
+    "solver/critical_graph_ray.py": "70c0661a70f6b673d858c2676cf4bbbe68ad31860fbd0cd5397b575004107e07",
+    "solver/complete_exact_ray_v4.py": "8ca87cd6627c1aeb840d081a6c699ca67b49f8969e22fcfb40aa3ae3ae2c837f",
+    "solver/classification_contract.py": "b07a5ab66706867645d2cda72dbe86e5271ee4200af28d48ad50692eb1205bd9",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea",
+    "solver/mais_classify.py": "15ac028a87c04478b9d567bb40da65994bb3bd68b1b870a126d90aa6d694199c",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18",
+    "solver/threshold_cells.py": "61260c892eadb95b1303e94e4a1ac126d66b7f0ee42b05fbc7f92974c92d4bc9"
+  }
+}

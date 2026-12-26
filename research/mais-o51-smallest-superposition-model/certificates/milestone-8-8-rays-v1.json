@@ -1,0 +1,68 @@
+{
+  "scope": "Restricted equal-magnitude trial family and axes only. No global endpoint claim.",
+  "S": "1/2",
+  "F": "343*scale**2/768 - 353*scale/768 + 1/6",
+  "rays": [
+    {
+      "importance": "1/2",
+      "cut": "0",
+      "double_root": [],
+      "strict_cells": 7,
+      "equality_cells": 33
+    },
+    {
+      "importance": "9/10",
+      "cut": "355433/105185280",
+      "double_root": [
+        "3424/6707"
+      ],
+      "strict_cells": 7,
+      "equality_cells": 41
+    },
+    {
+      "importance": "10/9",
+      "cut": "355433/94666752",
+      "double_root": [
+        "3424/6707"
+      ],
+      "strict_cells": 7,
+      "equality_cells": 41
+    },
+    {
+      "importance": "1",
+      "cut": "1291/90112",
+      "double_root": [
+        "176/353"
+      ],
+      "strict_cells": 7,
+      "equality_cells": 41
+    },
+    {
+      "importance": "[[10,0,-9],2]",
+      "cut": "[[54019951165440, 116954234880, -5050094591], 2]",
+      "double_root": [
+        "[[124609, -1197376, 572416], 1]"
+      ],
+      "strict_cells": 7,
+      "equality_cells": 41
+    },
+    {
+      "importance": "[[9,0,-10],2]",
+      "cut": "[[48617956048896, -997201870848, 5050094591], 1]",
+      "double_root": [
+        "[[124609, -1197376, 572416], 1]"
+      ],
+      "strict_cells": 7,
+      "equality_cells": 41
+    }
+  ],
+  "negative_controls": 11,
+  "source_sha256": {
+    "experiments/check_m8_8_rays.py": "4d8d07ad6b89cf01e481bb0b75075a55bcedb14dcc4ba552dd7a658d2f329ea3",
+    "experiments/check_m8_4_coverage.py": "48a320b6476db0108b4f50bf0ad8a5d07f601b306c3053d2157011399817e458",
+    "experiments/check_m8_8_lifting.py": "f5e640e7b024661e15b2ad33fa2a7a5431536396ec9b257cc2edecfc1210c01d",
+    "solver/critical_minimizer_graph.py": "abec0f18aae4512e7278f4bf414dff85e99d48d271e015da943cebfd92150af2",
+    "solver/exact_graph_cells_v2.py": "2b1ff46dec2f2d537bd0f4d7e6d6ca553d3e3580ebb19396fb5c2fa3d8e81f18",
+    "certificates/milestone-8-8-arithmetic-v1.json": "7f4e78b78ddf9a56c582d9d17672075b5ba6f99c658a136cf9cac10a647eed6c"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "scope": "Statement, direct links, inherited source bindings and exact witnesses",
+  "negative_controls": 16,
+  "frozen_files": 183,
+  "prior_receipts": 21,
+  "statement": {
+    "retained_blocks": 11,
+    "tasks": 3,
+    "rules": 7,
+    "signed_chart_pairs": 72
+  },
+  "counts": {
+    "contributions": [
+      300,
+      240,
+      100
+    ],
+    "orbit_bound": 640,
+    "physical_bound": 1284
+  },
+  "symmetric_point": {
+    "root_interval": [
+      "5618308592331974083/30092374082159768156",
+      "5526179686743641705/29598919967779526313"
+    ],
+    "old_scale_interval": [
+      "1978480165448486/2536713020425253",
+      "421194098336595/540035008708069"
+    ],
+    "scale_polynomial_remainder": 0,
+    "bias_remainder": 0,
+    "loss_strictly_below": "5/48",
+    "global_scope": "Inherited M1 proof and replay"
+  },
+  "comparisons": {
+    "anchor_margin": "372094489/252105000000",
+    "trial_loss": "601309/12582912",
+    "slope": "-23/65536",
+    "strict_lower": "18017/1048576"
+  },
+  "direct_links": {
+    "PROBLEM.md": "9d0cadb013bdca309d929be237bab49ef25648e5288f3cb28da439c44168a4e1",
+    "certificates/completeness-assembled-ray-v1.json": "02257d3caf3c24a6b3f27140ad05ad4a8a5e69b1add84d2783b744780dc93dce",
+    "certificates/completeness-model-correspondence-v1.json": "4166460e532e2e05bf2a9ad8194c1575547f9492afd9903f1968a3e5b05e8149",
+    "certificates/exact-tie-three-fifths.json": "48fe8e97422809447089c86074ae5d200e4ec1dd2bf0394024563526aafa0425",
+    "certificates/milestone-8-10-inputs-v1.json": "5406ffc1b632712dd92d92eccfef81b5ba4357d33ae955bdb139a730d6279581",
+    "certificates/milestone-8-2-dependencies-v1.json": "ac3e21f2aab80fe04ea82c55c732bde85279bae8636d6aa0f9693c6972a4deb9",
+    "certificates/milestone-8-6-boundary-v1.json": "8e6dd7abcaf6f0eb3effb20c64bd3bc94ca22fd6df48072db7f9bddecd81fdba",
+    "certificates/milestone-8-7-count-v1.json": "2af59f0c718acd3fc39ef97fc2020a154fcb9cbf5f1e84639d0ad23f088c71a2",
+    "certificates/milestone-8-7-equations-v1.json": "bc7feabbf4a00947d395062cf978e081987816f13f95fdbbf08057cc3362cb51",
+    "certificates/milestone-8-7-escape-v2.json": "bcf37e6e8a8da98ec6ed2fb4b1188a344e4f24d33643638a0c92281fce73de53",
+    "certificates/milestone-8-7-seam-v1.json": "e3d1aa40d359f0cb4881851d4ed154bd4f99f80dd8535b29c0b021e291edc392",
+    "certificates/milestone-8-8-rays-v1.json": "9850b37b7ed5921e8f923188a64f24547305ebbd2be9174277ee1bac0e2fb9e5",
+    "certificates/milestone-8-9-rays-v1.json": "d0cbf0b84e355a17d12951f6170500c0f82404511d67c152813554486415c18f",
+    "certificates/milestone-8-9-reconciliation-v1.json": "13c09f51b84bde366ccdb5d89795f1b501bf883862ba4a380d23f939c2316933",
+    "certificates/symmetric-half-1-001.json": "b5806d22087db220b9e001e1b6fdc6ee0a48c60170bd6ec924003eabbd839aae",
+    "certificates/target-milestone1-replay.json": "5fb08e8941dbd92b751526fc75a9e5a244b06732fed46ac5a22f18980320a75f",
+    "certificates/unequal-low-complete-ray-v6.json": "a7e818f1704c49b72485fe7f7cc79d190d931729604b3a7f8a1557cb51c95f06",
+    "certificates/unequal-three-fifths-threshold.json": "78aa27a35fd9b15bceb336474de81307440e2126e5d2d0420ce6e0ed72e1b55a",
+    "certificates/unified-activation-v1.json": "d1e01e81e020ccca596f38979ecfb5c27c69a0e1dbbd8f3f3192f00f096598a2",
+    "certificates/unified-low-exchange-v1.json": "a331b41ab8cb47d36493ac8b8f78a50ed898da43dcec085e78966cce0db2830a",
+    "experiments/check_m8_10_master.py": "2d5c60c8cd729cc21c82778ebdcfb98c54d4440ac11069969c193ef28bdbef22",
+    "experiments/check_m8_3_master.py": "ad3a6867f45c2e6e8244f801c4a37a0f7fe9e7bce50093b3dacb757f8fc00668",
+    "experiments/replay_m8_assembly.py": "bc28bdbf7768790fe18980d049acd1ee0922d7514659c786568a3cebbda277be",
+    "requirements-m7.txt": "8d80bdd9e81ef51cb2b33d77d46ba7dfcf96a7d32c4cd33f9b2119418603953d",
+    "results/algorithmic-coverage-audit.md": "e1ecf0a894e217d4ccc1865462fd31d2556c1a06734e748a93934bbb780f4362",
+    "results/directive-foundations-2026-11-28.md": "d3ef434ab2f3c1b562c7fc6a7fb31360fce48d6b3b48839c6c1a88be08b60b69",
+    "results/end-to-end-completeness-audit.md": "7c3ca34cc0082140967e6b5f17039541a23cd3e53fb7c37c1d912e29aecac2e5",
+    "results/final-classification-theorem.md": "d067d1e75b3bb73c9c4c1e3fe0ce02c2004e90633b11c8fc04346749506f034e",
+    "results/inverse-event-transport.md": "f711c8b49630123c22061c59fc5d298c08d0b4e7ae2a14facac28ab09a7c2a64",
+    "results/milestone-1-independent-proof.md": "04ee577a630504333883ffb673669c2583e557327e9e2137852915f24d7c208a",
+    "results/milestone-4-complete.md": "4d715787b41c0de2bfe478bddf24ae4dc54b2567b9b3fa0219ca56cbe7f0616a",
+    "results/milestone-4-sign-exclusion.md": "2b14976b4290824c7e3ec31e96ce813e8de31c32c1f9993ef5208b48a475b068",
+    "results/milestone-5-unequal-participation.md": "018b5f8058c0045cd819d452abb7a251e84b55cee86236409fec0fc15736fd69",
+    "results/milestone-6-unequal-three-fifths-ray.md": "21c2c50fde479e5398b6a1da7b5aba9821f5ce729754b8ce653da1791a10e325",
+    "results/milestone-7-completion.md": "6c892c9b76b03635ea20ed5d8e3fd8aa37abfbf14943f2174791369dc0bd890a",
+    "results/milestone-7-export-audit.md": "8ace3f8838fa6ad359bdb01f5755cc11c4cda152afac8c5121fdb5b0663167d2",
+    "results/milestone-8-1-reconciliation.md": "8d3686fe24eb7c2d1a7c61de797c8113ea5f25cd1205fa468bf9d35a4a42897f",
+    "results/milestone-8-2-lemmas.md": "b78e06a144cb4f01dc414e4a41de2df127332f12d20e2068ec01b6b2757eb10e",
+    "results/milestone-8-2-theorem-register.md": "bfa49f46759456ce5da51f7cfef5217ea754e27f7738433846654cc92a7f3f08",
+    "results/milestone-8-3-master-theorem.md": "df0510bf61edcd437af22c4f14248cb15a9f09405cee976009d959c9aefb9289",
+    "results/milestone-8-4-coverage-audit.md": "89152454701a95beed34e5ab6d0783cfa11ba4dbd65e7a88cf9e3e2cfff256de",
+    "results/milestone-8-5-selection-audit.md": "5986eb3177481b3fd690d3d19e9313c7a637133b489bde5d8f0a9d67c236006f",
+    "results/milestone-8-6-disappearance-audit.md": "5af6377595c5276775b3a3f3e580622861ad229654661320107fdc38ab613bb4",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "results/milestone-8-8-exact-decision-audit.md": "b9b969a8949d40070a1c5e27499b4d3d4b67e012c3b4e2757a4594d46c9e459d",
+    "results/milestone-8-9-case-reconciliation.md": "abc8c4cb09ff7c7f6480181ed333a26aec9a25729608bd7717790493ef4d8550",
+    "results/opposite-global-bias-positivity.md": "e2596ff2490c062c21b609b152184d77240d5e6c2a3ac6648a4ab30d0ad5a1c5",
+    "results/scalar-reduction-theorems.md": "6c6322e1d3cb411ad6665b20a561f237d4219632204765c784ab2525eb8984d5",
+    "results/singular-interface-winner.md": "034019aa511eaf973e7038b2aeadc8dd6e8d84624c82c13e8479952e19c7b7ce",
+    "results/unequal-importance-antipodal-exclusion.md": "6f236720b2aac749ad8c6020a8aa74ca50780a4292e44615e52d58e6f20ef27b",
+    "solver/complete_exact_ray_v4.py": "8ca87cd6627c1aeb840d081a6c699ca67b49f8969e22fcfb40aa3ae3ae2c837f",
+    "solver/critical_graph_events.py": "055b1db538f5859a88e6b0a1af6e0cd55f9f0db67fe09bafa666600e217e5d9e",
+    "solver/critical_minimizer_graph.py": "abec0f18aae4512e7278f4bf414dff85e99d48d271e015da943cebfd92150af2",
+    "solver/mais_classify_v3.py": "a4e1b27dccdcabdbf8b647cf5ca7e7c9d1c44b752c92ff70355dfd1985e084ea"
+  },
+  "source_sha256": {
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "certificates/milestone-8-10-inputs-v1.json": "5406ffc1b632712dd92d92eccfef81b5ba4357d33ae955bdb139a730d6279581",
+    "experiments/check_m8_10_master.py": "2d5c60c8cd729cc21c82778ebdcfb98c54d4440ac11069969c193ef28bdbef22"
+  }
+}

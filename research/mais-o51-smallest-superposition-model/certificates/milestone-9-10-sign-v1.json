@@ -1,0 +1,235 @@
+{
+  "scope": "Direct exclusion of positive interference for all off-axis winners.",
+  "environment": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "jobs": [
+      "MaisO51",
+      "MaisO51.Model",
+      "MaisO51.Phases",
+      "MaisO51.Exact",
+      "MaisO51.Targets",
+      "MaisO51.Probability",
+      "MaisO51.Reduction",
+      "MaisO51.Scalar",
+      "MaisO51.Attainment",
+      "MaisO51.Moments",
+      "MaisO51.Chambers",
+      "MaisO51.Stationarity",
+      "MaisO51.Systems",
+      "MaisO51.PositiveBarrier",
+      "MaisO51.ShiftReflection",
+      "MaisO51.BiasComparison",
+      "MaisO51.SignExclusion"
+    ]
+  },
+  "modules": {
+    "MaisO51": "a0f42750d80c3be8b7f0f723ddb917a7855f030661bc305feb3b1aea542bc53a",
+    "MaisO51.Model": "22e8c9b3a04c410602f0a17a05dd02d7ae590a3cc11891a1e70a6156a0e4d052",
+    "MaisO51.Phases": "afa92224bca478b23c02dd22f2be3f293f7887da8e29b396778d0ccb676a9ff8",
+    "MaisO51.Exact": "1e232901b5de10f9fe985c142821d54c2ece7a605d108f1d569eaacd8a058897",
+    "MaisO51.Targets": "74247f03b0b058a453033f2adc5363929c6c4f004325c750a8b732b0fc06e314",
+    "MaisO51.Probability": "525b8cd2e03a6c17583d60f9eeb8024804a635b6832ed37ec6b2ac21f625e889",
+    "MaisO51.Reduction": "a2aa361f3e2913381171559f97b408593cd2b8cd024a4df675b08d16a1a31800",
+    "MaisO51.Scalar": "d5620f6b5fe3316978ed581bd8cc6871411fa5df597aaf6780e9303a3d0e2ce9",
+    "MaisO51.Attainment": "6f7266bc632b2d4776c429be61c2e709d82c93a2ea8ac7d146bce6cd423e6cf3",
+    "MaisO51.Moments": "c2c75b8cafb964a27992c3a490b79f6ca4dda52ca4bf090614d510c9d38c0464",
+    "MaisO51.Chambers": "856e9bd0ec3ac3a2f4a7d7d429ae685f5ac16cd8427ea913947ef0514caa8b51",
+    "MaisO51.Stationarity": "13f8495fcb4811ef503ee98a73e7be365efcee4c14d5686cffd1b7096d507691",
+    "MaisO51.Systems": "9c6e77958f178cbb0ed03941cc210923771d4745d16df8d7b2afd41ebb1ba0a4",
+    "MaisO51.PositiveBarrier": "d4f4e477a9942456d549cc9966f43a6de53f4dc36383ef99ba786dae3490b241",
+    "MaisO51.ShiftReflection": "27f50c3bba259c7bcc3fa10afe6f314abc8dbd00d0732d453d3f3dd443449e0c",
+    "MaisO51.BiasComparison": "2c9de316050b43b0897718d68daffd605806525e3a269e6f54a154e29503d28e",
+    "MaisO51.SignExclusion": "32f90c331e04cfcab4c94a3e81f118976db97a347a953aa5488afa53960f700d"
+  },
+  "axioms": {
+    "MaisO51.positive_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.t38_corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.t38_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_barrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bend_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_hinge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.conditional_hinge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.balanced_slopes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.outward_hinges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.outward_slopes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.reflect_conditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.windowArea": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.window_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.window_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scalar_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.BiasMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bias_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.matched_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.compare_windows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_bias_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.off_axis_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_bias_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.affine_pair_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.positive_trial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.winner_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.residual_sign_trial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "MaisO51.positive_branch",
+    "MaisO51.t38_corner",
+    "MaisO51.t38_edge",
+    "MaisO51.positive_barrier",
+    "MaisO51.positive_affine",
+    "MaisO51.bend_pos",
+    "MaisO51.residual_hinge",
+    "MaisO51.conditional_hinge",
+    "MaisO51.balanced_slopes",
+    "MaisO51.outward_hinges",
+    "MaisO51.outward_slopes",
+    "MaisO51.reflect_conditional",
+    "MaisO51.window_sub",
+    "MaisO51.window_deriv",
+    "MaisO51.scalar_window",
+    "MaisO51.bias_balance",
+    "MaisO51.matched_endpoint",
+    "MaisO51.compare_windows",
+    "MaisO51.positive_bias_comparison",
+    "MaisO51.off_axis_budget",
+    "MaisO51.winner_bias_min",
+    "MaisO51.affine_pair_floor",
+    "MaisO51.positive_trial",
+    "MaisO51.winner_sign",
+    "MaisO51.residual_sign_trial"
+  ],
+  "barrier": {
+    "dead": 144,
+    "corner": 192,
+    "edge": 96
+  },
+  "reflection": {
+    "strict_windows": 39,
+    "affine_equalities": 1
+  },
+  "negative_controls": 35,
+  "source_sha256": {
+    "certificates/milestone-9-8-stationarity-v1.json": "1cb177143544ade23f0400f27fa654c755d81493b6b34a92e12aedb119b5831f",
+    "formal/milestone-9-10-sign.md": "da84604ce4b3596520870d2f7ec8f94c90ca23f89db8e9994bb182b3523aff6d",
+    "formal/milestone-9-1-baseline.md": "097461254025615108619a1045ce129c1bb8d13740a33a9e7ccd25ffbfd31c6e",
+    "results/milestone-8-10-master-theorem.md": "1b2c860cab771b2275202f137c93c1c0592b2a4e8e90f0cbca377d8561439ea7",
+    "results/milestone-8-2-lemmas.md": "b78e06a144cb4f01dc414e4a41de2df127332f12d20e2068ec01b6b2757eb10e",
+    "results/milestone-4-sign-exclusion.md": "2b14976b4290824c7e3ec31e96ce813e8de31c32c1f9993ef5208b48a475b068",
+    "results/milestone-5-unequal-participation.md": "018b5f8058c0045cd819d452abb7a251e84b55cee86236409fec0fc15736fd69",
+    "experiments/run_m9_10_lean.py": "e2147fe3ee03b1062122500274dfa705f55e14b38ec82dd56257ad60d4114907",
+    "experiments/check_m9_10_sign.py": "46ac5dad2f7ef182b5fdf78e6ee1c43e1b4adc9c56af8dc93cb6b9800324d32b"
+  }
+}

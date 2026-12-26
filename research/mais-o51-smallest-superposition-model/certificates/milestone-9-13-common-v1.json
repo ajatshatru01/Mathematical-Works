@@ -1,0 +1,119 @@
+{
+  "scope": "Partial 9.13. No global finiteness claim.",
+  "axioms": {
+    "MaisO51.strong_A_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.strong_B_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_ratio_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_ratio_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.exclude_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.remainderStrong": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.remove_quartic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_product_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.scale_not_larger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.bounded_cross_strong": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.weak_bounded_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_weak_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_weak_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.small_scale_strong": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_pole_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MaisO51.common_no_pole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "theorems": [
+    "strong_A_expansion",
+    "strong_B_expansion",
+    "small_ratio_A",
+    "small_ratio_B",
+    "small_contradiction",
+    "exclude_small",
+    "remove_quartic",
+    "small_product_sum",
+    "scale_not_larger",
+    "bounded_cross_strong",
+    "weak_bounded_excluded",
+    "common_weak_bias",
+    "common_weak_A",
+    "small_scale_strong",
+    "common_pole_excluded",
+    "common_no_pole"
+  ],
+  "negative_controls": 9,
+  "environment": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "source_sha256": {
+    "certificates/milestone-9-13-dominance-v1.json": "5b6ea4b269ba88807371ce065239502e41df485a9f8448f2b45ff1038066a417",
+    "formal/milestone-9-13-common.md": "043153d4f96f13ba9455f751a8b51b3ba015f41d75c7de7c34d8342f05bfad1b",
+    "results/milestone-8-7-isolation-audit.md": "b543e95d860581223e7054f4a5dda60c1290e82961d1750b11be3ff7f3244925",
+    "experiments/run_m9_13_ratio.py": "dd7d652f38a78b61710d24ebb208f4381b26cc95df407bfc1cab0958c5a51715",
+    "experiments/run_m9_13_balance.py": "e0af8ff44eca0187109e07fdac2d8044e589ce6e313177bbcef67d295cd753a5",
+    "experiments/check_m9_13_balance.py": "8b028d56bb19dbfe7022b22408e52154e6a00458c9595a8d8d9745fa9a74dad0",
+    "formal/MaisO51/Balance.lean": "3ebbff8bf00e0742dda1fe2dc708c37f02d58e6ef41ffe1c92bf11d143c9fc5c"
+  }
+}
