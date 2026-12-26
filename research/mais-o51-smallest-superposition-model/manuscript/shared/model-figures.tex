@@ -1,0 +1,22 @@
+\subsection*{Model and threshold schematics}
+\phasefigure{figures/model.pdf}
+{The shared coordinate and tied weights in~\eqref{eq:row} (schematic).}
+{model}{Each input enters the scalar $h$ with weight $w_i$.
+The same weight maps $h$ back to output $i$ before bias and clipping.
+Importance $I$ weights the second loss.}
+
+\phasefigure{figures/chambers.pdf}
+{Three possible weak rows for negative interference (schematic).}
+{charts}{The horizontal coordinate is the target input $X$ and the
+vertical coordinate is the interfering input $Y$, both from zero to
+one. Hatching marks $Y>0.6X+b/t$, where the prediction vanishes.
+The sloping line is the zero set. The two upper corners are negative
+in mixed, only the upper left in common, and neither in affine.}
+
+\phasefigure{figures/thresholds.pdf}
+{Possible disappearance patterns for winning interference
+$t=|w_1w_2|$ versus penalty $\lambda$ (schematic).}
+{thresholds}{Open circles exclude $\lambda=0$. The left panel has
+$t=0$ throughout. In the middle all winners approach the axes.
+On the right the two diamonds at $C$ show a positive value and
+zero winning together. Slopes and distances are illustrative.}

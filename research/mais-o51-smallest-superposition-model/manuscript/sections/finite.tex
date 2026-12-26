@@ -1,0 +1,112 @@
+\section{Finiteness and multiplicity}\label{sec:finite}
+
+Fix $p\in\domain$ and the single level $\optvalue$. A finite list of
+stationary values would still allow a whole curve of minimizers at
+one value. To bound the number of winners we embed their sign orbits
+in square polynomial systems and prove that the corresponding roots
+are isolated over $\mathbb C$.
+
+\subsection{Stationarity at a fixed level}
+By Section~\ref{subsec:order} we can put a common row first. When
+both rows are common keep physical order. Divide by the first
+importance in the chosen order. The relative importance, penalty and
+minimum $(\omega,\ell,V_{\rm ch})$ are $(I,\lambda,\optvalue)$ or
+$(1/I,\lambda/I,\optvalue/I)$. In particular
+$V_{\rm ch}\le\min(1,\omega)v$.
+
+Write $\tau=1/t$ and the biases as $t(1-h),t(1-k)$. Let $r$ be the
+first weight magnitude divided by the second, except that we use its
+reciprocal when the second row is affine. The squared weights are
+$t x_1,t x_2$, where $(x_1,x_2)=(r,1/r)$ or, in the affine case,
+$(1/r,r)$. For independent input coordinates $X,Y$ in target and
+interfering order, put
+\[
+ R=xX-Y+1-h,\qquad A(x,h)=\mathbb E R_+^2,\qquad
+ B(x,h)=2\mathbb E[X R_+].
+\]
+Here the two-argument moment $A$ is local to this calculation.
+The scaled row loss is $q\tau^2/3-\tau B+A$. Evaluate the moments
+in their respective rows, using $k$ in the second. If that row is
+affine, minimize its centered square as in \suppref{isolation} and
+use $A_2=v(1+r^2)$, $B_2=2vr$ instead. Set
+\[
+ D_0=\begin{cases}
+ (1+\omega)q/3-V_{\rm ch}>q/3 & \mbox{common or mixed second row},\\
+ q/3+\omega v-V_{\rm ch}>\omega v & \mbox{affine second row}.
+ \end{cases}
+\]
+Both inequalities use $v<q/3$. The scaled excess over the minimum is
+$D=D_0\tau^2-\tau(B_1+\omega B_2)+A_1+\omega A_2+2\ell$.
+It vanishes with its first derivatives at every winner, including
+interfaces. Writing $h_1=h,h_2=k$, we obtain
+\begin{equation}\label{eq:winning-level}
+\begin{aligned}
+ E_i&=-\partial_{h_i} A_i+\tau\partial_{h_i} B_i=0,\\
+ P&=A_1+\omega A_2+2\ell-D_0\tau^2=0,\\
+ Q&=B_1+\omega B_2-2D_0\tau=0 .
+\end{aligned}
+\end{equation}
+The last two equations are $D-\tau D_\tau=0$ and $-D_\tau=0$.
+Omit $E_2,k$ in the affine case. Dropping the ratio derivative and
+the chamber inequalities gives a relaxation for counting.
+
+\newpage
+\subsection{From complex isolation to a uniform count}
+\begin{lemma}\label{lem:isolation}
+For each choice of row formulas, each root
+of~\eqref{eq:winning-level} with $r>0$ is isolated in
+the complex zero set after clearing powers of $r$.
+\end{lemma}
+\begin{proof}
+On $r\ne0$ each one-coordinate projection is finite or cofinite by
+the elimination argument in \suppref{isolation}. At a fixed positive
+ratio the bias equations and $Q$ preclude unbounded complex $\tau$,
+so only finitely many scales occur. Each leaves finitely many biases.
+An infinite ratio projection would give complex solutions over
+arbitrarily large positive integers. The leading-term analysis in
+\suppref{isolation} excludes all nine possible patterns for such a
+sequence. Thus one can first separate the given ratio from zero and
+the remaining projected ratios, then separate the root from the
+other points over that ratio. Clearing denominators preserves this
+neighborhood.
+\end{proof}
+
+Use the isolated-root form of B\'ezout's theorem
+\cite[Theorem~4.2]{verschelde14}. For a square polynomial system
+the product of total degrees bounds the number of distinct isolated
+complex roots, since each contributes multiplicity at least one.
+Other components may occur. To lower the degree cost per winner
+we introduce $r=z',\ \tau=u^2/z'$ and change the bias variables
+as detailed in \suppref{isolation}. Each lifted root is isolated by
+continuity and finiteness of the inverse image. The resulting counts
+are per assignment of the features.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Second row & Degree product & Lifts & Orbits at most & Assignments\\
+\midrule
+Common & $5\cdot5\cdot6\cdot4$ & 2 & 300 & 1\\
+Mixed  & $5\cdot4\cdot6\cdot4$ & 4 & 120 & 2\\
+Affine & $5\cdot5\cdot4$ & 2 & 50 & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+For two common rows the system covers all $r>0$, including $r<1$
+and $r=1$. Distinct swapped orbits remain distinct in this single
+system even at $I=1$. Either feature can supply the common row in
+each other case. The recovered squared weights and biases determine
+one orbit since the product is negative. Thus
+\[
+ n(p)\le300+2(120+50)=640,\qquad
+ \#W(p)\le4+2\cdot640=1284 .
+\]
+The final factor two restores simultaneous sign reversal. The four
+possible axis tuples come from Theorem~\ref{thm:axes}. This proves
+the upper bounds in Theorem~\ref{thm:winners}. Sharpness is open.
+
+At the mixed/common interface the example at $S=4/5$ in
+\suppref{isolation} has a one-dimensional Hessian kernel and a
+single winning sign orbit. Its two chart descriptions count once.
+The isolation argument applies there because it uses only the
+stationary level equations.

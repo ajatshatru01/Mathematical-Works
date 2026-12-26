@@ -1,0 +1,10 @@
+% Keep figures with their descriptions on the two dedicated pages.
+\makeatletter
+\newcommand{\phasefigure}[4]{%
+  \par\noindent\begin{minipage}{\linewidth}\centering
+  \def\@captype{figure}\setlength{\abovecaptionskip}{5pt}
+  \includegraphics[width=\linewidth]{#1}\par
+  \caption{#2}\label{fig:#3}
+  {\small\raggedright #4\par}
+  \end{minipage}\par\medskip}
+\makeatother

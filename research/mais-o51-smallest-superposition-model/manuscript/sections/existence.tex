@@ -1,0 +1,129 @@
+\section{Existence and scalar reduction}\label{sec:existence}
+
+The penalty controls the product of the weights. One weight could still
+grow while the other tends to zero. To bound them separately we first
+allow each output to choose its best shift after seeing the other input.
+Even with this extra freedom, a large squared weight incurs a loss
+greater than the best constant prediction.
+
+\subsection{Moments, symmetry and the axis benchmark}
+Write $X=X_1$ and $Y=X_2$. For $k=1,2$ the atom contributes zero to
+$\mathbb E X^k=q\int_0^1 x^k\,dx=q/(k+1)$. Thus
+\[
+ \mu=\mathbb E X=q/2,\qquad
+ v=\mathbb E X^2-\mu^2=q(4-3q)/12,\qquad 0<v<q/3 .
+\]
+For a signal coefficient $\alpha\ge0$ and $z,b\in\mathbb R$, put
+\[
+ F_S(\alpha,z,b)=\mathbb E\big[(X-(\alpha X+zY+b)_+)^2\big].
+\]
+Exchanging the dummy variables in the second row of~\eqref{eq:row}
+and using independence gives
+\begin{equation}\label{eq:two-rows}
+ \objective=F_S(a,z,b_1)+I F_S(c,z,b_2)+2\lambda ac,
+ \qquad a=w_1^2,\quad c=w_2^2,\quad ac=z^2 .
+\end{equation}
+Simultaneous sign reversal preserves all three coefficients $a,c,z$.
+Exchanging the two weight-bias pairs interchanges the row losses and
+leaves $ac$ fixed, proving the objective identity in~\eqref{eq:swap}.
+
+On $w_2=0$ the second row has loss
+$v+((b_2)_+-\mu)^2$. Since $\mu>0$, its unique optimal bias is $\mu$.
+The first row can attain zero. For equality the continuous function
+$(ax+b_1)_+-x$ must vanish on $(0,1)$, since every open subinterval
+has positive probability. Positivity of $x$ there forces $ax+b_1=x$,
+so $a=1$ and $b_1=0$. Conversely these choices reconstruct $X$ exactly.
+
+Thus the first axis costs $Iv$ at its optimum, and the second costs
+$v$ by exchange. Comparing them gives exactly the families in
+Theorem~\ref{thm:axes}. At $w_1=w_2=0$ even the best two constants
+cost $(1+I)v>A$. Consequently every winning sign orbit has two
+distinct representatives.
+
+\subsection{The cost of a scalar signal}
+Conditionally on $Y$, the shift is $s=b+zY$. By independence,
+\begin{equation}\label{eq:conditioned}
+ H_\alpha(s)=\mathbb E[(X-(\alpha X+s)_+)^2],
+ \qquad F_S(\alpha,z,b)=\mathbb E[H_\alpha(b+zY)] .
+\end{equation}
+At $\alpha=0$ we have $H_0(s)=v+(s_+-\mu)^2$. For $\alpha>0$ put
+$e=1+s/\alpha$ on the middle branch. Splitting the uniform integral
+at $x=-s/\alpha$ there gives
+\begin{equation}\label{eq:scalar}
+ H_\alpha(s)=
+ \begin{cases}
+ q/3,&s\le-\alpha,\\
+ q\bigl(1/3-\alpha e^2+\alpha(\alpha+1)e^3/3\bigr),&-\alpha<s<0,\\
+ v(1-\alpha)^2+(s-(1-\alpha)\mu)^2,&s\ge0 .
+ \end{cases}
+\end{equation}
+The last branch includes the mass at zero. The integrals and matching
+first derivatives are given in \suppref{scalar}.
+
+\newpage
+\begin{lemma}[Sharp row bound]\label{lem:row}
+For every $\alpha\ge0$, the unique minimizing shift $s_*$ and minimum
+$f$ of $H_\alpha$ are
+\begin{equation}\label{eq:envelope}
+ (s_*,f)=
+ \begin{cases}
+ ((1-\alpha)\mu,\ v(1-\alpha)^2),&0\le\alpha\le1,\\[2pt]
+ \displaystyle\left(-\frac{\alpha(\alpha-1)}{\alpha+1},
+ \frac{q(\alpha-1)^2}{3(\alpha+1)^2}\right),&\alpha>1 .
+ \end{cases}
+\end{equation}
+For every $z,b\in\mathbb R$, $F_S(\alpha,z,b)\ge f(\alpha)
+\ge v(1-\alpha)_+^2$. Equality in the first bound holds exactly
+when $z=0$ and $b=s_*(\alpha)$. The second is strict exactly for
+$\alpha>1$.
+\end{lemma}
+
+\begin{proof}
+The constant case was settled above. For $\alpha>0$ the derivative
+of the middle piece with respect to $e$ is
+$q\alpha e((\alpha+1)e-2)$. If $\alpha\le1$ it is negative throughout
+$0<e<1$. The final quadratic has its vertex at $(1-\alpha)\mu\ge0$,
+including the join $s=0$ when $\alpha=1$.
+
+If $\alpha>1$ the middle piece decreases then increases, with its
+minimum at $e_*=2/(\alpha+1)$. The final quadratic increases for
+$s\ge0$. Substitution yields~\eqref{eq:envelope}. In both cases
+$f(\alpha)<q/3$, so the entire inactive plateau loses despite its
+zero derivative.
+
+Taking expectations in~\eqref{eq:conditioned} gives the first bound.
+Equality forces the nonnegative excess to vanish almost surely, hence
+$b+zY=s_*(\alpha)$ almost surely. Its variance $z^2v$ must be zero,
+which forces $z=0$ and then $b=s_*$. The converse is immediate.
+The last inequality and its equality cases follow from the formula for $f$.
+\end{proof}
+
+\subsection{Compactness at the axis cost}
+\begin{proof}[Proof of Theorem~\ref{thm:axes}]
+Let $K_p=\{\theta:\objective(\theta)\le A\}$. Since $I,\lambda>0$,
+each term in~\eqref{eq:two-rows} is nonnegative. Hence $F_1\le A\le v$
+and $F_2\le A/I\le v$. Set
+\[
+ \eta=\sqrt{3v/q}=\sqrt{1-3q/4}<1,\qquad U_S=\frac{1+\eta}{1-\eta}.
+\]
+For $\alpha\in\{a,c\}$ with $\alpha>1$, Lemma~\ref{lem:row}
+implies $(\alpha-1)/(\alpha+1)\le\eta$, hence $\alpha\le U_S$.
+This also holds for $\alpha\le1$. Thus $|w_i|\le\sqrt{U_S}$ and
+$|z|=\sqrt{ac}\le U_S$, without dividing by either weight.
+
+If $b_i\le-2U_S$ the corresponding preactivation is nonpositive on
+the whole square. Its row costs $q/3>v$, a contradiction. At the
+origin, of probability $S^2$, the same row contributes
+$S^2(b_i)_+^2\le v$. Thus $-2U_S<b_i\le\sqrt v/S$.
+
+On every bounded parameter neighborhood the integrands are continuous
+in the parameters and uniformly bounded on the input square. Dominated
+convergence gives continuity of $\objective$. Hence $K_p$ is closed
+and bounded, and contains the best axes. Its minimum is global since
+every point outside costs more than $A$.
+\end{proof}
+
+The box depends only on $S$ and works simultaneously for all $I,\lambda>0$.
+Its estimates deteriorate as $S$ approaches either endpoint.
+Global coercivity fails since $\objective(0,0,-k,-k)=(1+I)q/3$ for all
+$k>0$. Only the sublevel through $A$ was needed.

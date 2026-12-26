@@ -1,0 +1,223 @@
+\section{Reproduction}\label{app:replay}
+\subsection{Scope and entry points}
+The four results in \mainref{checks} use analytic arguments,
+finite polynomial comparisons and imported theorems. The programs
+check the stated finite comparisons. For example, the enumeration
+in Appendix~\ref{app:isolation} checks leading sums, while the
+subsequence argument explains why those sums suffice. The worked
+cases additionally invoke earlier global exclusions.
+
+Use the problem directory as the working directory. The file
+\emph{manuscript/p13-inputs.json} lists the SHA-256 digests of
+1,310 files. Of these, 1,300 come from the recorded Git revision.
+Ten additions supply two polygon programs, their report and
+receipt, the scope lock and its three inputs, and the integer
+sign checker and its witness. The manifest also retains historical
+material. The claim list in \emph{manuscript/p1-claims.md} specifies
+which evidence is used. In particular, use version 2 of the escape
+calculation. Version 1 allowed floating coefficients.
+
+\paragraph{Environment.}
+Use CPython 3.13.4 with assertions enabled.
+The file \emph{requirements-m7.txt} pins SymPy 1.14.0, python-flint
+0.9.0, mpmath 1.3.0, z3-solver 4.16.0.0, NumPy 2.5.5, SciPy
+1.18.1 and psutil 7.2.2. Preserve bytes, including line endings.
+With this environment active, run the following commands.
+\par\medskip{\small\raggedright
+\noindent python -B -X utf8 manuscript/check\_p13.py\\
+python -B -X utf8 manuscript/replay\_p13.py
+{-}{-}checkout {-}{-}run {-}{-}workers 4
+\par\medskip}
+The first command checks the inventory and recorded outcomes.
+The second reads the pinned subtree into a private Git index,
+checks out a new directory, adds the ten files and verifies exact
+membership and digests before and after replay. The checkout
+option requires the original repository layout and revision.
+For an extracted copy with matching inputs omit the checkout
+option. The runner uses an unlimited integer conversion setting
+for the trusted exact inputs. It writes a new directory under
+\emph{manuscript/build} with separate output, error, progress and
+resource logs.
+
+\paragraph{What to expect.}
+The clean run completed 30 checks with exit status zero. The
+file \emph{manuscript/p13-replay.json} gives times, output summaries
+and digests. Summed elapsed times were about 349 seconds across
+four concurrent workers. These are measurements of a particular
+replay. The cost of solving a new input can differ substantially.
+Two short jobs ended before a usable interpreter sample.
+
+\newpage
+\subsection{Computational dependencies of the general result}
+In the tables below an identifier such as $7$ escape denotes
+\emph{experiments/check\_m8\_7\_escape.py}. The runner executes
+each through the assembly driver. The input list in
+\emph{certificates/milestone-8-10-inputs-v1.json} maps the
+prerequisite jobs to source hashes and receipts. The final
+assembly has its own receipt. Times are rounded seconds per job.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Job & Input or expected result & s & Adverse test\\
+\midrule
+1 objective & Original mixture and axes & 4.9 & Three mutations\\
+2 identities & Barrier and clipping identities & 1.9 & Incorrect T38 factor\\
+2 dependencies & 103 files, 96 prior pins & 0.6 & Ten false claims\\
+3 master & Half case and boundaries & 2.6 & Perturbed polynomial\\
+4 double corners & Two simultaneous joins & 2.0 & Omitted edge\\
+4 coverage & All 72 systems & 35.5 & Lost or repeated code\\
+5 reductions & 16 sign cases, bias signs & 21.9 & Negative constant\\
+5 filters & 98 guards at one input & 40.6 & Changed inequality\\
+5 inverse & 36 components, two knots & 10.8 & Wrong weak bias\\
+5 selection & 18 predicate fixtures & 11.6 & Missing tie\\
+6 boundary & Rational separation trial & 2.0 & Changed boundary\\
+6 predicates & 29 event and phase cases & 34.2 & Closed strict interval\\
+6 threshold & Bounds and both orders & 51.5 & Wrong winner count\\
+7 equations & Three moment systems & 5.5 & False third-order join\\
+7 escape & Nine leading systems & 2.9 & Floating coefficient\\
+7 count & $300+240+100$ orbits at most & 3.3 & Wrong lift count\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Arithmetic and witnesses.}
+The scalar and stationary identities use exact rational polynomial
+arithmetic. For the sign comparison of Appendix~\ref{app:bias},
+\emph{manuscript/check\_p7.py} reads \emph{p7-trees.json} and checks
+31 subdivision trees with 85 lower and 92 upper leaves in 29.4
+seconds. It requires a strictly positive integer Bernstein bound
+at each accepted leaf and rejects five corruptions including an
+incomplete split. The polynomial generator is shared with the
+original comparison. Floating scores select candidate splits in
+the original search.
+
+\emph{audit\_polygon\_loss.py} in the experiments directory
+integrates over clipped faces, edges and the atom. It checks 12
+extensions, joins and the rational trial in 6.0 seconds, rejecting
+a missing atom. Its companion \emph{audit\_polygon\_isolation.py}
+reconstructs the supports and lifted degrees in 3.4 seconds,
+detecting omitted terms. The escape check compares rational
+linear elimination with an exact linear real arithmetic enumeration.
+Only the sign and support identities enter the general count.
+
+\newpage
+\subsection{Decisions, examples and the earlier audit}
+\begin{center}
+\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Job & Input or expected result & s & Adverse test\\
+\midrule
+7 seam & 2,829 leaves, nullity one & 38.9 & Displaced loss\\
+8 projection & 595 pairs, 34 derivatives & 4.6 & Dropped cut\\
+8 lifting & 17 stacks, 14 truth tests & 2.3 & Quantifier reversal\\
+8 arithmetic & Algebraic inputs, fallback & 2.3 & Ambiguous box\\
+8 rays & Six restricted families & 3.9 & Moved endpoint\\
+9 fixed & Five global records & 13.6 & Reversed feature\\
+9 rays & Ordered events and duals & 6.3 & Wrong axis count\\
+9 reconciliation & Six regimes, 16 receipts & 2.0 & Wrong multiplicity\\
+10 master & Three tasks, seven rules & 2.7 & 16 false claims\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The seam uses rational contraction and 256-bit Arb enclosures.
+Projection compares exact polynomial determinants and gcd pivots.
+Lifting uses exact real-root ordering, including coincident roots.
+The restricted rays test a prescribed family. The fixed-case
+transports start from deterministic box midpoints at 80 decimal
+digits with tolerance $10^{-65}$ and at most 60 steps. Acceptance
+uses rational contraction with radius $10^{-25}$ and strict inclusion
+in the independent box. Numerical convergence alone cannot certify
+the candidate.
+
+The last two inventory checks are \emph{check\_m7\_completion.py}
+in experiments and \emph{check\_p1.py} in manuscript. They took
+1.0 and 1.1 seconds and rejected eight and seven corruptions,
+respectively. The former binds 109 earlier jobs to 858 inputs.
+The latter checks the 71-entry claim register and 926 distinct
+receipt inputs. These inventories overlap.
+
+\paragraph{Earlier global comparisons.}
+The file \emph{manuscript/p13-history.tsv} records each earlier
+job, its role, checker, comparison record and original elapsed time.
+The preceding adversarial review reran nine jobs and inherited
+100. That distinction records the date of the review. Subsequently
+the half-case cover was replayed in full for Appendix~\ref{app:cases},
+and the clean seam job recomputed the singular witness and guards.
+The broad regularity exclusions and stationary merger studies
+are outside the dependencies of the uniform count.
+
+The earlier executable schedule is
+\emph{certificates/milestone-7-export-audit-v1.json}. To repeat
+one comparison, for example the entire lower panel sweep, use a
+fresh destination and the following command from the problem
+directory.
+\par\medskip{\small\raggedright
+python -B experiments/replay\_m7\_export.py
+manuscript/build/low-replay {-}{-}only lowray
+\par\medskip}
+Omit the selection option and its argument for the full schedule.
+Each job reconstructs its inputs from the pinned files.
+
+\newpage
+\subsection{Global comparisons used in the examples}
+The following costs are historical elapsed seconds, rounded per
+job. The identifiers are arguments to the earlier replay driver.
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Job & Comparison & s\\
+\midrule
+target\_bias & Half sparsity, one sign orbit & 207\\
+asymmetric & One fifth, four tuples & 94\\
+third & One third, four tuples & 322\\
+unequal & Four fifths, two tuples & 289\\
+coexistence & Three fifths, six tuples & 388\\
+anchor & 27 panels, 2,065 exclusion leaves & 318\\
+lowray & 56 panels, 24,967 exclusion leaves & 2,198\\
+tieproof & Two common branches tied & 74\\
+seamproof & One orbit at activation & 82\\
+activationband & Join through weak activation & 5\\
+upperray & Continuation to the axis & 9\\
+lowthreshold & Continuous cutoff & 10\\
+triple & Upper threshold exchange & 207\\
+\bottomrule
+\end{tabular}\end{center}
+The fixed comparisons use rational boxes and outward enclosures.
+The five result files named by \emph{global-suite-replay.json}
+are under \emph{experiments/output}. A missing region or an invalid
+bias bracket fails verification. The panel comparisons require
+complete interval coverage and strict polynomial or interval
+bounds. A missing panel fails even if every retained panel passes.
+The low-ray receipt binds the following five component jobs in
+the table by digest. The point comparisons at exchange and
+activation are additional checks.
+
+\paragraph{Coverage beyond the earlier schedule.}
+The earlier schedule covers selected equal-importance comparisons.
+The six regimes also use the original dense, intermediate, central
+and sparse proofs in Appendix~\ref{app:cases}. Their checker
+inventory and reference work counts appear in
+\emph{manuscript/P13.md}. For example the central calculation
+tests integer lower bounds at every Bernstein index after proposing
+multipliers numerically. The sparse tail uses a separate C++17
+interval calculation with outward rounding. The unequal sparse
+comparison checks both localization and curvature margins. A
+separate 6.7-second replay reproduced the full sparse all-rays
+record and rejected both false margins. The earlier regional
+estimates and the equal-importance covers remain inherited.
+
+\paragraph{Formal scope.}
+The Lean 4.19.0 records cover attainment, selection, isolation,
+the uniform count, disappearance, phase predicates and algebraic
+machinery. The case tracker records the five fixed counts and
+the coexistence ray with its reciprocal. Local activation-root
+uniqueness leaves global comparisons on the near-equal ray open.
+The six equal-importance regimes, sparse uniqueness, the singular
+example and integration into the full master statement remain
+incomplete in Lean. The formal guide specifies the public
+transcript and the version 2 baseline and engine checks. This
+inventory reviews prior records without building Lean.

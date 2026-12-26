@@ -1,0 +1,244 @@
+\section{Scalar formulas and interfaces}\label{app:scalar}
+
+We derive the scalar risk used in \mainref{existence}. For any bounded
+measurable integrand $g$, independence gives
+\begin{align*}
+ \mathbb E[g(X,Y)]={}&S^2g(0,0)
+ +Sq\int_0^1\!\big[g(x,0)+g(0,x)\big]\,dx\\
+ &+q^2\int_0^1\!\int_0^1 g(x,y)\,dx\,dy .
+\end{align*}
+For $g(x,y)=(x-(\alpha x+zy+b)_+)^2$ this reads
+\[
+ F_S(\alpha,z,b)=S H_\alpha(b)+q\int_0^1 H_\alpha(b+zy)\,dy .
+\]
+No change of variables in $y$ is needed at $z=0$. In particular
+$F_S(0,0,b)=v+(b_+-\mu)^2$.
+
+\subsection{Integrating the active interval}
+Fix $\alpha>0$. If $s\le-\alpha$, all predictions vanish, including
+at the possible equality $x=1$. If $s\ge0$, the error is
+$(1-\alpha)X-s$ and its second moment is its variance plus its
+squared mean. Equivalently, its integral is
+\[
+ S s^2+q\int_0^1((1-\alpha)x-s)^2\,dx
+ =q(1-\alpha)^2/3-q(1-\alpha)s+s^2 .
+\]
+For $-\alpha<s<0$ let $d=-s/\alpha$ and $e=1-d$. The atom now
+has zero error. Substituting $x=d+u$ on the active interval yields
+\begin{align*}
+ H_\alpha(s)/q
+ &=\int_0^d x^2\,dx+\int_0^e (d+(1-\alpha)u)^2\,du\\
+ &=d^3/3+d^2e+d(1-\alpha)e^2+(1-\alpha)^2e^3/3\\
+ &=1/3-\alpha e^2+\alpha(\alpha+1)e^3/3 .
+\end{align*}
+
+\subsection{Both scalar joins}
+Differentiating with respect to the shift gives
+\begin{equation}\label{eq:shift}
+ \frac12\partial_s H_\alpha(s)=
+ \begin{cases}
+ 0,&s\le-\alpha,\\
+ \displaystyle\frac{q(\alpha+s)[\alpha(\alpha-1)+(\alpha+1)s]}
+ {2\alpha^2},&-\alpha<s<0,\\
+ s+(\alpha-1)\mu,&s\ge0 .
+ \end{cases}
+\end{equation}
+The following are common traces from the adjacent formulas.
+The signal derivative holds $s$ fixed before evaluating on the join.
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Shift & $H_\alpha$ & $\partial_s H_\alpha$ & $\partial_\alpha H_\alpha$\\
+\midrule
+$-\alpha$ & $q/3$ & $0$ & $0$\\
+$0$ & $q(1-\alpha)^2/3$ & $q(\alpha-1)$ & $2q(\alpha-1)/3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, on the middle branch $\partial_\alpha e=-s/\alpha^2$.
+At $s=-\alpha$ every term of the differentiated nonconstant part
+contains $e$. At $s=0$ the derivative of $e$ vanishes. The traces
+therefore give joint continuous differentiability for $\alpha>0$.
+At $\alpha=0$, $H_0$ has unequal one-sided shift derivatives $0$ and
+$-2\mu$ at zero. The constant case must be handled separately.
+
+\subsection{Branch minima and equality}
+For $0<\alpha\le1$ the smallest values on the inactive, middle
+and nonnegative branches, taking closures, are respectively $q/3$,
+$q(1-\alpha)^2/3$ and $v(1-\alpha)^2$. The last two agree only at
+$\alpha=1$, where their minimizing shifts coincide. For $\alpha>1$
+the last branch is minimized at $s=0$. On $0\le e\le1$ the middle
+polynomial satisfies, with $e_*=2/(\alpha+1)$,
+\[
+ H_\alpha(\alpha(e-1))-\frac{q(\alpha-1)^2}{3(\alpha+1)^2}
+ =\frac{q\alpha(\alpha+1)}3(e-e_*)^2(e+e_*/2).
+\]
+Both endpoints give strict excess, excluding the inactive plateau
+and the entire nonnegative branch. At $\alpha=0$ all shifts $s\le0$
+give $q/3$, whereas $s=\mu$ uniquely gives $v$.
+
+\newpage
+\subsection{A second derivation of all twelve extensions}\label{subsec:primitive}
+
+For \mainref{selection}, keep $\alpha>0$ and $z\ne0$ independent.
+A continuous primitive $P_\alpha$ of $H_\alpha$ with $P_\alpha(-\alpha)=0$
+gives the following row loss.
+\begin{equation}\label{eq:primitive}
+ F_S(\alpha,z,b)=S H_\alpha(b)
+       +\frac qz\big[P_\alpha(b+z)-P_\alpha(b)\big].
+\end{equation}
+Indeed the atom of $Y$ fixes the shift at $b$, and the substitution
+$s=b+zy$ in the uniform component gives the signed factor $1/z$.
+Integrating the three branches in Appendix~\ref{app:scalar}, with
+$e=1+s/\alpha$, gives
+\begin{align*}
+ P_{\rm L}(s)&=q(s+\alpha)/3,\\
+ P_{\rm M}(s)&=q\alpha\left(e/3-\alpha e^3/3+
+                     \alpha(\alpha+1)e^4/12\right),\\
+ P_{\rm R}(s)&=P_{\rm M}(0)+q(1-\alpha)^2s/3
+                     -q(1-\alpha)s^2/2+s^3/3 .
+\end{align*}
+Use L for $s\le-\alpha$, M for $-\alpha\le s\le0$ and R for
+$s\ge0$. These correspond to the sign pairs $--,-+,++$ of
+$(s,s+\alpha)$. The formulas coincide at shared endpoints.
+Writing $H_i=P_i'$ for the shift derivative, define
+\[
+ F_{ij}=S H_i(b)+\frac qz[P_j(b+z)-P_i(b)] .
+\]
+The pair $ij$ lists the branches at $b$ and $b+z$, respectively.
+The sign of $z$ fixes their weak order. This gives the complete
+dictionary in the corner order of the paper.
+
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+$z>0$ & LL & LM & LR & MM & MR & RR\\
+Code & $----$ & $---+$ & $--++$ & $-+-+$ & $-+++$ & $++++$\\
+\midrule
+$z<0$ & LL & ML & MM & RL & RM & RR\\
+Code & $----$ & $-+--$ & $-+-+$ & $++--$ & $++-+$ & $++++$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Clearing denominators.}
+In $P_{\rm M}$, expanding $e=1+s/\alpha$ gives powers of $\alpha$
+from $-2$ to $3$. The other primitives and the shift derivatives
+stay in this range. All numerical denominators divide 12, and the
+only possible negative power of $z$ is $-1$. For a monomial
+$\alpha^i z^j$ with $-2\le i\le3$, $j\ge-1$, the substitutions in
+the two rows yield $\sigma^j a^i t^j$ and
+$\sigma^j a^{-i}t^{2i+j}$. The lowest possible exponents are thus
+$-3$ in $a$ and $-5$ in $t$. This proves that $12a^3t^5$ suffices.
+In particular the sign of $z$ stays in the coefficients. We never
+multiply an inequality by an unknown sign.
+
+\newpage
+\subsection{Intersections and duplicate descriptions}\label{subsec:joins}
+
+At $s=-\alpha,0$ the adjacent primitives have the same value and
+the same shift derivative $H_\alpha$. Differentiating their common
+trace along $s=s(\alpha)$ gives equality of the signal derivatives
+because the terms $H_\alpha s'(\alpha)$ cancel. Together with the
+gradient traces for $H_\alpha$, this proves that~\eqref{eq:primitive}
+gives the same value and full gradient for every compatible code.
+The two endpoints contribute separately, so this argument also applies
+when each endpoint is at a different join.
+
+The only double zeros in a single row are
+\[
+ z=\alpha,\ b=-\alpha \quad(d_1=d_2=0),\qquad
+ z=-\alpha,\ b=0 \quad(d_0=d_3=0).
+\]
+Indeed the other corner differences are nonzero multiples of
+$\alpha$ or $z$. At either point each zero admits both signs, giving
+four descriptions. A derivative taken only along the double-zero
+locus would lose information about transverse directions.
+
+\paragraph{Which code pairs have interior?}
+Let $r=a/t>0$. The two normalized signals $\alpha/t$ are $r$ and
+$1/r$. In either row the normalized bias knots are
+$0,-\alpha/t,-\sigma,-\alpha/t-\sigma$. Only the order of the
+middle two can change, at $r=1$. For $z>0$, strict LR requires
+$\alpha<t$, while strict MM requires $\alpha>t$. For $z<0$ the
+corresponding pair is RL and MM. For example, LR requires
+$b<-\alpha$ and $b+t>0$, while positive-sign MM puts both shifts
+strictly inside $(-\alpha,0)$. Reversing the two shifts proves
+the negative-sign conditions. Every other allowed branch pair has
+an open bias interval for either strict signal order.
+
+Thus for each sign only two joint choices lack interior. For $z>0$
+they are LR in both rows or MM in both. Both force $a=c=t$ and
+$b_1=b_2=-t$. For $z<0$ they are RL in both rows or MM in both,
+forcing $a=c=t$ and $b_1=b_2=0$. The remaining 68 choices admit
+strict corners because one can choose the compatible ratio order
+and the two biases independently. At each forced location the four
+descriptions per row give sixteen descriptions of one physical orbit.
+This counts feasible descriptions before testing stationarity.
+
+\paragraph{Exhaustive check of the partition.}
+In each fixed ratio regime, distinct knots and the intervening open
+intervals, including both tails, partition each bias line into nine
+parts for $r\ne1$ and seven for $r=1$. Taking their products for
+$r<1,r=1,r>1$ and both signs yields $2(9^2+7^2+9^2)=422$ parts.
+On $2(4^2+3^2+4^2)=82$ of them both outputs have a zero corner.
+When reporting a single code one may assign plus to zero, retaining
+the actual zero signs separately. This reporting convention has no
+role in the closed inequalities used for selection.
+
+\newpage
+\subsection{Independent integration on the active polygon}\label{subsec:simplex}
+For an additional check define $l(x,y)=\alpha x+zy+b$.
+Start with the constant zero predictor, of risk $q/3$. On the active
+part of the square add the change in squared error
+\[
+ \Delta(x,y)=(l(x,y)-x)^2-x^2.
+\]
+The origin contributes $S^2(b_+)^2$ to the change. The two edges
+from the origin carry density $Sq$ each and the square carries density
+$q^2$. Clip each edge and the square by $l\ge0$. On a segment from
+$P$ to $Q$ whose endpoint values have opposite signs the intersection
+is $P+l(P)(Q-P)/(l(P)-l(Q))$. A zero endpoint is already on the
+line. The boundary has $\Delta=0$, so degenerate pieces can be discarded.
+
+For a segment or triangle with $n=2$ or $3$ vertices, respectively,
+let $u_i$ be the vertex values of an affine function $u$. Its mean
+square under uniform measure on the simplex is
+\[
+ \mathcal Q(u)=\frac{(\sum_i u_i)^2+\sum_i u_i^2}{n(n+1)} .
+\]
+To see this, write $u=\sum_i \xi_i u_i$ in barycentric coordinates.
+Each $\xi_i$ has density $(n-1)(1-s)^{n-2}$ on $(0,1)$ by slicing
+parallel to the opposite face. Integration gives
+$\mathbb E\xi_i^2=2/[n(n+1)]$. Symmetry and $(\sum_i\xi_i)^2=1$
+give $\mathbb E\xi_i\xi_j=1/[n(n+1)]$ for $i\ne j$.
+Thus the integral of $\Delta$ on each piece is its length or area
+times $\mathcal Q(l-x)-\mathcal Q(x)$. Triangulate the clipped
+polygon from one vertex. Summing the weighted pieces gives a direct
+check on every scalar formula without differentiating a moment.
+
+\paragraph{A check at the two forced locations.}
+At the simultaneous double zeros above let $g=X+Y-1$ for positive
+sign and $g=X-Y$ for negative sign. The first prediction is $t g_+$.
+Put $G_1=\mathbb E g_+$, $B_1=\mathbb E[X\mathbf1_{\{g>0\}}]$,
+$D_2=\mathbb E g_+^2$ and $M_1=\mathbb E[Xg_+]$.
+On the square the active triangles are $1-X<Y<1$ and $0<Y<X$.
+The latter also has an active $Y=0$ edge. Integration gives
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Sign & $G_1$ & $B_1$ & $D_2$ & $M_1$\\
+\midrule
+$+$ & $q^2/6$ & $q^2/3$ & $q^2/12$ & $q^2/8$\\
+$-$ & $Sq/2+q^2/6$ & $Sq/2+q^2/3$ & $Sq/3+q^2/12$ & $Sq/3+q^2/8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Half the first bias derivative is $tG_1-B_1$ (the origin has zero
+target), so stationarity requires $t=B_1/G_1$. Along the curve
+$w=(\sqrt t,\sigma\sqrt t)$ with biases both $-t$ or both zero,
+respectively, half the objective derivative is
+$(1+I)(tD_2-M_1)+2\lambda t$. At the required $t$, the difference
+$tD_2-M_1$ is $q^2/24$ or $q^2(5S+q)/(24(3S+q))$, respectively.
+Both are positive. Thus the four boundary-only choices yield no
+stationary point. This argument does not exclude other interfaces.

@@ -1,0 +1,158 @@
+\section{Geometry of minimizers}\label{sec:geometry}
+
+We now prove the geometric assertions of Theorem~\ref{thm:winners}.
+The sign comparison uses a finite polynomial certificate. Once the sign
+is known, scalar bias optimization and a variation that preserves the
+weight product settle the question of equal lengths.
+
+\subsection{Why the signs must differ}
+Fix an off-axis winner. Write $\alpha_i=w_i^2$, $t=|w_1w_2|>0$ and
+$(j_1,j_2)=(1,I)$. Each $b_i$ minimizes its own row loss at the given
+weights, since the other terms are independent of it. The axis
+benchmark and $\lambda>0$ give the strict unweighted bound
+\begin{equation}\label{eq:budget}
+ F_1+F_2\le\frac{F_1+IF_2}{\min(1,I)}
+ \le v-\frac{2\lambda t^2}{\min(1,I)}<v .
+\end{equation}
+In particular neither output can vanish almost surely, which would
+cost $q/3>v$ in that row.
+
+Suppose $w_1w_2=t$. If $\alpha_1=\alpha_2$, then both equal $t$.
+By exchangeability the two bias problems coincide. We may give both
+rows the same minimizing bias without changing either expected error.
+For their common prediction $P$ the pointwise inequality
+$(X-P)^2+(Y-P)^2\ge(X-Y)^2/2$ gives expected total error at least
+$v$, contradicting~\eqref{eq:budget}.
+
+Nor can both biases be nonnegative. In that case both outputs are
+affine on the input square. Dropping the squared means of the errors
+and using independence gives
+\begin{align}
+ F_1+F_2&\ge v\big[(1-a)^2+(1-c)^2+2t^2\big]\notag\\
+ &=v\big[1+(a+c-1)^2\big]\ge v ,\label{eq:affine-budget}
+\end{align}
+since $t^2=ac$. Thus at least one bias is negative.
+
+\begin{lemma}[Row comparison]\label{lem:flip}
+Suppose the product is positive, the magnitudes are unequal, the
+biases minimize their respective rows and $F_1+F_2<v$. For each row
+with signal $\alpha$ and bias $b$ there exists $\tilde b$ with
+\[
+ F_S(\alpha,-t,\tilde b)\le F_S(\alpha,t,b).
+\]
+The inequality can be made strict whenever $b<0$.
+\end{lemma}
+\begin{proof}
+The proof is in \suppref{bias}. The lower bias barrier excludes
+$b\le-\alpha$. Reflection about the mean of the shift handles $b\ge0$
+and $-\alpha<b\le-t$. For $-\min(\alpha,t)<b<0$ the certificate
+checks the two signal orders, four translated corner codes and two
+sparsity bands. The upper band also uses the other row's contribution
+to~\eqref{eq:budget}.
+\end{proof}
+
+Reverse exactly one weight and use the two comparison biases together.
+This preserves $a,c,t$ and the penalty. Both row errors weakly decrease
+and one strictly decreases. Since both importances are positive, this
+contradicts optimality for every $I>0$. Hence $w_1w_2=-t$.
+
+\newpage
+\subsection{Bias uniqueness and the direction of improvement}
+Write $\mathcal G(\alpha,t,b)=F_S(\alpha,-t,b)$ for the negative-product row.
+All partial derivatives below hold the other arguments fixed.
+Let $h=H_\alpha'/2$ and $s_*=s_*(\alpha)$ as in Lemma~\ref{lem:row}.
+
+\begin{lemma}\label{lem:live}
+For $\alpha,t>0$, $\mathcal G$ has a unique minimizing bias. It lies in
+$(s_*,s_*+t)$ and satisfies $\mathcal G_t>0$.
+\end{lemma}
+\begin{proof}
+By~\eqref{eq:conditioned} and local boundedness of $h$,
+\[
+ \mathcal G_b/2=\mathbb E h(b-tY)=S h(b)+\frac qt\int_{b-t}^b h(s)\,ds .
+\]
+The derivative vanishes on the dead plateau $b\le-\alpha$. It is
+strictly negative on $(-\alpha,s_*]$ and strictly positive for
+$b\ge s_*+t$ by the signs of $h$ and the positive uniform mass
+near $Y=0$ or $Y=1$, respectively. Between these endpoints $h(b)>0$
+and $h(b-t)\le0$, so the integral increases strictly. Also $h$ increases
+on $[s_*,\infty)$. Its slope is one above zero and, when $\alpha>1$,
+is $q[1+(\alpha+1)s/\alpha^2]\ge q/\alpha$ on $(s_*,0)$.
+Continuity now gives exactly one live zero, the unique minimum.
+
+At that zero put $y_*=(b-s_*)/t\in(0,1)$. Stationarity gives
+$\mathcal G_t/2=-\mathbb E[(Y-y_*)h(b-tY)]$. The integrand including the
+minus sign is nonnegative, and the atom $Y=0$ contributes
+$S y_*h(b)>0$.
+\end{proof}
+
+\subsection{Positive biases and the balance obstruction}
+Write $\mathcal G_i$ for $\mathcal G$ evaluated at $(\alpha_i,t,b_i)$. Vary
+$w_i$ to $e^u w_i$ and differentiate at $u=0$. Stationarity gives
+\begin{equation}\label{eq:logweight}
+ 2j_i\alpha_i \mathcal G_{i,\alpha}
+ +t(\mathcal G_{1,t}+I \mathcal G_{2,t})+4\lambda t^2=0 .
+\end{equation}
+Lemma~\ref{lem:live} implies $\mathcal G_{i,\alpha}<0$ and
+$2\alpha_i \mathcal G_{i,\alpha}+t\mathcal G_{i,t}<0$ after retaining the other
+row's positive contribution. The two factorizations in
+\suppref{bias} prove the reverse strict inequality at any live
+stationary bias $b_i\le0$. Hence both biases are strictly positive.
+
+If the magnitudes agree then $a=c=t$ and the two biases coincide
+by uniqueness. Vary $a$ at fixed $t,b_1,b_2$, with $c=t^2/a$.
+At $a=t$ the derivative of $c$ is $-1$. Thus the derivative of
+the objective is $(1-I)\mathcal G_{1,\alpha}=0$. Its second factor is
+strictly negative, forcing $I=1$. This is a necessary condition only.
+
+\subsection{A strict witness at unequal importance}\label{subsec:separation}
+For the trial in~\eqref{eq:trial}, take
+$p=(3/5,9/10,1/40)$ and $\theta_0=(9/10,-7/10,9/100,3/20)$.
+The product is $-63/100$. Both rows have code $++-+$, with final
+corners $27/100$ and $1/100$, respectively.
+Substituting into~\eqref{eq:moment-loss} gives
+\[
+ F_1=\frac{15697}{750000},\quad F_2=\frac{194913189}{4201750000},
+ \qquad L_0=\frac{7900850893}{126052500000}.
+\]
+Adding $2\lambda t^2=3969/200000$ gives
+\[
+ J_p(\theta_0)=\frac{20804725511}{252105000000},\qquad
+ A-J_p(\theta_0)=\frac{21}{250}-J_p(\theta_0)
+ =\frac{372094489}{252105000000}>0 .
+\]
+Consequently $m(p)\le J_p(\theta_0)<A$. Theorem~\ref{thm:axes}
+ensures that a minimizer exists. Every minimizer must therefore
+use both features with opposite signs and unequal magnitudes.
+The inequality leaves open whether the trial itself attains $m(p)$.
+
+\subsection{Which activation regions can contain a winner?}\label{subsec:order}
+For later counting, order the signals as $\alpha_s\ge\alpha_w>0$,
+where the subscripts refer to weight magnitude, independently of
+importance. Then $\alpha_s\ge t\ge\alpha_w$.
+If $b_s\ge t$ the stronger row is affine. Bias stationarity requires
+$b_s=\mu(1-\alpha_s+t)$ by centering its error. This remains true
+at $b_s=t$ by the matching first derivatives. The corresponding
+centered bias $\mu(1-\alpha_w+t)$ is at least $b_s$, so it is
+also feasible in the affine region and stationary for the weaker
+row. Lemma~\ref{lem:live} forces this bias. With both rows affine
+the variance calculation in~\eqref{eq:affine-budget} still holds
+because it depends only on $t^2$. This contradicts~\eqref{eq:budget}.
+
+Thus $0<b_s<t$ and $b_s+\alpha_s-t>0$. The stronger row has code
+$++-+$. With zero assigned to plus for reporting, the other row has
+exactly the following possibilities.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Weak bias & Code & Region\\
+\midrule
+$0<b_w<t-\alpha_w$ & $++--$ & Mixed\\
+$t-\alpha_w\le b_w<t$ & $++-+$ & Common\\
+$b_w\ge t$ & $++++$ & Affine\\
+\bottomrule
+\end{tabular}
+\end{center}
+At equal magnitudes the two biases coincide and both rows are common.
+These restrictions apply after global comparison. The selection rule
+of Section~\ref{sec:selection} retains every closed code.

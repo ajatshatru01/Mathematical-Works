@@ -1,0 +1,172 @@
+\section{Exact phase diagram}\label{sec:diagram}
+
+A phase records which features the winning axes store and the
+multiset of geometries of all winning off-axis orbits. We keep the
+winning graph as well. Two branches can exchange optimality while
+carrying the same geometry.
+
+\subsection{Complete patterns}
+Write $M(p,u)$ for~\eqref{eq:select}. Use the three graphs
+\[
+ M(p,u),\qquad M(p,u)\land\mathcal C_p(x,u),\qquad
+ M(p,u)\land u=A .
+\]
+The first gives the value, the second gives one point per off-axis
+sign orbit, and the third admits the optimal axes. On the third
+graph feature 1 alone can be stored if $I\le1$ and feature 2 alone
+if $I\ge1$, with both families included at equality. The off-axis
+projection onto $x$ is $R_p$. Obtain the physical graph by
+\eqref{eq:lift}, sign reversal and the axis formulas. Encode
+$\sqrt a$ by $r>0,\ r^2=a$ and the second weight by $r w_2=\sigma t$
+before reversal.
+
+For $x=(\sigma,a,t,b_1,b_2)$ record the signs of $a^2-t^2$ and
+the eight entries
+\[
+ \begin{aligned}
+ &(b_1,\ b_1+a,\ b_1+\sigma t,\ b_1+a+\sigma t),\\
+ &(ab_2,\ ab_2+t^2,\ a(b_2+\sigma t),\ a(b_2+\sigma t)+t^2).
+ \end{aligned}
+\]
+In each row the target input varies first. The multiplier $a>0$
+preserves the second row's signs and $a^2-t^2=a(a-c)$ preserves
+the magnitude order. Keep zeros as a third sign. Write $D_i(x)$
+for equality to a prescribed label at position $i$.
+
+For $0\le k\le640$ the following formula realizes exactly the
+proposed multiset of off-axis labels.
+\begin{equation}\label{eq:pattern}
+ \exists x_1,\ldots,x_k\quad
+ \left[
+ \bigwedge_i(x_i\in R_p\land D_i(x_i))\ \land\
+ \bigwedge_{i<j}\|x_i-x_j\|^2>0\ \land\
+ \forall y\in R_p\ \bigvee_i y=x_i
+ \right].
+\end{equation}
+Distinctness counts repetitions, and the last clause forces
+exhaustion. Conversely the actual orbits provide the witnesses.
+For $k=0$ the empty disjunction is false, forcing $R_p=\varnothing$.
+Conjoin the exact axis membership tests, including absence of
+unlisted families. Theorem~\ref{thm:winners} makes the collection
+finite. Empty pattern sets cause no difficulty.
+
+With $k=\#R_p$ and $u=\optvalue$, a tie between sign orbits means
+\[
+ k\ge2\quad\lor\quad(k\ge1\land u=A)
+ \quad\lor\quad(u=A\land I=1).
+\]
+The middle clause is coexistence. A persistent tie may occupy an
+entire interval of penalties.
+
+\newpage
+\subsection{Boundaries and changes along a ray}
+For a pattern or event set $P\subseteq\Omega$, put
+\[
+ p\in\operatorname{cl}_\Omega P
+ \iff p\in\Omega\ \land\
+ \forall\varepsilon>0\ \exists p'\in P\quad
+                 \|p'-p\|^2<\varepsilon^2 .
+\]
+Intersect this with $\operatorname{cl}_\Omega(\Omega\setminus P)$
+for the relative boundary. For incidence of two branches, restrict
+their winning graphs to the respective cells and intersect their
+closures in parameter and physical tuple coordinates. Project onto
+parameters to ask where they meet. This handles a limit on an axis
+even when $a\to0$ in~\eqref{eq:lift}. For an ambient join at
+$\lambda=0$ allow the center there and keep every witness in
+$\Omega$.
+
+Fix $S,I$ and $\lambda>0$. For $s=\pm1$ and an optional label
+condition $D$ define
+\begin{equation}\label{eq:side}
+ \begin{aligned}
+ L_s^D(x)\iff\ \forall\varepsilon>0\ \exists \ell>0,\
+ y\in R_{(S,I,\ell)}\quad
+ &0<s(\ell-\lambda)<\varepsilon,\\[-2pt]
+ &\|y-x\|^2<\varepsilon^2,\quad D(y).
+ \end{aligned}
+\end{equation}
+Write $L_s$ when $D$ is always true. Radii $1/n$ give a convergent
+sequence on the indicated side. Conversely every such sequence
+eventually satisfies both inequalities for each radius. For corner
+$j$ use $D_j^+$ for a nonnegative entry and $D_j^-$ for a negative
+one. This assigns zero to plus only for reporting activation.
+
+\begin{description}
+\item[Interface.] Some $x\in R_p$ has corner $j$ equal to zero.
+\item[Activation change.] For some $x\in R_p$ and opposite signs
+$\alpha,\beta$, both $L_{-1}^{D_j^\alpha}(x)$ and
+$L_{+1}^{D_j^\beta}(x)$ hold. Continuity forces a zero at this
+common limit. Contact with the interface alone allows the same
+activation on both sides.
+\item[Exchange.] Distinct $x,y\in R_p$ satisfy
+\[
+ L_{-1}(x)\land\neg L_{+1}(x)\land
+ L_{+1}(y)\land\neg L_{-1}(y).
+\]
+\item[Disappearance.] Apply~\eqref{eq:cut-formula} at $d=\lambda$.
+This includes continuous approach when $R_p$ is empty at the cut.
+For literal balance use the rule of Section~\ref{subsec:which-cut}.
+\end{description}
+
+Retain all true flags together with the full pattern on each side
+and at the point. An isolated extra orbit can change the count
+without an exchange. Additional subdivision points introduced by
+polynomial projection carry only the events passing these tests.
+
+\newpage
+\subsection{Three uses of the same construction}
+All displayed tests are first-order formulas over the reals.
+Split the axis benchmark at $I=1$ and clear positive denominators
+within their guards. Projection and Boolean operations preserve
+semialgebraicity~\cite[Theorem~1.1]{coste05}. In particular this
+applies to the graph of $C$ including its zero branch, the complete
+winner graph, and every pattern and event above.
+
+For execution give rational inputs exactly and specify each other
+real algebraic input by an integer polynomial and the index of its
+distinct real root in increasing order. The following procedures
+use the cylindrical decomposition in \suppref{decisions}. The
+operation \emph{decompose} returns cells of the free variables with
+truth values and ordered root descriptions. Place parameters before
+outputs and quantify all comparison witnesses.
+
+\paragraph{Point$(p)$.}
+\begin{enumerate}
+\item Fix $p\in\Omega$. Set $\mathcal V\gets\operatorname{decompose}(M)$
+and $\mathcal R\gets\operatorname{decompose}(M\land\mathcal C_p)$
+using all 72 systems of Section~\ref{sec:selection}. In every
+procedure include the nine sign tests on free orbit coordinates.
+\item Read the unique $u$ from $\mathcal V$. For each accepted
+$(u,x)$ cell in $\mathcal R$ collect both signs. Add the optimal axes if
+$u=A$. Return the tuples, labels and count from~\eqref{eq:count}.
+\end{enumerate}
+
+\paragraph{Ray$(S,I)$.}
+\begin{enumerate}
+\item Fix $S,I$ and leave $\lambda$ first. Decompose the graphs,
+axis tests and each event predicate. Merge their penalty cuts with
+zero in exact order, identifying equal roots.
+\item Keep every positive point and open interval, including the
+last unbounded interval. Restrict each graph to its parent cell
+there and store its root descriptions, labels, counts and flags.
+\item Set $C\gets0$ if an axis wins on the initial interval.
+Otherwise set $C$ to the first axis point. Compare left, point
+and right records at every positive cut. Return $C$ and all records.
+\end{enumerate}
+
+\paragraph{Refine$(\Omega)$.}
+\begin{enumerate}
+\item Leave $(S,I,\lambda)$ first. Project the formula families to
+this prefix and pool the resulting polynomials before decomposing
+the prefix. Include domain, pattern and boundary tests.
+\item Lift each family over the same parameter cells of every
+dimension. Retain all accepted branches, axis identities and
+events. For incidence queries refine again with the closure tests
+for the specified original branches. Return the labelled cells.
+\end{enumerate}
+A branch is stored as successive ordered polynomial roots over its
+parent. Its sample evaluates signs. The root description recovers
+the varying tuple. The proof in \suppref{decisions} establishes
+termination under the arithmetic assumptions of
+Theorem~\ref{thm:diagram}, completing its proof.
